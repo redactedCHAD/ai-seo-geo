@@ -2,7 +2,7 @@
  const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const providers=[
  ['google-search-console','Search Console','Shows how your pages appear in Google: clicks, impressions, queries, index status and crawl evidence. Used to establish the baseline and prioritize technical fixes, refreshes and internal links.'],
- ['google-analytics','Analytics','Shows traffic sources, engagement and recorded referrals from AI assistants. Helps connect discovery signals with on-site behavior; attribution is limited by what the property records.'],
+ ['google-analytics','Google Analytics 4','Shows traffic sources, engagement and recorded referrals from AI assistants. Helps connect discovery signals with on-site behavior; attribution is limited by what the property records.'],
  ['moz','Moz','Benchmarks Domain Authority, Page Authority and linking root domains against market peers. These are Moz estimates, not Google ranking factors or a guarantee of performance.'],
  ['serpstat','Serpstat','Finds keyword ideas, estimated monthly demand, difficulty, CPC, intent and competitor visibility. Used to choose topics and compare market opportunities.'],
  ['dataforseo','DataForSEO','Provides search and backlink data, Lighthouse audits, and selected AI responses. Helps compare competitor keyword gaps, referring domains, performance and citations.'],
