@@ -2,7 +2,7 @@ import {orbitGeometry, orbitPoint, inertiaStep} from './orbit-model.mjs';
 function initialize() {
  const hero=document.querySelector('.orbit-hero'),stage=document.getElementById('orbitStage');
  if(!hero||!stage||stage.dataset.ready)return;
- const nodes=Array.from(stage.querySelectorAll('.orbit-source'));if(nodes.length!==12)return;
+ const nodes=Array.from(stage.querySelectorAll('.orbit-source'));if(!nodes.length)return;
  stage.dataset.ready='true';
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'),compact=matchMedia('(max-width: 700px)');
  const pause=document.getElementById('orbitPause');

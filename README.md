@@ -6,7 +6,7 @@ Live product: https://seogeogo.netlify.app
 
 ## Interactive playbook
 
-The splash hero uses an original orbit interaction inspired by [this orbit reference](https://v3-orbit--zachbcv-entity.netlify.app/), with twelve locally hosted source icons, depth scaling, drag momentum, normal page scrolling, a pause control and an alternate grid. Selecting a logo smooth-scrolls to its primary playbook step, highlights every related step and provides a compact step navigator. Each step links into the full saved dashboard. Keyboard focus follows the destination; reduced-motion preferences disable autoplay and animated scrolling. Motion stops when the hero is offscreen or the tab is hidden.
+The splash hero uses an original orbit interaction inspired by [this orbit reference](https://v3-orbit--zachbcv-entity.netlify.app/), with eleven locally hosted source icons, depth scaling, drag momentum, normal page scrolling, a pause control and an alternate grid. Selecting a logo smooth-scrolls to its primary playbook step, highlights every related step and provides a compact step navigator. Each step links into the full saved dashboard. Keyboard focus follows the destination; reduced-motion preferences disable autoplay and animated scrolling. Motion stops when the hero is offscreen or the tab is hidden.
 
 Step 9 presents Pathworthy as the dedicated internal-link product and links to its separate experience. The existing sample link maps remain intact; an automated cross-product handoff is not implemented. The saved evidence panel remains below the hero with both properties and all three signal views. The rest of the page follows the same cream, yellow and black system, with clearer hierarchy, consistent cards, controls and form states.
 

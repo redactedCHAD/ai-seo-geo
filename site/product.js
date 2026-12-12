@@ -17,7 +17,7 @@
  ['treg','Treg','Connects the workflow to provider APIs and authorized Google accounts. Keeps research calls and source provenance in one workflow; new metered calls use the connected team’s balance.']
  ];
  const tip=document.createElement('div');tip.id='providerTooltip';tip.className='provider-tooltip';tip.role='tooltip';tip.hidden=true;document.body.append(tip);let pinned=null;
- const coreProviders=providers.filter(p=>!['serpapi','justoneapi'].includes(p[0]));
+ const coreProviders=providers.filter(p=>!['serpapi','justoneapi','treg'].includes(p[0]));
  if($('sourceOrbit'))$('sourceOrbit').innerHTML=coreProviders.map(([id,name])=>`<a class="orbit-source" href="#playbook-step-${window.SOURCE_STEPS[id][0]}" data-provider="${id}" data-playbook-source="${id}" aria-label="${esc(name)}: explore its playbook steps" draggable="false"><span class="orbit-face"><img src="/site/providers/${id}.png" alt="" width="34" height="34" draggable="false"></span><span class="orbit-name">${esc(name)}</span></a>`).join('');
  function hide(){tip.hidden=true;document.querySelectorAll('[data-provider]').forEach(b=>{b.setAttribute('aria-expanded','false');b.removeAttribute('aria-describedby');});pinned=null;}
  function show(button){const [,name,description]=providers.find(p=>p[0]===button.dataset.provider);tip.innerHTML=`<b>${esc(name)}</b>${esc(description)}`;tip.hidden=false;const r=button.getBoundingClientRect();tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-310))+'px';tip.style.top=Math.max(10,Math.min(r.bottom+10,window.innerHeight-tip.offsetHeight-12))+'px';button.setAttribute('aria-describedby',tip.id);button.setAttribute('aria-expanded','true');}

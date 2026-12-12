@@ -44,7 +44,7 @@ The worker runs with `INTEL_WORKER_ENABLED=true` and server Supabase variables i
 
 ## Deployment
 
-The splash includes a twelve-source orbit and linked twelve-step playbook, with role tooltips, multi-step highlighting, a sticky source navigator, grid/pause controls, drag momentum and reduced-motion handling. `site/playbook.js` owns the source-to-step mapping. The orbit is progressive UI around ordinary hash links; it makes no API calls. Step 9 links out to Pathworthy, while the original saved link-map tab is preserved. A live Pathworthy job handoff remains a separate production task.
+The splash includes a eleven-source orbit and linked twelve-step playbook, with role tooltips, multi-step highlighting, a sticky source navigator, grid/pause controls, drag momentum and reduced-motion handling. `site/playbook.js` owns the source-to-step mapping. The orbit is progressive UI around ordinary hash links; it makes no API calls. Step 9 links out to Pathworthy, while the original saved link-map tab is preserved. A live Pathworthy job handoff remains a separate production task.
 
 Netlify project: `seogeogo`, site ID `ac65e2d4-4275-4892-b3bc-95d3c071d383`. Build with `npm run build` and deploy only `publish/` plus `backend/functions`. The allowlisted build never publishes raw `data/`, `.env`, worker workspaces, `.git` or node_modules. The public dashboard intentionally includes the saved sample evidence already provided for the two published examples. It has no visitor OAuth access.
 
