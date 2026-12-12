@@ -942,7 +942,7 @@
                   </div>
                   <div class="mono" style="font-size:0.68rem;color:var(--muted);">${pt.lat}, ${pt.lng}</div>
                   <div style="font-size:0.76rem;color:var(--ink-2);">
-                    ${(pt.top3 || []).map(t => `<div><span class="mono">#${t.rank}</span> ${esc(t.title)} (${t.rating || '—'}★ · ${t.reviews || 0})</div>`).join('')}
+                    ${(pt.top3 || []).map(t => `<div><span class="mono">#${t.rank}</span> ${t.title ? esc(t.title) : `Map Pack #${t.rank}`} · <strong>${t.rating ? `${t.rating}★` : '—'}</strong>${t.reviews ? ` (${t.reviews} rev)` : ''}</div>`).join('')}
                   </div>
                 </div>
               `).join('')}
@@ -997,7 +997,7 @@
                   </div>
                   ${(cr.reviews || []).slice(0, 3).map(r => `
                     <div style="font-size:0.79rem;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:6px;">
-                      <strong>${esc(r.author)}</strong> (${r.rating}★ · ${esc(r.date)}): "${esc(r.snippet)}"
+                      <strong>${esc(r.author)}</strong> (${r.rating}★ · ${esc(r.date)}): "${esc(r.snippet)}${(r.snippet || '').length >= 235 ? '…' : ''}"
                     </div>
                   `).join('')}
                 </div>
