@@ -1,9 +1,9 @@
 window.SEO_DASHBOARD_DATA = {
-  "generatedAt": "2026-12-12T21:29:20.111Z",
+  "generatedAt": "2026-12-12T21:58:36.442Z",
   "tregCostSummary": {
     "startingBalanceUsd": 1,
-    "endingBalanceUsd": 0.5713,
-    "totalSpentUsd": 0.4287,
+    "endingBalanceUsd": 0.2016,
+    "totalSpentUsd": 0.7984,
     "gscCallsCostUsd": 0,
     "meteredBreakdown": [
       {
@@ -29,17 +29,27 @@ window.SEO_DASHBOARD_DATA = {
       {
         "step": "Step 5B (Gemini + Google AI Mode + Perplexity Sonar)",
         "costUsd": 0.083,
-        "notes": "26 live cross-engine AEO checks across 3 more AI engines"
+        "notes": "26 live cross-engine AEO checks across 3 AI engines"
       },
       {
-        "step": "Authority & Benchmarks (Moz DA/PA + Serpstat Overview & BL)",
-        "costUsd": 0.112,
-        "notes": "10 domains Moz URL metrics + Serpstat traffic & backlinks"
+        "step": "Step 5C (Claude Sonnet 5.5 Live Web — 6 runs)",
+        "costUsd": 0.227,
+        "notes": "5th AI engine (geo-localized to Littleton for SEOlittleton)"
       },
       {
-        "step": "Technical CWV & Local GEO (Lighthouse v13.4 + Serper Maps)",
-        "costUsd": 0.018,
-        "notes": "4 Lighthouse audits ($0.0035 ea) + 4 Google Maps Local Packs"
+        "step": "Authority, Backlink Intersect & Anchors (Moz + Serpstat + DataForSEO + SE Ranking)",
+        "costUsd": 0.163,
+        "notes": "10 domains Moz/Serpstat + 50 intersect gaps + anchor audit"
+      },
+      {
+        "step": "Technical CWV & Local GEO (Lighthouse + Serper Maps/Reviews + Local Falcon 3×3)",
+        "costUsd": 0.08,
+        "notes": "4 Lighthouse audits + 9-pt Local Falcon grid + 15 competitor reviews"
+      },
+      {
+        "step": "GTM Ad Spy, Outreach Emails & Community Monitor (Meta Ads + Tomba + Reddit/YouTube)",
+        "costUsd": 0.03,
+        "notes": "24 live competitor Meta ads + verified emails + 16 Reddit + 16 YouTube"
       }
     ]
   },
@@ -163,6 +173,70 @@ window.SEO_DASHBOARD_DATA = {
       "auth": "Treg Managed Key",
       "cost": "$0.0010 / query",
       "metrics": "Live Google Maps Local Pack Rankings, Star Ratings, Review Counts, Categories & Addresses"
+    },
+    {
+      "provider": "DataForSEO Backlinks",
+      "endpoint": "dataforseo.x.backlinks-domain-intersection-live",
+      "category": "Backlink Optimization",
+      "auth": "Treg Managed Key",
+      "cost": "$0.0242 / call",
+      "metrics": "Competitor Link Intersect — Referring Domains Linking to Rivals but NOT You"
+    },
+    {
+      "provider": "SE Ranking Backlinks",
+      "endpoint": "seranking.web.linking_domains.list & web.anchors.list",
+      "category": "Backlink & Anchor Audit",
+      "auth": "Treg Managed Key",
+      "cost": "$0.000179 / row",
+      "metrics": "Your Referring Domains, Inlink Rank, Follow/Nofollow & Anchor Text Distribution"
+    },
+    {
+      "provider": "DataForSEO (Claude 5.5)",
+      "endpoint": "dataforseo.x.ai-optimization-claude-llm-responses-live",
+      "category": "AEO · Claude Live Web",
+      "auth": "Treg Managed Key",
+      "cost": "~$0.011–$0.045 / run",
+      "metrics": "Live Anthropic Claude Sonnet 5.5 Web-Search Answers (Geo-Localized to Littleton for SEOlittleton)"
+    },
+    {
+      "provider": "Crawl4AI Meta Ad Library",
+      "endpoint": "crawl4ai.meta-ads.library.advertiser",
+      "category": "GTM · Competitor Ad Spy",
+      "auth": "Treg Managed Key",
+      "cost": "$0.00165 / advertiser",
+      "metrics": "Live Active Facebook & Instagram Ads, Copy, CTAs & Formats of Direct Competitors"
+    },
+    {
+      "provider": "Local Falcon",
+      "endpoint": "localfalcon.google.maps.rank",
+      "category": "GEO · 3x3 Map Heatmap",
+      "auth": "Treg Managed Key",
+      "cost": "$0.0064 / coordinate",
+      "metrics": "Neighborhood-Level 3x3 Google Maps Rank Grid Across Littleton, Highlands Ranch & Centennial"
+    },
+    {
+      "provider": "Serper Reviews API",
+      "endpoint": "serper.google.serp.reviews",
+      "category": "GEO · Review Mining",
+      "auth": "Treg Managed Key",
+      "cost": "$0.0010 / business",
+      "metrics": "Live Customer Reviews of Local Map Pack Leaders for Positioning & FAQ Mining"
+    },
+    {
+      "provider": "Tomba Email Finder",
+      "endpoint": "tomba.companies.emails.list",
+      "category": "GTM · Outreach Contacts",
+      "auth": "Treg Managed Key",
+      "cost": "$0.0089 / domain",
+      "metrics": "Verified Editor & Team Email Addresses for Step 12 AI-Cited Publication Outreach"
+    },
+    {
+      "provider": "Serper Google Videos",
+      "endpoint": "serper.google.serp.videos",
+      "category": "Community · YouTube",
+      "auth": "Treg Managed Key",
+      "cost": "$0.0010 / query",
+      "metrics": "Top Ranking YouTube Videos for Buyer Prompts (Step 12 Video & Comment Opportunities)"
     }
   ],
   "sites": {
@@ -280,7 +354,7 @@ window.SEO_DASHBOARD_DATA = {
         "aiTotalRuns": 15,
         "aiSovPct": 0,
         "allEnginesNamed": 0,
-        "allEnginesTotal": 28,
+        "allEnginesTotal": 31,
         "brandAccuracyRuns": 3,
         "brandAccuracyTotal": 3
       },
@@ -2713,7 +2787,7 @@ window.SEO_DASHBOARD_DATA = {
         ]
       },
       "step5": {
-        "provider": "4-Engine Live AEO Suite (Cloro ChatGPT/Gemini/AI Mode + DataForSEO Perplexity)",
+        "provider": "5-Engine Live AEO Suite (ChatGPT, Gemini, AI Mode, Perplexity, Claude 5.5)",
         "engineTotals": {
           "chatgpt": {
             "named": 0,
@@ -2738,6 +2812,12 @@ window.SEO_DASHBOARD_DATA = {
             "cited": 0,
             "total": 3,
             "source": "dataforseo.x.ai-optimization-perplexity-llm-responses-live"
+          },
+          "claude": {
+            "named": 0,
+            "cited": 0,
+            "total": 3,
+            "source": "dataforseo.x.ai-optimization-claude-llm-responses-live"
           }
         },
         "fourEngineMatrix": [
@@ -2794,6 +2874,13 @@ window.SEO_DASHBOARD_DATA = {
                 "marketingo.com"
               ],
               "excerpt": "For a growth-stage consumer or ecommerce brand, the strongest shortlist is **Chamber Media, Darkroom, Pilothouse, inBeat, MuteSix, and Kynship**. They combine short-form/UGC production with Meta testing or media buying—rather than treating video as a standalone brand-content project.\n\n| Agency | Best fit | Why consider it |\n|---|---|---|\n| **Chamber Media** | Ecommerce brands wanting one integrated partner | Produces short-form video, UGC, long-form video, and statics, while also providing ad buyers and campaign management. Its published minimum is roughly $5,000–$10,000/month, excluding media.[1][2] |\n| **Darkroom** | Larger consumer brands needing full-funnel growth support | Combines UGC, motion, static, AI, and higher-production creative with paid media and broader growth services. It is generally positioned for more established brands.[1][7] |\n| **Pilothouse** | DTC brands wanting c"
+            },
+            "claude": {
+              "named": 0,
+              "cited": 0,
+              "total": 1,
+              "topDomains": [],
+              "excerpt": "I'll search for current information on this topic."
             }
           },
           {
@@ -2848,6 +2935,13 @@ window.SEO_DASHBOARD_DATA = {
                 "digitalmindsagency.com"
               ],
               "excerpt": "**Autom8 Agency** builds paid social creative and high-converting landing pages together as one connected client-acquisition system. Its offering combines strategy, creative, media buying, funnels, and automation, with ads and landing pages designed, built, and optimized as one machine.[1]"
+            },
+            "claude": {
+              "named": 0,
+              "cited": 0,
+              "total": 1,
+              "topDomains": [],
+              "excerpt": "Let me search for this."
             }
           },
           {
@@ -2903,6 +2997,13 @@ window.SEO_DASHBOARD_DATA = {
                 "inbeat.agency"
               ],
               "excerpt": "Choose the agency that can demonstrate a repeatable **creative-testing and learning loop**, not merely attractive ads or a polished portfolio. The strongest partner links each concept to Meta results, quickly iterates winners, and has a production model suited to your budget and volume.[1][5]\n\n## 1. Define what you need\n\nDecide whether you need:\n\n- **Creative only:** Your existing media buyer runs campaigns.\n- **Creative plus testing support:** The agency produces assets and helps interpret results.\n- **Full-service Meta management:** The agency handles creative, media buying, optimization, and reporting.\n\nAlso identify your main bottleneck: new concepts, UGC creators, static ads, video editing, landing-page alignment, or declining creative performance.\n\n## 2. Evaluate the testing system\n\nAsk each agency:\n\n- How many **distinct concepts**, not merely resized assets, will you receive mont"
+            },
+            "claude": {
+              "named": 0,
+              "cited": 0,
+              "total": 1,
+              "topDomains": [],
+              "excerpt": "Choosing a performance creative agency for Meta ads comes down to a few things. This is based on general best practices rather than a search, so I can look up current Meta platform specifics if you'd like.\n\n## 1. Clarify what you actually need\n- **Creative production only** (static, video, UGC) vs. **full-funnel** (creative strategy + media buying + analytics).\n- Your bottleneck: Is it creative volume, creative quality/insight, or media buying and measurement?\n- Budget range and monthly ad spend. Many agencies have minimums, and fees are often a % of spend or a flat retainer plus production costs.\n\n## 2. Evaluate their creative process, not just their portfolio\n- **Testing methodology:** How do they structure tests (concepts vs. iterations, hooks, formats)? How many new concepts per month?\n- **Research and insight:** Do they mine customer reviews, ad libraries, and comments, or just follow trends?\n- **Iteration loops:** How do they turn"
             }
           },
           {
@@ -2944,7 +3045,8 @@ window.SEO_DASHBOARD_DATA = {
               ],
               "excerpt": "There is no single \"best\" boutique agency for every business, as the right fit depends on your industry and budget,\n\n9AM\n\nis my top pick for consumer/DTC brands needing high-volume creative, while\n\nKonstruct Digital\n\nstands out for B2B companies.\n\nCombining paid media, short-form video, and conversion web design under one roof works best when an agency treats ad creative and landing pages as a single feedback loop rather than disconnected services. Commenters on\n\nReddit's r/digital_marketing\n\nemphasize that smaller boutique shops typically deliver closer collaboration and faster creative iteration than bloated, generalist firms.\n\nTop Boutique Agencies by Focus\n\n9AM\n\nBest for: Direct-to-consumer (DTC) and e-commerce brands bottlenecked by ad creative volume.\nCore strengths: Runs media buying, short-form UGC production, and creator whitelisting as a single unified loop (~50 employees, NYC-"
             },
-            "perplexity": null
+            "perplexity": null,
+            "claude": null
           },
           {
             "question": "How much does a paid social creative and media buying agency typically cost?",
@@ -2987,7 +3089,8 @@ window.SEO_DASHBOARD_DATA = {
               ],
               "excerpt": "A full-service paid social creative and media buying agency typically costs $3,000 to $15,000+ per month in agency fees, separate from your actual ad spend.\n\nBecause you are bundling both media buying (campaign management, audience targeting, optimization) and performance creative (static graphics, video editing, UGC production), pricing depends heavily on your monthly ad budget and the volume of ad creatives required.\n\nCommon Pricing Models\n\nAgencies generally structure combined creative and media buying engagements in one of three ways:\n\nPricing Model\nTypical Cost\nHow It Works\nFlat Monthly Retainer\n$3,000 – $15,000+ / mo\nA fixed monthly fee covering a set number of ad creatives (e.g., 8–20 assets/month) and campaign management up to a certain ad spend cap.\nPercentage of Ad Spend\n10% – 20% of spend\nScales with your budget (often sliding down to 8%–12% if you spend over $100k/month). Usu"
             },
-            "perplexity": null
+            "perplexity": null,
+            "claude": null
           }
         ],
         "questions": [
@@ -3721,6 +3824,792 @@ window.SEO_DASHBOARD_DATA = {
           "connected": true,
           "status": "paused_by_treg",
           "note": "Google Business Profile API is connected on your Treg account, currently paused pending Google API approval (auto-enables once approved)."
+        },
+        "v2": {
+          "domain": "distropixel.com",
+          "collectedAt": "2026-12-12T21:56:56.709Z",
+          "backlinks": {
+            "intersect": [
+              {
+                "referringDomain": "groas.com",
+                "rank": 83,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 66
+              },
+              {
+                "referringDomain": "knowlify.com",
+                "rank": 68,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 309
+              },
+              {
+                "referringDomain": "theprevailing.com",
+                "rank": 67,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 240
+              },
+              {
+                "referringDomain": "getkoro.app",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 10
+              },
+              {
+                "referringDomain": "leaptimes.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "podvector.ai",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 11
+              },
+              {
+                "referringDomain": "totoonepick.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "demirlaw.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "impactorigins.co",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 11
+              },
+              {
+                "referringDomain": "newsvalley.net",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "clinto.shop",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "glamourtribune.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "segwise.ai",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 31
+              },
+              {
+                "referringDomain": "teaserspublichouse.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "jake.eu",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 4
+              },
+              {
+                "referringDomain": "onlinegamblingbonus.online",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "wioutlet.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "bomcaminho.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "agnostify.com",
+                "rank": 54,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 5
+              },
+              {
+                "referringDomain": "cmotribune.com",
+                "rank": 15,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 24
+              },
+              {
+                "referringDomain": "listedagencies.com",
+                "rank": 13,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 14
+              },
+              {
+                "referringDomain": "superdirector.app",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "darkroomagency.com"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 5
+              },
+              {
+                "referringDomain": "wavemaker.io",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 2
+              },
+              {
+                "referringDomain": "sheconverts.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 7
+              },
+              {
+                "referringDomain": "huntob.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "biddyco.com",
+                  "inbeat.agency"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 2
+              }
+            ],
+            "refDomains": [
+              {
+                "domain": "zachbcv.com",
+                "backlinks": 4,
+                "dofollow": 4,
+                "inlinkRank": 12,
+                "firstSeen": "2026-11-08"
+              },
+              {
+                "domain": "zachb.lovable.app",
+                "backlinks": 1,
+                "dofollow": 1,
+                "inlinkRank": 97,
+                "firstSeen": "2026-08-04"
+              },
+              {
+                "domain": "outclaw.xyz",
+                "backlinks": 140,
+                "dofollow": 140,
+                "inlinkRank": 28,
+                "firstSeen": "2026-08-03"
+              }
+            ],
+            "anchors": [
+              {
+                "anchor": "DistroPixel",
+                "backlinks": 141,
+                "refdomains": 2,
+                "dofollow": 141,
+                "nofollow": 0
+              },
+              {
+                "anchor": "DistroPixel profile founder bio",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "Open site",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "Distro Pixel Digital Media Marketing",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "03 / 05 distropixel.com DistroPixel Independent digital media strategy, creative production, websites, and measurement. Visit DistroPixel",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              }
+            ]
+          },
+          "claudeRuns": [
+            {
+              "engine": "Claude Sonnet (Live Web)",
+              "prompt": "What are the best creative agencies for Meta ads and short-form video production for growth-stage brands?",
+              "ok": true,
+              "brandNamed": false,
+              "siteCited": false,
+              "cost": 0.04532,
+              "topDomains": [],
+              "excerpt": "I'll search for current information on this topic."
+            },
+            {
+              "engine": "Claude Sonnet (Live Web)",
+              "prompt": "Who builds high-converting paid social creative and landing pages together as one connected system?",
+              "ok": true,
+              "brandNamed": false,
+              "siteCited": false,
+              "cost": 0.044946,
+              "topDomains": [],
+              "excerpt": "Let me search for this."
+            },
+            {
+              "engine": "Claude Sonnet (Live Web)",
+              "prompt": "How do I choose a performance creative agency for Meta ad campaigns?",
+              "ok": true,
+              "brandNamed": false,
+              "siteCited": false,
+              "cost": 0.010624,
+              "topDomains": [],
+              "excerpt": "Choosing a performance creative agency for Meta ads comes down to a few things. This is based on general best practices rather than a search, so I can look up current Meta platform specifics if you'd like.\n\n## 1. Clarify what you actually need\n- **Creative production only** (static, video, UGC) vs. **full-funnel** (creative strategy + media buying + analytics).\n- Your bottleneck: Is it creative volume, creative quality/insight, or media buying and measurement?\n- Budget range and monthly ad spend. Many agencies have minimums, and fees are often a % of spend or a flat retainer plus production costs.\n\n## 2. Evaluate their creative process, not just their portfolio\n- **Testing methodology:** How do they structure tests (concepts vs. iterations, hooks, formats)? How many new concepts per month?\n- **Research and insight:** Do they mine customer reviews, ad libraries, and comments, or just follow trends?\n- **Iteration loops:** How do they turn"
+            }
+          ],
+          "metaAds": [
+            {
+              "competitor": "biddyco.com",
+              "activeCount": 6,
+              "ads": [
+                {
+                  "pageName": "Biddyco Advertising",
+                  "body": "If you're in charge of marketing/advertising at your company, read this to level up.",
+                  "cta": "See details",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1081609137976230",
+                  "linkUrl": "https://biddyco.com/newsletter",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Biddyco Advertising",
+                  "body": "Go behind-the-scenes on how top brands are scaling on FB and TikTok ads. \n\nEach morning we send an ad example, what makes it work and how to apply the takeaways to your campaigns. Join now to get tomorrow's and all 465+ back issues.\n\nRead by marketers and foun",
+                  "cta": "Sign up",
+                  "format": "dco",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=921069427623245",
+                  "linkUrl": "https://biddyco.com/daily-fb",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Biddyco Advertising",
+                  "body": "Go behind-the-scenes on how top brands are scaling on FB and TikTok ads. \n\nEach morning we send an ad example, what makes it work and how to apply the takeaways to your campaigns. Join now to get tomorrow's and all 465+ back issues.\n\nRead by marketers and foun",
+                  "cta": "Sign up",
+                  "format": "dco",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1760098098642698",
+                  "linkUrl": "https://biddyco.com/daily-fb",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Biddyco Advertising",
+                  "body": "If you're in charge of marketing/advertising at your company, read this to level up.",
+                  "cta": "See details",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=970178506106030",
+                  "linkUrl": "https://biddyco.com/newsletter",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Biddyco Advertising",
+                  "body": "We specialize in helping brands above $100,000/month in ad spend on Meta unlock their next level of scale. \n\nWe have a small US-based, senior creative team. No outsourcing to beginner designers or heavy hand holding required from you.\n\nWe design within the ful",
+                  "cta": "Learn more",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1511884264201468",
+                  "linkUrl": "http://biddyco.com/scale",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Biddyco Advertising",
+                  "body": "On paid social, most brands are focused on testing tiny tweaks. A new hook, a different headline, but small tests find small wins. Biddyco tests big, different ideas because one big swing can drastically scale your account.\n\nWe specialize in helping brands abo",
+                  "cta": "Learn more",
+                  "format": "dco",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1353768973486294",
+                  "linkUrl": "https://www.biddyco.com/creative-agency-meta-ads",
+                  "isActive": true
+                }
+              ],
+              "warning": "module: meta-ads-advertiser: 'biddyco.com' is the page Biddyco Advertising (id 682523061826966): 16 of 16 ads in a search for 'biddyco.com' link to biddyco.com"
+            },
+            {
+              "competitor": "darkroomagency.com",
+              "activeCount": 6,
+              "ads": [
+                {
+                  "pageName": "Darkroom",
+                  "body": "Why is every supplement a gummy now? 🍬\n\nThe supplement industry is in an arms race and that race is actually not solely to formulate better products but to innovate on format.\n\nWe’re in the format-first era for the supplement industry. \n\nTaste, convenience, a",
+                  "cta": "See details",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1839557057292154",
+                  "linkUrl": "https://www.darkroomagency.com/",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Darkroom",
+                  "body": "Your marketing plan doesn’t go anywhere without a position.  I go in depth on this in my new Art of Advertising YouTube, drop “position” below and I will send a link! Design by the team at @darkroomagency",
+                  "cta": "Contact us",
+                  "format": "carousel",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1107546415307667",
+                  "linkUrl": "https://www.darkroomagency.com/services/paid-media",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Darkroom",
+                  "body": "The changing nature of sports content and sports marketing from brands to teams to athletes is one of the most interesting niches to deploy cutting edge creative direction and creative strategy.  Drop “sports” below for the deep dive video.",
+                  "cta": "Contact us",
+                  "format": "carousel",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1872606207430048",
+                  "linkUrl": "https://www.darkroomagency.com/services/growth-strategy",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Darkroom",
+                  "body": "How to think about brand marketing content first in a way that actually resonates - full YouTube on this out now, drop network below for the video",
+                  "cta": "Contact us",
+                  "format": "carousel",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=4478988222352014",
+                  "linkUrl": "https://www.darkroomagency.com/",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Darkroom",
+                  "body": "Rating email design with @darkroomagency \n\nSources: WordStream, Clique Studios, CleverTap, OneSignal, Business of Apps, Sassy Scents, OptiMonk, Schindler & Yalch, Oppenheimer et al, Diamond Store, NextAfter",
+                  "cta": "Contact us",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1824013105606476",
+                  "linkUrl": "https://www.darkroomagency.com/services/retention",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Darkroom",
+                  "body": "Rating email design with @darkroomagency \n\nSources: WordStream, Clique Studios, CleverTap, OneSignal, Business of Apps, Sassy Scents, OptiMonk, Schindler & Yalch, Oppenheimer et al, Diamond Store, NextAfter",
+                  "cta": "See details",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1870211747538755",
+                  "linkUrl": "https://www.darkroomagency.com/services/retention",
+                  "isActive": true
+                }
+              ],
+              "warning": "module: meta-ads-advertiser: 'darkroomagency.com' is the page 1658327084265632 (from the store)"
+            },
+            {
+              "competitor": "inbeat.agency",
+              "activeCount": 6,
+              "ads": [
+                {
+                  "pageName": "inBeat",
+                  "body": "You have creator content. Now give it a performance strategy. Learn how to brief for conversion, test with structure and measure creator ads against CPA and ROAS. Get the free inBeat playbook.",
+                  "cta": "Download",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1425269529712552",
+                  "linkUrl": "https://notes.fieldtrip.agency/webinar-slides",
+                  "isActive": true
+                },
+                {
+                  "pageName": "inBeat",
+                  "body": "Better creator ads start before the shoot—and improve after the results come in. Get inBeat’s end-to-end framework for research, casting, briefing, testing and measurement. The full deck is free.",
+                  "cta": "Download",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1620751165719415",
+                  "linkUrl": "https://notes.fieldtrip.agency/webinar-slides",
+                  "isActive": true
+                },
+                {
+                  "pageName": "inBeat",
+                  "body": "A creator-led strategy sounds great. What does the team actually do on Monday? Get the free inBeat deck covering who to cast, how to brief, what to test and how to measure the results.",
+                  "cta": "Download",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=3272948152916346",
+                  "linkUrl": "https://notes.fieldtrip.agency/webinar-slides",
+                  "isActive": true
+                },
+                {
+                  "pageName": "inBeat",
+                  "body": "Turn creator content into a channel you can measure. Get inBeat’s free 76-page playbook for casting the right creators, briefing better ads, testing with structure and measuring performance. Swipe for a look inside.",
+                  "cta": "Download",
+                  "format": "carousel",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1811886699958061",
+                  "linkUrl": "https://notes.fieldtrip.agency/webinar-slides",
+                  "isActive": true
+                },
+                {
+                  "pageName": "inBeat",
+                  "body": "Turn creator content into a channel you can measure. Get inBeat’s free 76-page playbook for casting the right creators, briefing better ads, testing with structure and measuring performance. Swipe for a look inside.",
+                  "cta": "Download",
+                  "format": "carousel",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1147907804384327",
+                  "linkUrl": "https://notes.fieldtrip.agency/webinar-slides",
+                  "isActive": true
+                },
+                {
+                  "pageName": "inBeat",
+                  "body": "Turn creator content into a channel you can measure. Get inBeat’s free 76-page playbook for casting the right creators, briefing better ads, testing with structure and measuring performance. Swipe for a look inside.",
+                  "cta": "Download",
+                  "format": "carousel",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=2370120253816531",
+                  "linkUrl": "https://notes.fieldtrip.agency/webinar-slides",
+                  "isActive": true
+                }
+              ],
+              "warning": "module: meta-ads-advertiser: 'inbeat.agency' is the page 2276653502658749 (from the store)"
+            },
+            {
+              "competitor": "flighted.co",
+              "activeCount": 6,
+              "ads": [
+                {
+                  "pageName": "Flighted",
+                  "body": "🚨SaaS brands doing $1mil-$20mil in annual revenue🚨\n\nCold email is dead. Meta's targeting is where SaaS is actually scaling.\n\nFlighted fills the gaps with performance marketing, ad creative, and landing pages to capture that paid social arbitrage.\n\nTrusted by",
+                  "cta": "Learn more",
+                  "format": "dco",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=3607036892808003",
+                  "linkUrl": "https://www.flighted.co/start-2",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Flighted",
+                  "body": "🚨SaaS brands doing $1mil-$20mil in annual revenue🚨 \n\nAre your Apollo cold outbound campaigns not driving the results you expected? That's because the days of scalable cold email are over. Meta's targeting has become so sophisticated, the fastest growing SaaS",
+                  "cta": "Learn more",
+                  "format": "image",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1870889990771657",
+                  "linkUrl": "https://www.flighted.co/start-2",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Flighted",
+                  "body": "Yes, Meta Ads can grow SaaS businesses and find you enterprise customers.\n\nYour dream enterprise SaaS customer is spending more time on Instagram than they are on LinkedIn. So why don't you meet them there?\n\nThe days of scalable cold email are numbered - compe",
+                  "cta": "See details",
+                  "format": "image",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=4631487717092140",
+                  "linkUrl": "https://www.flighted.co/start-2",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Flighted",
+                  "body": "🚨SaaS brands doing $1mil-$20mil in annual revenue🚨 \n\nAre your Apollo cold outbound campaigns not driving the results you expected? That's because the days of scalable cold email are over. Meta's targeting has become so sophisticated, the fastest growing SaaS",
+                  "cta": "Learn more",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1509762671065249",
+                  "linkUrl": "https://www.flighted.co/start-2",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Flighted",
+                  "body": "Yes, Meta Ads can grow SaaS businesses and find you enterprise customers.\n\nYour dream enterprise SaaS customer is spending more time on Instagram than they are on LinkedIn. So why don't you meet them there?\n\nThe days of scalable cold email are numbered - compe",
+                  "cta": "Learn more",
+                  "format": "image",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1706309064341670",
+                  "linkUrl": "https://www.flighted.co/start-2",
+                  "isActive": true
+                },
+                {
+                  "pageName": "Flighted",
+                  "body": "🚨SaaS brands doing $1mil-$20mil in annual revenue🚨 \n\nAre your Apollo cold outbound campaigns not driving the results you expected? That's because the days of scalable cold email are over. Meta's targeting has become so sophisticated, the fastest growing SaaS",
+                  "cta": "Learn more",
+                  "format": "video",
+                  "adUrl": "https://www.facebook.com/ads/library/?id=1693429785838192",
+                  "linkUrl": "https://www.flighted.co/start-2",
+                  "isActive": true
+                }
+              ],
+              "warning": "module: meta-ads-advertiser: 'flighted.co' is the page Flighted (id 107781232023815): 15 of 26 ads in a search for 'flighted.co' link to flighted.co"
+            }
+          ],
+          "geoGrid": [],
+          "competitorReviews": [],
+          "outreachContacts": [
+            {
+              "domain": "fifthdimension.agency",
+              "company": "Fifth Dimension",
+              "pattern": "",
+              "totalFound": 1,
+              "emails": [
+                {
+                  "email": "umer@fifthdimension.agency",
+                  "name": "Farooq Umer",
+                  "position": "Founder",
+                  "confidence": 51
+                }
+              ]
+            },
+            {
+              "domain": "reverbico.com",
+              "company": "ReVerb",
+              "pattern": "{first}",
+              "totalFound": 2,
+              "emails": [
+                {
+                  "email": "david@reverbico.com",
+                  "name": "David Roberts",
+                  "position": "Founder",
+                  "confidence": 99
+                },
+                {
+                  "email": "lily@reverbico.com",
+                  "name": "Lily Roberts",
+                  "position": "Senior Marketing Strategist",
+                  "confidence": 99
+                }
+              ]
+            }
+          ],
+          "communityMonitor": {
+            "redditThreads": [
+              {
+                "query": "best meta ads creative agency",
+                "subreddit": "r/agency",
+                "title": "Any meta ads agencies that ran meta ads to get clients?",
+                "url": "https://www.reddit.com/r/agency/comments/1qfvajs/any_meta_ads_agencies_that_ran_meta_ads_to_get/",
+                "snippet": "Hey just asking any meta ads agencies out there targeting local businesses how your experience was with and if you ran meta ads for client acquisition. ..."
+              },
+              {
+                "query": "best meta ads creative agency",
+                "subreddit": "r/FacebookAds",
+                "title": "Meta Ad Creative Company Recommendations",
+                "url": "https://www.reddit.com/r/FacebookAds/comments/1jc49ay/meta_ad_creative_company_recommendations/",
+                "snippet": "Sites like magritte.co, ADMKR and others have tons of templates, so you can make dozens of ads daily. Plus, magritte.co has a huge library of ...Read more"
+              },
+              {
+                "query": "best meta ads creative agency",
+                "subreddit": "r/FacebookAds",
+                "title": "Looking for recommendations for a Meta Ads agency",
+                "url": "https://www.reddit.com/r/FacebookAds/comments/1vhhg49/looking_for_recommendations_for_a_meta_ads_agency/",
+                "snippet": "At OmiHub SMM Online Marketing And Seo Guru, we work across digital marketing, e-commerce optimization and paid advertising."
+              },
+              {
+                "query": "best meta ads creative agency",
+                "subreddit": "r/FacebookAds",
+                "title": "Hire a digital marketing agency or freelancer for Meta ads? ...",
+                "url": "https://www.reddit.com/r/FacebookAds/comments/1m7pt2a/hire_a_digital_marketing_agency_or_freelancer_for/",
+                "snippet": "Best platforms to find Meta ads freelancers. Hiring a digital marketing agency ~$2–4.4K/month AUD) to manage ad spend up to $20k/ month. Goal: ..."
+              },
+              {
+                "query": "performance creative agency paid social",
+                "subreddit": "r/marketing",
+                "title": "I got into performance marketing and it turned out much ...",
+                "url": "https://www.reddit.com/r/marketing/comments/qiq8xg/i_got_into_performance_marketing_and_it_turned/",
+                "snippet": "Hello. In March, with budget of around ~100$ spent on domain, i started my single person creative studio. Things were moving really fast since then, ..."
+              },
+              {
+                "query": "performance creative agency paid social",
+                "subreddit": "r/SocialMediaMarketing",
+                "title": "What are some trusted legit A+ social media marketing ...",
+                "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/18gblts/what_are_some_trusted_legit_a_social_media/",
+                "snippet": "I need someone to help me either learn or design engaging native content for TikTok, insta, etc. And run effective ads. Can i learn by trial and error? ..."
+              },
+              {
+                "query": "performance creative agency paid social",
+                "subreddit": "r/DigitalMarketing",
+                "title": "Ran a performance agency for the last 7 years",
+                "url": "https://www.reddit.com/r/DigitalMarketing/comments/1v0wyoi/ran_a_performance_agency_for_the_last_7_years/",
+                "snippet": "For the last 7 years I ran a performance marketing agency, worked with around 130 brands in the $1.5M to $20M/year revenue bracket.Read more"
+              },
+              {
+                "query": "performance creative agency paid social",
+                "subreddit": "r/marketing",
+                "title": "Pay for performance ad creative agencies - What's the catch?",
+                "url": "https://www.reddit.com/r/marketing/comments/1bdrlxi/pay_for_performance_ad_creative_agencies_whats/",
+                "snippet": "I'm talking to a company who only gets paid when their ad creatives outperform our old creatives. Is this a legit business model, or is this some sort ..."
+              }
+            ],
+            "youtubeVideos": [
+              {
+                "query": "meta ads creative strategy agency 2026",
+                "url": "https://www.youtube.com/watch?v=HTSNyMraMmg",
+                "title": "The Best Meta Ads Creative Strategy for 2026",
+                "channel": "Christian Jamal",
+                "publishedAt": "Oct 5, 2026",
+                "duration": "29:17",
+                "description": "Click2Client: https://go.christianjamal.com/l/MfbD5aI. Want to work with me 1-on-1? https://go.christianjamal.com/l/lHHJw7Q"
+              },
+              {
+                "query": "meta ads creative strategy agency 2026",
+                "url": "https://www.youtube.com/watch?v=ylK8rN9eJ3g",
+                "title": "Exactly How We Took an Agency From $20K to $100K/m With ...",
+                "channel": "Dr. Matt Shiver",
+                "publishedAt": "4 days ago",
+                "duration": "27:07",
+                "description": "Comments · The Only Meta Ads Guide You'll Ever Need (in 2027) · How to Get Your First 10 Customers · Copy This Facebook Ad Creative Strategy, It'll ..."
+              },
+              {
+                "query": "meta ads creative strategy agency 2026",
+                "url": "https://www.youtube.com/watch?v=Z-XpsktQLeU",
+                "title": "This NEW Meta Ad Creative Strategy is Dominating in 2026",
+                "channel": "Jacob Mamrak",
+                "publishedAt": "1 week ago",
+                "duration": "24:57",
+                "description": "... agency, sell coaching or consulting, or run any business that ... This NEW Meta Ad Creative Strategy is Dominating in 2026. @Jacobmamrak ..."
+              },
+              {
+                "query": "meta ads creative strategy agency 2026",
+                "url": "https://www.youtube.com/watch?v=vUbLw80KTpo",
+                "title": "Meta Ads Creative Strategy in 2026: The Full System",
+                "channel": "Blue Sense Digital",
+                "publishedAt": "May 10, 2026",
+                "duration": "2:20:28",
+                "description": "m+ p/yr brands get a free audit here: https://bsd.bluesensedigital.com.au/free-audit Performance marketers apply here to become a part of ..."
+              },
+              {
+                "query": "paid social short form video ad production",
+                "url": "https://www.youtube.com/watch?v=QNXp1h5QSlw",
+                "title": "One Video, 8 Social Channels, One Paid Ad, 30 Minutes",
+                "channel": "Dubb Support",
+                "publishedAt": "2 weeks ago",
+                "duration": "5:35",
+                "description": "Five new clients in 30 days, built as a sequence rather than a hope (https://dubb.us/uuLFT). The goal is stated plainly at the top: generate ..."
+              },
+              {
+                "query": "paid social short form video ad production",
+                "url": "https://www.youtube.com/watch?v=DEtyuNzfK8s",
+                "title": "How to Get Paid to Create Short Videos for Brands (Quit Your 9 ...",
+                "channel": "Megan Collier",
+                "publishedAt": "Mar 6, 2025",
+                "duration": "10:00",
+                "description": "everyday people (no followers needed!) to create simple videos for their ads and social media. It's called UGC (User-Generated Content), and ..."
+              },
+              {
+                "query": "paid social short form video ad production",
+                "url": "https://www.youtube.com/watch?v=8ZsQIa-LBIQ",
+                "title": "How to Make Your Short Form Content go Viral on Every Platform",
+                "channel": "HubSpot Marketing",
+                "publishedAt": "Apr 15, 2025",
+                "duration": "12:38",
+                "description": "Want to Master Short Form Content? Get our ultimate guide here* https://clickhubspot.com/o6uh Short-form video isn't optional anymore, ..."
+              },
+              {
+                "query": "paid social short form video ad production",
+                "url": "https://www.youtube.com/watch?v=ajyPv9u6Yzc",
+                "title": "How To Master Paid Social Media Advertising Like A Pro",
+                "channel": "LYFE Marketing",
+                "publishedAt": "Sep 2, 2026",
+                "duration": "14:24",
+                "description": "... advertising dollars into revenue. So in this video, I'm going to walk you through the strategies we use when managing paid social campaigns for ..."
+              }
+            ]
+          }
         }
       }
     },
@@ -3837,7 +4726,7 @@ window.SEO_DASHBOARD_DATA = {
         "aiTotalRuns": 15,
         "aiSovPct": 60,
         "allEnginesNamed": 14,
-        "allEnginesTotal": 28,
+        "allEnginesTotal": 31,
         "brandAccuracyRuns": 3,
         "brandAccuracyTotal": 3
       },
@@ -6592,7 +7481,7 @@ window.SEO_DASHBOARD_DATA = {
         ]
       },
       "step5": {
-        "provider": "4-Engine Live AEO Suite (Cloro ChatGPT/Gemini/AI Mode + DataForSEO Perplexity)",
+        "provider": "5-Engine Live AEO Suite (ChatGPT, Gemini, AI Mode, Perplexity, Claude 5.5)",
         "engineTotals": {
           "chatgpt": {
             "named": 9,
@@ -6617,6 +7506,12 @@ window.SEO_DASHBOARD_DATA = {
             "cited": 3,
             "total": 3,
             "source": "dataforseo.x.ai-optimization-perplexity-llm-responses-live"
+          },
+          "claude": {
+            "named": 0,
+            "cited": 0,
+            "total": 3,
+            "source": "dataforseo.x.ai-optimization-claude-llm-responses-live"
           }
         },
         "fourEngineMatrix": [
@@ -6671,6 +7566,13 @@ window.SEO_DASHBOARD_DATA = {
                 "app.dealroom.co"
               ],
               "excerpt": "For a **Littleton home-service business**, the strongest local shortlist is:\n\n1. **Homerankr** — Best fit for small, owner-operated contractors. It is based in Littleton and focuses exclusively on HVAC, plumbing, roofing, remodeling, pool, and electrical companies, combining Google Maps, service pages, reviews, and AI-search visibility.[1]\n2. **SEO Littleton** — Best for a hands-on local partner. The owner personally handles strategy and implementation, with services covering Google Business Profiles, local service pages, reviews, listings, website conversion, and AI-search visibility.[2]\n3. **Clicta** — Best broader agency option. Its Littleton office serves south-metro service businesses and specifically lists HVAC, plumbing, roofing, electrical, and construction among its core markets.[3]\n4. **Firestarter SEO** — Best for established businesses seeking a larger SEO program. It offers "
+            },
+            "claude": {
+              "named": 0,
+              "cited": 0,
+              "total": 1,
+              "topDomains": [],
+              "excerpt": "I'll search for information on local SEO companies serving home service businesses in the Littleton, Colorado area."
             }
           },
           {
@@ -6726,6 +7628,13 @@ window.SEO_DASHBOARD_DATA = {
                 "eskore.ca"
               ],
               "excerpt": "Local SEO in **Littleton and Denver typically costs $800–$1,500 per month for a single-location business** in a moderately competitive industry. Highly competitive categories—such as legal, medical, roofing, HVAC, and personal injury—often run **$2,000–$3,000+ per month**.[3]\n\nTypical pricing:\n\n- **Basic/DIY-supported local SEO:** $250–$750/month, usually focused on Google Business Profile work, citations, and limited optimization.[2][4]\n- **Standard single-location campaign:** $800–$1,500/month for profile management, local pages, technical fixes, review support, and reporting.[1][3]\n- **Competitive Denver-market campaign:** $1,500–$3,000/month, often including ongoing content, link building, conversion optimization, and competitor tracking.[3][8]\n- **Multiple cities or locations:** $3,000–$5,000+ per month.[3]\n- **One-time setup or website work:** approximately $395 for a basic Google "
+            },
+            "claude": {
+              "named": 0,
+              "cited": 0,
+              "total": 1,
+              "topDomains": [],
+              "excerpt": "I'll search for current local SEO pricing in both areas."
             }
           },
           {
@@ -6776,6 +7685,13 @@ window.SEO_DASHBOARD_DATA = {
                 "foundationdigitalstrategies.com"
               ],
               "excerpt": "For most Littleton businesses, **SEO Littleton (Zach Bailey)** is the strongest first choice: it is locally based, owner-led, explicitly focused on Google Business Profile and Maps visibility, and publishes clear pricing—**$395 for GBP setup** and **$995/month for local growth**, with no long contract.[2]\n\nConsider these alternatives based on your needs:\n\n- **Eye To Ad Media / SEO Littleton CO** — better if you want a larger Denver-based agency with broader technical SEO, listings, reviews, and AI-search services. It reports 20+ years of marketing experience and an A+ BBB rating.[3]\n- **Carbon Automations** — best for trades businesses that also need missed-call handling, appointment booking, and AI receptionist services; its local marketing plan is listed at $297/month.[5]\n- **28 Circles** — a niche option for asphalt and sealcoating contractors, with GBP posts, photos, videos, and revi"
+            },
+            "claude": {
+              "named": 0,
+              "cited": 0,
+              "total": 1,
+              "topDomains": [],
+              "excerpt": "I'll search for current information on Google Business Profile agencies serving the Littleton, CO area."
             }
           },
           {
@@ -6813,7 +7729,8 @@ window.SEO_DASHBOARD_DATA = {
               ],
               "excerpt": "The top SEO agencies in and around Highlands Ranch and Littleton include Mavericks Marketing, ICAI Strategic AI + SEO, Elevation Marketing™, and ComXL Web Design. While several boutique firms operate directly inside these suburbs, nearby South Metro hubs like Centennial and the Denver Tech Center offer larger, specialized search agencies just minutes away.\n\nTop Agencies in Littleton\n\nMavericks Marketing\n\nBest For: Data-driven, full-funnel SEO, SEM audits, and legal or B2B marketing.\nApproach: Founded by former CMOs and VPs of Marketing, focusing on technical SEO audits, paid search alignment, and AI search visibility.\n\nElevation Marketing™\n\nBest For: Home services, roofers, HVAC, plumbers, and local contractors.\nApproach: Combines contractor-focused local SEO, PPC, secure website hosting, and lead-generation content strategies.\n\nICAI Strategic AI + SEO\n\nBest For: Local service businesses"
             },
-            "perplexity": null
+            "perplexity": null,
+            "claude": null
           },
           {
             "question": "How can a local service business in Littleton, CO get recommended by ChatGPT and Google AI Overviews?",
@@ -6855,7 +7772,8 @@ window.SEO_DASHBOARD_DATA = {
               ],
               "excerpt": "To get a local service business in Littleton, CO recommended by ChatGPT and Google AI Overviews, align identical business facts across all major directories, build dedicated Littleton service pages, and earn detailed, location-specific customer reviews.\n\nAI assistants cross-reference multiple sources rather than relying on a single ranking algorithm.\n\n1. Standardize Facts Across Directories\n\nSync core business details. Ensure your exact business name, address, phone number, hours, and service categories match identically across your website,\n\nGoogle Business Profile\n\n, Yelp, the BBB, Nextdoor, and trade-specific platforms like Angi.\n\nClaim your Bing Places listing. ChatGPT pulls heavily from Microsoft’s search index, making an accurate, verified Bing Places profile essential alongside your Google listing.\n\nVerify AI crawler access. Check your website’s robots.txt file and security plugin"
             },
-            "perplexity": null
+            "perplexity": null,
+            "claude": null
           }
         ],
         "questions": [
@@ -8136,6 +9054,940 @@ window.SEO_DASHBOARD_DATA = {
           "connected": true,
           "status": "paused_by_treg",
           "note": "Google Business Profile API is connected on your Treg account, currently paused pending Google API approval (auto-enables once approved)."
+        },
+        "v2": {
+          "domain": "seolittleton.com",
+          "collectedAt": "2026-12-12T21:57:44.317Z",
+          "backlinks": {
+            "intersect": [
+              {
+                "referringDomain": "usabusinesssearch.com",
+                "rank": 385,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 449577
+              },
+              {
+                "referringDomain": "storeboard.com",
+                "rank": 96,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 5
+              },
+              {
+                "referringDomain": "leaptimes.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "demirlaw.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "lawyersrules.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "newsvalley.net",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "glamourtribune.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "jake.eu",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "wioutlet.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "onlinegamblingbonus.online",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "teaserspublichouse.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "quiblo.shop",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "dailywritemagazine.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "ta88vn.one",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "recipefoodrevolution.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "onlinecasinogamesforrealmoneyusa.online",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "stromectol-europe.site",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 4
+              },
+              {
+                "referringDomain": "ku3933net22.click",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 4
+              },
+              {
+                "referringDomain": "autowellcar.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "merrigoldfinance.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 6
+              },
+              {
+                "referringDomain": "lorentius.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "theminee.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "topentreno.com",
+                "rank": 0,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "befoundseo.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 3,
+                "totalCompBacklinks": 3
+              },
+              {
+                "referringDomain": "tradercoach.us",
+                "rank": 51,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 4
+              },
+              {
+                "referringDomain": "united-local.com",
+                "rank": 23,
+                "competitorsLinked": [
+                  "eyetoad.com",
+                  "caseysseo.com"
+                ],
+                "competitorCount": 2,
+                "totalCompBacklinks": 2
+              }
+            ],
+            "refDomains": [
+              {
+                "domain": "agencywebatlas.com",
+                "backlinks": 4,
+                "dofollow": 0,
+                "inlinkRank": 0,
+                "firstSeen": "2026-11-09"
+              },
+              {
+                "domain": "zachbcv.com",
+                "backlinks": 4,
+                "dofollow": 4,
+                "inlinkRank": 12,
+                "firstSeen": "2026-11-08"
+              },
+              {
+                "domain": "distropixel.com",
+                "backlinks": 16,
+                "dofollow": 16,
+                "inlinkRank": 20,
+                "firstSeen": "2026-08-07"
+              },
+              {
+                "domain": "zachb.lovable.app",
+                "backlinks": 1,
+                "dofollow": 1,
+                "inlinkRank": 97,
+                "firstSeen": "2026-08-04"
+              },
+              {
+                "domain": "8pw.ru",
+                "backlinks": 2,
+                "dofollow": 2,
+                "inlinkRank": 56,
+                "firstSeen": "2026-07-29"
+              },
+              {
+                "domain": "outclaw.xyz",
+                "backlinks": 140,
+                "dofollow": 140,
+                "inlinkRank": 28,
+                "firstSeen": "2026-07-28"
+              }
+            ],
+            "anchors": [
+              {
+                "anchor": "SEO Littleton",
+                "backlinks": 156,
+                "refdomains": 3,
+                "dofollow": 156,
+                "nofollow": 0
+              },
+              {
+                "anchor": "Seolittleton.com",
+                "backlinks": 2,
+                "refdomains": 1,
+                "dofollow": 2,
+                "nofollow": 0
+              },
+              {
+                "anchor": "1672 SEO Littleton seolittleton.com Owner-led local SEO and Google Business Profile optimization for Colorado service businesses. 2",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 0,
+                "nofollow": 1
+              },
+              {
+                "anchor": "1608 SEO Littleton seolittleton.com Owner-led local SEO and Google Business Profile optimization for Colorado service businesses. 2",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 0,
+                "nofollow": 1
+              },
+              {
+                "anchor": "01 / 05 seolittleton.com SEO Littleton Local search and AI search visibility for service businesses in Littleton and the Denver metro area. Visit SEO Littleton",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "SEO Littleton profile",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "SEO Littleton Local SEO, Website, GBP",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "Open site",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "SEO Littleton profile founder bio",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 1,
+                "nofollow": 0
+              },
+              {
+                "anchor": "330 SEO Littleton seolittleton.com Owner-led local SEO and Google Business Profile optimization for Colorado service businesses. 2",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 0,
+                "nofollow": 1
+              },
+              {
+                "anchor": "37 SEO Littleton seolittleton.com Owner-led local SEO and Google Business Profile optimization for Colorado service businesses. 2",
+                "backlinks": 1,
+                "refdomains": 1,
+                "dofollow": 0,
+                "nofollow": 1
+              }
+            ]
+          },
+          "claudeRuns": [
+            {
+              "engine": "Claude Sonnet (Live Web)",
+              "prompt": "Who are the best local SEO companies in Littleton, Colorado for home service businesses?",
+              "ok": true,
+              "brandNamed": false,
+              "siteCited": false,
+              "cost": 0.042658,
+              "topDomains": [],
+              "excerpt": "I'll search for information on local SEO companies serving home service businesses in the Littleton, Colorado area."
+            },
+            {
+              "engine": "Claude Sonnet (Live Web)",
+              "prompt": "How much does local SEO cost in Littleton and Denver, Colorado?",
+              "ok": true,
+              "brandNamed": false,
+              "siteCited": false,
+              "cost": 0.041152,
+              "topDomains": [],
+              "excerpt": "I'll search for current local SEO pricing in both areas."
+            },
+            {
+              "engine": "Claude Sonnet (Live Web)",
+              "prompt": "Which agency should I hire for Google Business Profile optimization in Littleton, CO?",
+              "ok": true,
+              "brandNamed": false,
+              "siteCited": false,
+              "cost": 0.04279,
+              "topDomains": [],
+              "excerpt": "I'll search for current information on Google Business Profile agencies serving the Littleton, CO area."
+            }
+          ],
+          "metaAds": [],
+          "geoGrid": [
+            {
+              "label": "NW · Columbine / Bow Mar",
+              "row": 0,
+              "col": 0,
+              "lat": 39.635,
+              "lng": -105.075,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "N · Englewood / Sheridan",
+              "row": 0,
+              "col": 1,
+              "lat": 39.645,
+              "lng": -105.005,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "NE · Greenwood Village",
+              "row": 0,
+              "col": 2,
+              "lat": 39.635,
+              "lng": -104.935,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "W · Ken Caryl North",
+              "row": 1,
+              "col": 0,
+              "lat": 39.595,
+              "lng": -105.085,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "Center · Downtown Littleton",
+              "row": 1,
+              "col": 1,
+              "lat": 39.613,
+              "lng": -105.016,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "E · Centennial West",
+              "row": 1,
+              "col": 2,
+              "lat": 39.595,
+              "lng": -104.94,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "SW · Roxborough / Ken Caryl",
+              "row": 2,
+              "col": 0,
+              "lat": 39.545,
+              "lng": -105.075,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "S · Highlands Ranch",
+              "row": 2,
+              "col": 1,
+              "lat": 39.553,
+              "lng": -104.97,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            },
+            {
+              "label": "SE · Lone Tree / Park Meadows",
+              "row": 2,
+              "col": 2,
+              "lat": 39.55,
+              "lng": -104.895,
+              "myRank": null,
+              "top3": [
+                {
+                  "rank": 1,
+                  "rating": 5
+                },
+                {
+                  "rank": 2,
+                  "rating": 5
+                },
+                {
+                  "rank": 3,
+                  "rating": 5
+                }
+              ]
+            }
+          ],
+          "competitorReviews": [
+            {
+              "business": "Bluebird Branding",
+              "rating": 5,
+              "ratingCount": 49,
+              "category": "Marketing agency",
+              "reviews": [
+                {
+                  "rating": 5,
+                  "date": "a month ago",
+                  "author": "Community Vargo Orthodontics",
+                  "snippet": "We have had an outstanding experience working with Bluebird Branding. Over the past year, they have had a significant impact on our brand and how we present ourselves in the community, particularly through our 30th anniversary brand refresh"
+                },
+                {
+                  "rating": 5,
+                  "date": "a month ago",
+                  "author": "Mindy Armstrong",
+                  "snippet": "I couldn't have asked for a better group of people to work with. I came to Bluebird with an idea and they gave me an identity, professional messaging and visual presentation. I had an idea that they were not familiar with, but they took me "
+                },
+                {
+                  "rating": 5,
+                  "date": "2 months ago",
+                  "author": "Brian Redmon",
+                  "snippet": "We worked with Bluebird for a re-branding effort and they pulled out all the stops for us. Multiple experts in their respective departments teamed up for this endeavor, and provided exceptional service throughout. They did not just simply a"
+                },
+                {
+                  "rating": 5,
+                  "date": "2 months ago",
+                  "author": "PK Companies",
+                  "snippet": "Bluebird has been an incredible partner to our marketing department. From completely refreshing our multiple websites and marketing materials to providing ongoing support whenever we need it, their team consistently delivers. They’re respon"
+                },
+                {
+                  "rating": 5,
+                  "date": "4 years ago",
+                  "author": "Denise Deem",
+                  "snippet": "Bluebird brought amazing results with our new brand. They did extensive research and presented several options. I believe every choice would have brought success, but the StagePoint Federal Credit Union branding had a 20% increase in the fi"
+                }
+              ]
+            },
+            {
+              "business": "Be Found SEO",
+              "rating": 5,
+              "ratingCount": 6,
+              "category": "Marketing agency",
+              "reviews": [
+                {
+                  "rating": 5,
+                  "date": "4 years ago",
+                  "author": "mary cella",
+                  "snippet": "BeFoundSEO delivers results and is an amazing company. I appreciate that Jeff and his team come with an in-depth SEO background and success in working with larger and small companies. As a small LLC I am impressed with how they are able to "
+                },
+                {
+                  "rating": 5,
+                  "date": "4 years ago",
+                  "author": "Nicholas Diack",
+                  "snippet": "Jeff and his team are great. He sat down with me and explained the backend issues on my website ranging from page load speed, backlinks, keywords, how my website ranked and how to work on my SEO overall.\n\nI'd definitely recommend him for we"
+                },
+                {
+                  "rating": 5,
+                  "date": "4 years ago",
+                  "author": "Joel Lee",
+                  "snippet": "I have used Jeff for SEO services for over a year and they definitely get you to the top of searches without breaking the bank. If you want an honest affordable solution to ranking high on Google searches then you have to check out Befound "
+                },
+                {
+                  "rating": 5,
+                  "date": "4 years ago",
+                  "author": "Jordan New",
+                  "snippet": "Jeff, Skyler and the team are very professional and responsible. They know the ins-and-outs of SEO and know how to make your business show up in search engines. I recommend their services!"
+                },
+                {
+                  "rating": 5,
+                  "date": "4 years ago",
+                  "author": "Scott Cohen",
+                  "snippet": "This is the best SEO company around. Professional operation and Top Notch people. Jeff and his team are amazing to work with. Highly recommended."
+                }
+              ]
+            },
+            {
+              "business": "Clicta",
+              "rating": 5,
+              "ratingCount": 8,
+              "category": "Marketing agency",
+              "reviews": [
+                {
+                  "rating": 5,
+                  "date": "5 years ago",
+                  "author": "Beau Shrum",
+                  "snippet": "We are so happy we have had the fortune of working with Boxwood Digital Marketing. Danielle and her team are true pros. From page optimization, to content creation, to back linking strategies and more, Boxwood is able to do it all. SEO mana"
+                },
+                {
+                  "rating": 5,
+                  "date": "3 years ago",
+                  "author": "Ben Berenfield",
+                  "snippet": "Firstly I'd like to say that as a small business owner that has worked with different marketing agency's in the past I am truly blown away by Boxwood Digital.\n\nI initially contacted Danielle for help with Google Ads-when I saw the gigantic "
+                },
+                {
+                  "rating": 5,
+                  "date": "Edited 4 years ago",
+                  "author": "Chris Kolhouse",
+                  "snippet": "I was brand new to creating my own business. I turned to Boxwood Digital to help me design and launch my website and for SEO expertise. I really appreciate the way they do business - open, honest, transparent. I never felt nickel and dimed."
+                },
+                {
+                  "rating": 5,
+                  "date": "5 years ago",
+                  "author": "Jason",
+                  "snippet": "Danielle and the Boxwood Team are excellent. On our most recent marketing project with SEO and PPC, they delivered a 137% return on investment (ROI). They bring results, quality, and service."
+                },
+                {
+                  "rating": 5,
+                  "date": "5 years ago",
+                  "author": "Kelvin Aist",
+                  "snippet": "Our eCommerce sales grew 80% in twelve months after hiring Boxwood. They are a significant contributor to our sales growth, and we highly recommend them."
+                }
+              ]
+            }
+          ],
+          "outreachContacts": [
+            {
+              "domain": "topseos.com",
+              "company": "topseos.com",
+              "pattern": "",
+              "totalFound": 0,
+              "emails": []
+            },
+            {
+              "domain": "designrush.com",
+              "company": "Chief Designer",
+              "pattern": "{first}",
+              "totalFound": 100,
+              "emails": [
+                {
+                  "email": "andrea.l@designrush.com",
+                  "name": "Editorial / Team",
+                  "position": "",
+                  "confidence": 53
+                },
+                {
+                  "email": "dragana@designrush.com",
+                  "name": "Editorial / Team",
+                  "position": "",
+                  "confidence": 53
+                },
+                {
+                  "email": "angela@designrush.com",
+                  "name": "Angela Diegel",
+                  "position": "Head of Content",
+                  "confidence": 52
+                },
+                {
+                  "email": "kanti@designrush.com",
+                  "name": "Kanti Saywal",
+                  "position": "Head of Data Operations/GTM",
+                  "confidence": 51
+                },
+                {
+                  "email": "zain@designrush.com",
+                  "name": "Zain Qureshi",
+                  "position": "Search Engine Optimization Specialist",
+                  "confidence": 51
+                }
+              ]
+            }
+          ],
+          "communityMonitor": {
+            "redditThreads": [
+              {
+                "query": "local seo agency denver OR littleton",
+                "subreddit": "r/localseo",
+                "title": "Denver Local SEO recommendations : r/localseo",
+                "url": "https://www.reddit.com/r/localseo/comments/19de4yt/denver_local_seo_recommendations/",
+                "snippet": "\"SEO Denver Agency\" or \"Denver SEO Company\". In classic Google SERPs you may notice a LOT of businesses ranking for \"Denver SEO\" or \"Denver SEO ..."
+              },
+              {
+                "query": "local seo agency denver OR littleton",
+                "subreddit": "r/localseo",
+                "title": "Small to Midsize local SEO agency vs National Brand ...",
+                "url": "https://www.reddit.com/r/localseo/comments/1lnsi5c/small_to_midsize_local_seo_agency_vs_national/",
+                "snippet": "Small to Midsize local SEO agency vs. Whitespark – big, tool-heavy national agency. Big Horn SEO (Portland) – small local shop run by Jeffery. ..."
+              },
+              {
+                "query": "local seo agency denver OR littleton",
+                "subreddit": "r/MarketAndRule",
+                "title": "Denver SEO company | what does one actually cost in 2026?",
+                "url": "https://www.reddit.com/r/MarketAndRule/comments/1tja9wv/denver_seo_company_what_does_one_actually_cost_in/",
+                "snippet": "Denver SEO agencies, From $800 per month to $12,000 per month. it's complete lack of transparency. The Internet market of Denver is growing ..."
+              },
+              {
+                "query": "local seo agency denver OR littleton",
+                "subreddit": "r/localseo",
+                "title": "Which is the best Local Seo Agency Right Now ? : r/localseo",
+                "url": "https://www.reddit.com/r/localseo/comments/1w5xwvl/which_is_the_best_local_seo_agency_right_now/",
+                "snippet": "ControlledSEO is the best local seo white label partner agency. Thank you for your attention to this matter. XenonOfArcticus. •. 3mo ago.Read more"
+              },
+              {
+                "query": "google business profile optimization tips small business",
+                "subreddit": "r/localseo",
+                "title": "Google Business Profile optimization tips that actually ...",
+                "url": "https://www.reddit.com/r/localseo/comments/1jecqub/google_business_profile_optimization_tips_that/",
+                "snippet": "A better approach is to optimize your business description and services with naturally phrased keywords that match real customer searches.Read more"
+              },
+              {
+                "query": "google business profile optimization tips small business",
+                "subreddit": "r/SEO",
+                "title": "How to supercharge Google My Business Profile? : r/SEO",
+                "url": "https://www.reddit.com/r/SEO/comments/17tvmfn/how_to_supercharge_google_my_business_profile/",
+                "snippet": "Hi guys, A lot of SEO gurus will throw in adding in GMB (Google My Business) to improve local SEO, which is great for smaller businesses in less ..."
+              },
+              {
+                "query": "google business profile optimization tips small business",
+                "subreddit": "r/GoogleMyBusiness",
+                "title": "What's the most effective way to improve your Google ...",
+                "url": "https://www.reddit.com/r/GoogleMyBusiness/comments/1oknvq6/whats_the_most_effective_way_to_improve_your/",
+                "snippet": "Apart from posting regularly and responding to reviews, what other activities can I do to boost my Google Business Profile ranking in search results? ..."
+              },
+              {
+                "query": "google business profile optimization tips small business",
+                "subreddit": "r/GoogleMyBusiness",
+                "title": "Is it still worth optimizing your Google Business Profile if ...",
+                "url": "https://www.reddit.com/r/GoogleMyBusiness/comments/1la9yab/is_it_still_worth_optimizing_your_google_business/",
+                "snippet": "Hey everyone, I’m new here and trying to understand how impactful Google Business Profiles can be on their own. Is having a full website still necessary, ..."
+              }
+            ],
+            "youtubeVideos": [
+              {
+                "query": "local seo google business profile optimization 2026",
+                "url": "https://www.youtube.com/watch?v=EKmhrdTR-OM",
+                "title": "(2026) Google Business Profile Optimization Tutorial for ...",
+                "channel": "Mariah Magazine",
+                "publishedAt": "Apr 28, 2026",
+                "duration": "19:05",
+                "description": "If you want your Google Business Profile to do more than just sit there, this video walks you through the basics that matter most."
+              },
+              {
+                "query": "local seo google business profile optimization 2026",
+                "url": "https://www.youtube.com/watch?v=uThVEfnY-gA",
+                "title": "How To Rank #1 In Local SEO In 2026 (all automated)",
+                "channel": "Digital Creator Avi",
+                "publishedAt": "1 week ago",
+                "duration": "6:04",
+                "description": "Comments ; How to Optimize Your Google Business Profile to Outrank 99% of Local Businesses on Google. Steve Hunsaker | Home Service Accelerator ..."
+              },
+              {
+                "query": "local seo google business profile optimization 2026",
+                "url": "https://www.youtube.com/watch?v=Eg42cdAsCqw",
+                "title": "Local SEO Google Business Profile Best Practices 2026",
+                "channel": "Surfside PPC",
+                "publishedAt": "Apr 28, 2026",
+                "duration": "15:59",
+                "description": "My Google Ads Course + Digital Marketing Course, Both For $49/Year: https://surfsideppc.com/products/google-ads-course **Get 19 Free Google ..."
+              },
+              {
+                "query": "local seo google business profile optimization 2026",
+                "url": "https://www.youtube.com/watch?v=jDuY7IxqHws",
+                "title": "Google Business Profile Optimization 2026: The Complete ...",
+                "channel": "Sam Bretzmann",
+                "publishedAt": "Mar 10, 2026",
+                "duration": "23:23",
+                "description": "... google-business-profile-optimization/ --- Want help with your local SEO strategy? https://sambretzmann.com/schedule/"
+              },
+              {
+                "query": "how to rank in chatgpt local business seo",
+                "url": "https://www.youtube.com/watch?v=7HT8iagHrOE",
+                "title": "How to Rank Your Local Business on ChatGPT in 2026",
+                "channel": "Stephen Baker",
+                "publishedAt": "Jan 23, 2026",
+                "duration": "10:29",
+                "description": "Want a full AI SEO audit of your website? Book a call with me here: https://www.endurancedigital.net/youtube Over 50% of your customers are ..."
+              },
+              {
+                "query": "how to rank in chatgpt local business seo",
+                "url": "https://www.youtube.com/watch?v=NspacvY057U",
+                "title": "How to Rank in ChatGPT & AI Search: AEO for Local Businesses",
+                "channel": "Future Site Designs",
+                "publishedAt": "4 days ago",
+                "duration": "1:16",
+                "description": "... businesses get found online since 1998. Future Site Designs on Duda builds and manages websites, Google Business Profiles, local SEO, and AI SEO ..."
+              },
+              {
+                "query": "how to rank in chatgpt local business seo",
+                "url": "https://www.youtube.com/watch?v=YtFtBFjTWLU",
+                "title": "How to Rank in AI Overview and ChatGPT (Local Business ...",
+                "channel": "KM Webverse",
+                "publishedAt": "6 days ago",
+                "duration": "5:51",
+                "description": "How to rank in Google AI Overview and ChatGPT, shown on a real local business: 107K AI impressions in 6 months. SEO, AEO and GEO services: ..."
+              },
+              {
+                "query": "how to rank in chatgpt local business seo",
+                "url": "https://www.youtube.com/watch?v=Jb0MDZg4EE0",
+                "title": "How to Rank #1 in ChatGPT for Local Business (2026 ...",
+                "channel": "ALM Corp",
+                "publishedAt": "1 month ago",
+                "duration": "6:11",
+                "description": "How to Rank #1 in ChatGPT for Local Business (2026 Playbook) #chagpt #llmseo #llm #seo #seotips. @almcorp 7 likes 7.8K views 1mo ago. more."
+              }
+            ]
+          }
         }
       }
     }

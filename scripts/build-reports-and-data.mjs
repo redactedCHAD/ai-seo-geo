@@ -177,6 +177,14 @@ const DATA_SOURCES_CATALOG = [
   { provider: 'Cloro (Google AI Mode)', endpoint: 'cloro.google.serp.ai_mode', category: 'AEO · Google AI Mode', auth: 'Treg Managed Key', cost: '$0.0024 / run', metrics: 'Live Google AI Mode Answers, Citations & Source Domains' },
   { provider: 'DataForSEO (Perplexity)', endpoint: 'dataforseo.x.ai-optimization-perplexity-llm-responses-live', category: 'AEO · Perplexity Sonar', auth: 'Treg Managed Key', cost: '$0.0058 / run', metrics: 'Live Perplexity Sonar Web-Search Responses & Inline Source Annotations' },
   { provider: 'Serper Places API', endpoint: 'serper.google.serp.places', category: 'GEO · Google Maps Pack', auth: 'Treg Managed Key', cost: '$0.0010 / query', metrics: 'Live Google Maps Local Pack Rankings, Star Ratings, Review Counts, Categories & Addresses' },
+  { provider: 'DataForSEO Backlinks', endpoint: 'dataforseo.x.backlinks-domain-intersection-live', category: 'Backlink Optimization', auth: 'Treg Managed Key', cost: '$0.0242 / call', metrics: 'Competitor Link Intersect — Referring Domains Linking to Rivals but NOT You' },
+  { provider: 'SE Ranking Backlinks', endpoint: 'seranking.web.linking_domains.list & web.anchors.list', category: 'Backlink & Anchor Audit', auth: 'Treg Managed Key', cost: '$0.000179 / row', metrics: 'Your Referring Domains, Inlink Rank, Follow/Nofollow & Anchor Text Distribution' },
+  { provider: 'DataForSEO (Claude 5.5)', endpoint: 'dataforseo.x.ai-optimization-claude-llm-responses-live', category: 'AEO · Claude Live Web', auth: 'Treg Managed Key', cost: '~$0.011–$0.045 / run', metrics: 'Live Anthropic Claude Sonnet 5.5 Web-Search Answers (Geo-Localized to Littleton for SEOlittleton)' },
+  { provider: 'Crawl4AI Meta Ad Library', endpoint: 'crawl4ai.meta-ads.library.advertiser', category: 'GTM · Competitor Ad Spy', auth: 'Treg Managed Key', cost: '$0.00165 / advertiser', metrics: 'Live Active Facebook & Instagram Ads, Copy, CTAs & Formats of Direct Competitors' },
+  { provider: 'Local Falcon', endpoint: 'localfalcon.google.maps.rank', category: 'GEO · 3x3 Map Heatmap', auth: 'Treg Managed Key', cost: '$0.0064 / coordinate', metrics: 'Neighborhood-Level 3x3 Google Maps Rank Grid Across Littleton, Highlands Ranch & Centennial' },
+  { provider: 'Serper Reviews API', endpoint: 'serper.google.serp.reviews', category: 'GEO · Review Mining', auth: 'Treg Managed Key', cost: '$0.0010 / business', metrics: 'Live Customer Reviews of Local Map Pack Leaders for Positioning & FAQ Mining' },
+  { provider: 'Tomba Email Finder', endpoint: 'tomba.companies.emails.list', category: 'GTM · Outreach Contacts', auth: 'Treg Managed Key', cost: '$0.0089 / domain', metrics: 'Verified Editor & Team Email Addresses for Step 12 AI-Cited Publication Outreach' },
+  { provider: 'Serper Google Videos', endpoint: 'serper.google.serp.videos', category: 'Community · YouTube', auth: 'Treg Managed Key', cost: '$0.0010 / query', metrics: 'Top Ranking YouTube Videos for Buyer Prompts (Step 12 Video & Comment Opportunities)' },
 ];
 
 function csvEscape(v) {
@@ -306,17 +314,19 @@ const dashboardData = {
   generatedAt: new Date().toISOString(),
   tregCostSummary: {
     startingBalanceUsd: 1.00,
-    endingBalanceUsd: 0.5713,
-    totalSpentUsd: 0.4287,
+    endingBalanceUsd: 0.2016,
+    totalSpentUsd: 0.7984,
     gscCallsCostUsd: 0,
     meteredBreakdown: [
       { step: 'Steps 1, 2, 8, 9 (GSC + GA4 + Live HTML Crawl)', costUsd: 0.00, notes: 'Free via connected Google OAuth (GSC + GA4)' },
       { step: 'Step 3 (Serpstat Ideas + Volume + Crawl4AI SERPs)', costUsd: 0.056, notes: '80+ keywords, volume/KD/CPC/intent, 12 live US SERPs' },
       { step: 'Step 4 (DataForSEO Competitor Ranked Keywords)', costUsd: 0.059, notes: 'Top 3 organic competitors per site (pos 1–20)' },
       { step: 'Step 5A (Cloro Live ChatGPT US — 36 runs)', costUsd: 0.100, notes: '5 buyer Qs × 3 runs + 3 brand checks per site' },
-      { step: 'Step 5B (Gemini + Google AI Mode + Perplexity Sonar)', costUsd: 0.083, notes: '26 live cross-engine AEO checks across 3 more AI engines' },
-      { step: 'Authority & Benchmarks (Moz DA/PA + Serpstat Overview & BL)', costUsd: 0.112, notes: '10 domains Moz URL metrics + Serpstat traffic & backlinks' },
-      { step: 'Technical CWV & Local GEO (Lighthouse v13.4 + Serper Maps)', costUsd: 0.018, notes: '4 Lighthouse audits ($0.0035 ea) + 4 Google Maps Local Packs' },
+      { step: 'Step 5B (Gemini + Google AI Mode + Perplexity Sonar)', costUsd: 0.083, notes: '26 live cross-engine AEO checks across 3 AI engines' },
+      { step: 'Step 5C (Claude Sonnet 5.5 Live Web — 6 runs)', costUsd: 0.227, notes: '5th AI engine (geo-localized to Littleton for SEOlittleton)' },
+      { step: 'Authority, Backlink Intersect & Anchors (Moz + Serpstat + DataForSEO + SE Ranking)', costUsd: 0.163, notes: '10 domains Moz/Serpstat + 50 intersect gaps + anchor audit' },
+      { step: 'Technical CWV & Local GEO (Lighthouse + Serper Maps/Reviews + Local Falcon 3×3)', costUsd: 0.080, notes: '4 Lighthouse audits + 9-pt Local Falcon grid + 15 competitor reviews' },
+      { step: 'GTM Ad Spy, Outreach Emails & Community Monitor (Meta Ads + Tomba + Reddit/YouTube)', costUsd: 0.030, notes: '24 live competitor Meta ads + verified emails + 16 Reddit + 16 YouTube' },
     ],
   },
   dataSourcesCatalog: DATA_SOURCES_CATALOG,
@@ -332,6 +342,9 @@ for (const key of ['distropixel', 'seolittleton']) {
   const freeData = JSON.parse(fs.readFileSync(path.join(dataDir, 'free-data.json'), 'utf8'));
   const meteredData = JSON.parse(fs.readFileSync(path.join(dataDir, 'metered-data.json'), 'utf8'));
   const enrichedData = JSON.parse(fs.readFileSync(path.join(dataDir, 'enriched-data.json'), 'utf8'));
+  const v2Data = fs.existsSync(path.join(dataDir, 'v2-data.json'))
+    ? JSON.parse(fs.readFileSync(path.join(dataDir, 'v2-data.json'), 'utf8'))
+    : { backlinks: { intersect: [], refDomains: [], anchors: [] }, claudeRuns: [], metaAds: [], geoGrid: [], competitorReviews: [], outreachContacts: [], communityMonitor: { redditThreads: [], youtubeVideos: [] } };
 
   const relevantGaps = meteredData.step4_competitors.gaps
     .filter(g => meta.relevantGapRegex.test(g.keyword))
@@ -358,22 +371,25 @@ for (const key of ['distropixel', 'seolittleton']) {
     };
   });
 
-  // Build 4-Engine AI Matrix per buyer question
+  // Build 5-Engine AI Matrix per buyer question (ChatGPT, Gemini, Google AI Mode, Perplexity, Claude)
   const chatgptQs = meteredData.step5_ai_answers.questions;
   const geminiQs = enrichedData.multiEngineAi?.gemini || [];
   const aiModeQs = enrichedData.multiEngineAi?.googleAiMode || [];
   const perpQs = enrichedData.multiEngineAi?.perplexity || [];
+  const claudeQs = v2Data.claudeRuns || [];
 
   const fourEngineMatrix = chatgptQs.map((cq, idx) => {
     const g = geminiQs[idx] || null;
     const am = aiModeQs[idx] || null;
     const px = perpQs[idx] || null;
+    const cl = claudeQs[idx] || null;
     return {
       question: cq.question,
       chatgpt: { named: cq.brandNamedInRuns, cited: cq.siteCitedInRuns, total: cq.runsCompleted, topDomains: [...new Set(cq.sources.map(s => s.domain))].slice(0, 5), sampleAnswer: cq.sampleAnswer },
       gemini: g ? { named: g.brandNamed ? 1 : 0, cited: g.siteCited ? 1 : 0, total: g.ok ? 1 : 0, topDomains: g.topDomains, excerpt: g.excerpt } : null,
       googleAiMode: am ? { named: am.brandNamed ? 1 : 0, cited: am.siteCited ? 1 : 0, total: am.ok ? 1 : 0, topDomains: am.topDomains, excerpt: am.excerpt } : null,
       perplexity: px ? { named: px.brandNamed ? 1 : 0, cited: px.siteCited ? 1 : 0, total: px.ok ? 1 : 0, topDomains: px.topDomains, excerpt: px.excerpt } : null,
+      claude: cl ? { named: cl.brandNamed ? 1 : 0, cited: cl.siteCited ? 1 : 0, total: cl.ok ? 1 : 0, topDomains: cl.topDomains, excerpt: cl.excerpt } : null,
     };
   });
 
@@ -402,7 +418,42 @@ for (const key of ['distropixel', 'seolittleton']) {
       total: perpQs.filter(q => q.ok).length,
       source: 'dataforseo.x.ai-optimization-perplexity-llm-responses-live',
     },
+    claude: {
+      named: claudeQs.filter(q => q.brandNamed).length,
+      cited: claudeQs.filter(q => q.siteCited).length,
+      total: claudeQs.filter(q => q.ok).length,
+      source: 'dataforseo.x.ai-optimization-claude-llm-responses-live',
+    },
   };
+
+  // Write V2 markdown report
+  const v2Md = [
+    `# V2 Deep Intelligence — Backlinks, Claude AEO, Ad Spy, Geo-Grid, Outreach & Community — ${meta.domain}`,
+    `Collected: ${v2Data.collectedAt}`,
+    '',
+    '## 1. Competitor Backlink Intersect (`dataforseo.x.backlinks-domain-intersection-live`)',
+    '| Referring Domain | Rank | Competitors Linked | Total Comp Links |',
+    '|---|---:|---|---:|',
+    ...(v2Data.backlinks?.intersect || []).slice(0, 15).map(b => `| ${b.referringDomain} | ${b.rank ?? '—'} | ${b.competitorsLinked.join(', ')} | ${b.totalCompBacklinks} |`),
+    '',
+    '## 2. Your Anchor Text Distribution (`seranking.web.anchors.list`)',
+    '| Anchor | Backlinks | Ref Domains | Dofollow | Nofollow |',
+    '|---|---:|---:|---:|---:|',
+    ...(v2Data.backlinks?.anchors || []).map(a => `| ${a.anchor} | ${a.backlinks} | ${a.refdomains} | ${a.dofollow} | ${a.nofollow} |`),
+    '',
+    '## 3. Claude Sonnet 5.5 Live Web-Search (`dataforseo.x.ai-optimization-claude-llm-responses-live`)',
+    ...claudeQs.map(c => `- **${c.prompt}** → Named: ${c.brandNamed}, Cited: ${c.siteCited} | Domains: ${(c.topDomains || []).join(', ')}`),
+    '',
+    '## 4. Verified Outreach Contacts (`tomba.companies.emails.list`)',
+    ...(v2Data.outreachContacts || []).map(o => `- **${o.domain}** (${o.totalFound || 0} found): ${(o.emails || []).map(e => `${e.email} (${e.name})`).join(', ') || 'None'}`),
+    '',
+    '## 5. Step 12 Community Monitor (Reddit & YouTube)',
+    '### Reddit Threads',
+    ...(v2Data.communityMonitor?.redditThreads || []).map(r => `- [${r.subreddit}] **${r.title}** — ${r.url}`),
+    '### YouTube Videos',
+    ...(v2Data.communityMonitor?.youtubeVideos || []).map(v => `- [${v.channel}] **${v.title}** — ${v.url}`),
+  ].join('\n') + '\n';
+  fs.writeFileSync(path.join(reportDir, 'v2-backlinks-gtm-community.md'), v2Md);
 
   // Save enriched markdown report for this site
   const authReportMd = [
@@ -474,8 +525,8 @@ for (const key of ['distropixel', 'seolittleton']) {
       aiCitedRuns: engineTotals.chatgpt.cited,
       aiTotalRuns: engineTotals.chatgpt.total,
       aiSovPct: engineTotals.chatgpt.total ? Math.round((engineTotals.chatgpt.named / engineTotals.chatgpt.total) * 100) : 0,
-      allEnginesNamed: engineTotals.chatgpt.named + engineTotals.gemini.named + engineTotals.googleAiMode.named + engineTotals.perplexity.named,
-      allEnginesTotal: engineTotals.chatgpt.total + engineTotals.gemini.total + engineTotals.googleAiMode.total + engineTotals.perplexity.total,
+      allEnginesNamed: engineTotals.chatgpt.named + engineTotals.gemini.named + engineTotals.googleAiMode.named + engineTotals.perplexity.named + engineTotals.claude.named,
+      allEnginesTotal: engineTotals.chatgpt.total + engineTotals.gemini.total + engineTotals.googleAiMode.total + engineTotals.perplexity.total + engineTotals.claude.total,
       brandAccuracyRuns: ai.brandChecks.filter(x => x.brandNamed).length,
       brandAccuracyTotal: ai.brandChecks.length,
     },
@@ -516,7 +567,7 @@ for (const key of ['distropixel', 'seolittleton']) {
       marketBenchmarks,
     },
     step5: {
-      provider: '4-Engine Live AEO Suite (Cloro ChatGPT/Gemini/AI Mode + DataForSEO Perplexity)',
+      provider: '5-Engine Live AEO Suite (ChatGPT, Gemini, AI Mode, Perplexity, Claude 5.5)',
       engineTotals,
       fourEngineMatrix,
       questions: ai.questions.map(q => ({
@@ -542,6 +593,7 @@ for (const key of ['distropixel', 'seolittleton']) {
       localPack: enrichedData.localPack || [],
       ga4: enrichedData.ga4 || null,
       gbpStatus: enrichedData.gbpStatus || null,
+      v2: v2Data,
     },
   };
 }

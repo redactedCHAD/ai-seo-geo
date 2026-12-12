@@ -820,3 +820,47 @@ a.ext-link:hover { border-bottom-color: var(--accent); }
   .kpi-ledger { grid-template-columns: 1fr; }
   .ai-q-head { grid-template-columns: 1fr; }
 }
+
+/* V2 Upgrades: 5-Engine Grid, 3x3 Local Falcon Geo-Grid, Ad & Review Cards */
+.engine-grid {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.geo-grid-3x3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.geo-cell {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.ad-card {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+@media (max-width: 1120px) {
+  .engine-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .engine-grid, .geo-grid-3x3, .ad-grid { grid-template-columns: 1fr; }
+}

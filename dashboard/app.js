@@ -50,9 +50,44 @@
       source: 'Moz Links API · moz.web.url.metrics ($0.00667/domain via Treg)',
     },
     aeo_sov: {
-      title: '4-Engine AI Share of Voice (AEO / GEO)',
-      desc: 'Percentage of live unbranded buyer prompts where AI engines explicitly recommend or name your brand across ChatGPT US, Google Gemini, Google AI Mode, and Perplexity Sonar.',
-      source: 'Cloro (chatgpt, gemini, ai_mode) + DataForSEO (perplexity sonar) via Treg',
+      title: '5-Engine AI Share of Voice (AEO / GEO)',
+      desc: 'Percentage of live unbranded buyer prompts where AI engines explicitly recommend or name your brand across ChatGPT US, Google Gemini, Google AI Mode, Perplexity Sonar, and Claude Sonnet 5.5.',
+      source: 'Cloro (chatgpt, gemini, ai_mode) + DataForSEO (perplexity sonar, claude-sonnet-5-5) via Treg',
+    },
+    backlink_intersect: {
+      title: 'Competitor Backlink Intersect (Link Gap)',
+      desc: 'Referring domains that currently link to one or more of your direct market competitors but do NOT yet link to your domain — your highest-probability link-building targets.',
+      source: 'DataForSEO Backlinks · dataforseo.x.backlinks-domain-intersection-live ($0.0242/call)',
+    },
+    anchor_audit: {
+      title: 'Referring Domains & Anchor Text Profile',
+      desc: 'Live inventory of your current referring domains, inlink rank, and anchor-text ratios (branded vs URL vs exact-match) to spot over-optimization or thin authority.',
+      source: 'SE Ranking · seranking.web.linking_domains.list & web.anchors.list ($0.000179/row)',
+    },
+    geo_grid: {
+      title: 'Local Falcon 3×3 Neighborhood Geo-Grid',
+      desc: 'Simulated Google Maps rank for "littleton seo" at 9 distinct GPS coordinates across Downtown Littleton, Highlands Ranch, Ken Caryl, Centennial, and Englewood.',
+      source: 'Local Falcon · localfalcon.google.maps.rank ($0.0064/coordinate via Treg)',
+    },
+    meta_ads: {
+      title: 'Competitor Meta Ad Library Spy',
+      desc: 'Live active Facebook & Instagram ads currently running for your direct paid-social agency competitors — exposing hooks, formats, CTAs, and landing pages.',
+      source: 'Crawl4AI Meta Ad Library · crawl4ai.meta-ads.library.advertiser ($0.00165/advertiser)',
+    },
+    comp_reviews: {
+      title: 'Competitor Google Reviews Miner',
+      desc: 'Live customer reviews from Littleton Map Pack leaders to mine buyer language, service differentiators, and positioning gaps.',
+      source: 'Serper Reviews API · serper.google.serp.reviews ($0.001/business via Treg)',
+    },
+    outreach_emails: {
+      title: 'Verified Step 12 Outreach Contacts',
+      desc: 'Verified editorial and team email addresses found on the exact publications & directories cited by AI engines in Step 5.',
+      source: 'Tomba · tomba.companies.emails.list ($0.0089/domain via Treg)',
+    },
+    community_monitor: {
+      title: 'Reddit & YouTube AI-Citation Thread Monitor',
+      desc: 'Live Reddit threads and YouTube videos ranking for your buyer prompts — prime Step 12 community surfaces where honest founder replies earn both buyers and AI citations.',
+      source: 'Crawl4AI Google SERP (Reddit) + Serper Google Videos (YouTube) via Treg',
     },
     cwv_perf: {
       title: 'Mobile Lighthouse Performance & LCP',
@@ -261,7 +296,7 @@
             <h2 class="hero-headline">${esc(site.meta.brand)} — ${esc(site.meta.tagline)}</h2>
             <p class="hero-sub">${esc(site.meta.what)} Click or hover any <strong>(i)</strong> metric badge to inspect its plain-English definition and exact Treg data source.</p>
           </div>
-          <span class="source-tag">15 Treg Endpoints Active · Updated Dec 12, 2026</span>
+          <span class="source-tag">23 Treg Endpoints Active · Updated Dec 12, 2026</span>
         </div>
 
         <div class="kpi-ledger">
@@ -281,9 +316,9 @@
             <div class="kpi-delta">Peer avg DA: <strong>${avgPeerDa ?? '—'}</strong> · PA ${k.mozPa ?? '—'}</div>
           </div>
           <div class="kpi-cell">
-            <div class="kpi-label">${tipLabel('4-Engine AEO SOV', 'aeo_sov')}</div>
+            <div class="kpi-label">${tipLabel('5-Engine AEO SOV', 'aeo_sov')}</div>
             <div class="kpi-value" style="color:${site.meta.accent};">${allPct}%</div>
-            <div class="kpi-delta">${k.allEnginesNamed}/${k.allEnginesTotal} runs across 4 AI engines</div>
+            <div class="kpi-delta">${k.allEnginesNamed}/${k.allEnginesTotal} runs across 5 AI engines</div>
           </div>
           <div class="kpi-cell">
             <div class="kpi-label">${tipLabel('Mobile CWV', 'cwv_perf')}</div>
@@ -682,24 +717,25 @@
     `;
   }
 
-  // --- STEP 4: AUTHORITY, MARKET PEERS & GAPS ---
+  // --- STEP 4: AUTHORITY, BACKLINK INTERSECT, MARKET PEERS & GAPS ---
   function renderStep4(site) {
     const s4 = site.step4;
     const peers = s4.marketBenchmarks || [];
+    const bl = site.enriched?.v2?.backlinks || { intersect: [], refDomains: [], anchors: [] };
     return `
       <div class="stack-md">
         <div class="section-header">
           <div>
-            <p class="eyebrow">Step 4 · Moz Authority, Market Competitor Benchmarks & Content Gaps</p>
+            <p class="eyebrow">Step 4 · Moz Authority, Backlink Intersect, Anchors & Content Gaps</p>
             <h2 class="section-title">${esc(site.meta.domain)} vs Direct Market Competition</h2>
           </div>
-          <span class="source-tag">moz.web.url.metrics + serpstat.google.domain.overview + dataforseo</span>
+          <span class="source-tag">Moz + Serpstat + DataForSEO Intersect + SE Ranking Backlinks</span>
         </div>
 
         <div class="panel">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
             <h3 class="panel-title" style="margin:0;">${tipLabel('Moz Authority & Serpstat Market Peer Benchmarks', 'serpstat_domain')}</h3>
-            <span class="source-tag">Moz Links API + Serpstat Overview & Backlinks</span>
+            <span class="source-tag">moz.web.url.metrics + serpstat.google.domain.overview</span>
           </div>
           <p class="panel-subtitle">Direct comparison of your domain authority, link profile, spam health, and organic footprint against your real SERP competitors.</p>
           <div class="table-wrap">
@@ -739,6 +775,54 @@
           </div>
         </div>
 
+        <div class="broadsheet-split">
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <h3 class="panel-title" style="margin:0;">${tipLabel(`Competitor Backlink Intersect (${bl.intersect.length} Gap Domains)`, 'backlink_intersect')}</h3>
+              <span class="source-tag">dataforseo.x.backlinks-domain-intersection-live</span>
+            </div>
+            <p class="panel-subtitle">Referring domains linking to your direct market competitors that do NOT yet link to ${esc(site.meta.domain)}.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Referring Domain</th><th class="num">Rank</th><th class="num">Rivals Linked</th><th>Competitors</th></tr></thead>
+                <tbody>
+                  ${bl.intersect.slice(0, 15).map(b => `
+                    <tr>
+                      <td class="mono"><strong>${esc(b.referringDomain)}</strong></td>
+                      <td class="num">${b.rank ?? '—'}</td>
+                      <td class="num"><span class="badge ${b.competitorCount >= 2 ? 'badge-pass' : 'badge-neutral'}">${b.competitorCount}x</span></td>
+                      <td class="mono" style="font-size:0.74rem;">${esc(b.competitorsLinked.join(', '))}</td>
+                    </tr>
+                  `).join('') || '<tr><td colspan="4">No intersect rows.</td></tr>'}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <h3 class="panel-title" style="margin:0;">${tipLabel('Your Anchor Text & Referring Domains', 'anchor_audit')}</h3>
+              <span class="source-tag">seranking.web.anchors.list</span>
+            </div>
+            <p class="panel-subtitle">Current anchor-text distribution (${bl.anchors.length} anchors · ${bl.refDomains.length} referring domains indexed).</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Anchor Text</th><th class="num">Links</th><th class="num">RDs</th><th class="num">Follow</th></tr></thead>
+                <tbody>
+                  ${bl.anchors.map(a => `
+                    <tr>
+                      <td><strong>${esc(a.anchor)}</strong></td>
+                      <td class="num">${fmtInt(a.backlinks)}</td>
+                      <td class="num">${fmtInt(a.refdomains)}</td>
+                      <td class="num">${fmtInt(a.dofollow)}</td>
+                    </tr>
+                  `).join('') || '<tr><td colspan="4">No anchor data indexed yet.</td></tr>'}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
         <div class="panel">
           <h3 class="panel-title">Topic-Relevant Competitor Content Gaps (Positions 1–20)</h3>
           <p class="panel-subtitle">Source: <span class="mono">dataforseo.google.domain.ranked_keywords</span>. Top 10 honest-to-write picks badged for Step 6.</p>
@@ -766,25 +850,30 @@
     `;
   }
 
-  // --- STEP 5: 4-ENGINE AEO & GOOGLE MAPS LOCAL PACK ---
+  // --- STEP 5: 5-ENGINE AEO, GEO-GRID, REVIEWS & META AD SPY ---
   function renderStep5(site) {
     const ai = site.step5;
     const et = ai.engineTotals;
     const lp = site.enriched?.localPack || [];
+    const v2 = site.enriched?.v2 || {};
+    const geoGrid = v2.geoGrid || [];
+    const compReviews = v2.competitorReviews || [];
+    const metaAds = v2.metaAds || [];
 
     const engineCards = [
       { name: 'ChatGPT US', data: et.chatgpt, ep: 'cloro.ai-search.chatgpt.scrape' },
       { name: 'Google Gemini', data: et.gemini, ep: 'cloro.ai-search.gemini.scrape' },
       { name: 'Google AI Mode', data: et.googleAiMode, ep: 'cloro.google.serp.ai_mode' },
-      { name: 'Perplexity Sonar', data: et.perplexity, ep: 'dataforseo.x.ai-optimization-perplexity' },
+      { name: 'Perplexity Sonar', data: et.perplexity, ep: 'dataforseo...perplexity' },
+      { name: 'Claude 5.5 Web', data: et.claude || { named: 0, cited: 0, total: 0 }, ep: 'dataforseo...claude' },
     ];
 
     return `
       <div class="stack-md">
         <div class="section-header">
           <div>
-            <p class="eyebrow">Step 5 · 4-Engine AEO Visibility & Local Pack GEO</p>
-            <h2 class="section-title">${esc(site.meta.domain)} — ChatGPT, Gemini, AI Mode, Perplexity & Maps</h2>
+            <p class="eyebrow">Step 5 · 5-Engine AEO Visibility, Geo-Grid, Reviews & Ad Spy</p>
+            <h2 class="section-title">${esc(site.meta.domain)} — ChatGPT, Gemini, AI Mode, Perplexity & Claude</h2>
           </div>
           <span class="source-tag">${esc(ai.provider)}</span>
         </div>
@@ -795,17 +884,17 @@
             return `
               <div class="engine-tile">
                 <div class="kpi-label">${tipLabel(ec.name, 'aeo_sov')}</div>
-                <div class="kpi-value" style="font-size:1.7rem;color:${pct > 0 ? site.meta.accent : 'var(--ink)'};">${pct}%</div>
+                <div class="kpi-value" style="font-size:1.65rem;color:${pct > 0 ? site.meta.accent : 'var(--ink)'};">${pct}%</div>
                 <div class="kpi-delta">Named <strong>${ec.data.named}/${ec.data.total}</strong> · Cited <strong>${ec.data.cited}/${ec.data.total}</strong></div>
-                <div class="mono" style="font-size:0.66rem;color:var(--muted);margin-top:6px;">${esc(ec.ep)}</div>
+                <div class="mono" style="font-size:0.65rem;color:var(--muted);margin-top:6px;">${esc(ec.ep)}</div>
               </div>
             `;
           }).join('')}
         </div>
 
         <div class="panel">
-          <h3 class="panel-title">Cross-Engine Buyer Question Matrix (Click any row for live excerpts)</h3>
-          <p class="panel-subtitle">Exact brand-mention & citation performance per buyer prompt across all 4 live AI engines.</p>
+          <h3 class="panel-title">5-Engine Buyer Question Matrix (Click any row for live excerpts)</h3>
+          <p class="panel-subtitle">Exact brand-mention & citation performance per buyer prompt across all 5 live AI engines (including Claude Sonnet 5.5).</p>
           ${ai.fourEngineMatrix.map((row, idx) => {
             const badge = (obj, label) => {
               if (!obj || !obj.total) return `<span class="badge badge-neutral">${label}: —</span>`;
@@ -816,11 +905,12 @@
               <div class="ai-q-card ${idx === 0 ? 'open' : ''}">
                 <button class="ai-q-head" data-toggle-ai style="grid-template-columns:1fr auto;">
                   <span class="ai-q-text">${esc(row.question)}</span>
-                  <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">
+                  <div style="display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;">
                     ${badge(row.chatgpt, 'GPT')}
                     ${badge(row.gemini, 'Gem')}
                     ${badge(row.googleAiMode, 'AIMode')}
                     ${badge(row.perplexity, 'Pplx')}
+                    ${badge(row.claude, 'Claude')}
                   </div>
                 </button>
                 <div class="ai-q-body">
@@ -828,6 +918,7 @@
                     ChatGPT top domains: ${row.chatgpt.topDomains.map(d => `<span class="mono" style="margin-right:8px;">${esc(d)}</span>`).join('') || 'None'}
                   </div>
                   <div class="excerpt-box"><strong>[ChatGPT US Live Excerpt]</strong>\n${esc(row.chatgpt.sampleAnswer || 'No answer captured.')}</div>
+                  ${row.claude?.excerpt ? `<div class="excerpt-box"><strong>[Claude Sonnet 5.5 Live Web Excerpt]</strong>\n${esc(row.claude.excerpt)}</div>` : ''}
                   ${row.perplexity?.excerpt ? `<div class="excerpt-box"><strong>[Perplexity Sonar Live Excerpt]</strong>\n${esc(row.perplexity.excerpt)}</div>` : ''}
                 </div>
               </div>
@@ -835,13 +926,36 @@
           }).join('')}
         </div>
 
+        ${geoGrid.length ? `
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <h3 class="panel-title" style="margin:0;">${tipLabel('Local Falcon 3×3 Geo-Grid Heatmap ("littleton seo")', 'geo_grid')}</h3>
+              <span class="source-tag">localfalcon.google.maps.rank ($0.0064/pt)</span>
+            </div>
+            <p class="panel-subtitle">Simulated Google Maps rank across 9 South Denver / Littleton / Highlands Ranch GPS coordinates, showing the current #1 leader at each point.</p>
+            <div class="geo-grid-3x3">
+              ${geoGrid.map(pt => `
+                <div class="geo-cell">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                    <strong style="font-size:0.8rem;">${esc(pt.label)}</strong>
+                    <span class="badge ${pt.myRank && pt.myRank <= 3 ? 'badge-pass' : pt.myRank ? 'badge-warn' : 'badge-fail'}">${pt.myRank ? `#${pt.myRank}` : '20+'}</span>
+                  </div>
+                  <div class="mono" style="font-size:0.68rem;color:var(--muted);">${pt.lat}, ${pt.lng}</div>
+                  <div style="font-size:0.76rem;color:var(--ink-2);">
+                    ${(pt.top3 || []).map(t => `<div><span class="mono">#${t.rank}</span> ${esc(t.title)} (${t.rating || '—'}★ · ${t.reviews || 0})</div>`).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
+
         ${lp.length ? `
           <div class="panel">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
               <h3 class="panel-title" style="margin:0;">${tipLabel('Google Maps Local Pack (GEO) Benchmarks', 'local_pack')}</h3>
               <span class="source-tag">serper.google.serp.places ($0.001/query)</span>
             </div>
-            <p class="panel-subtitle">Live Google Maps rankings, star ratings, and review counts for local Littleton / Highlands Ranch buyer queries.</p>
             <div class="table-wrap">
               <table>
                 <thead><tr><th>Local Query</th><th class="num">Your Map Rank</th><th>Current Top 3 Map Pack Leaders (Rating · Reviews)</th></tr></thead>
@@ -863,6 +977,61 @@
                   `).join('')}
                 </tbody>
               </table>
+            </div>
+          </div>
+        ` : ''}
+
+        ${compReviews.length ? `
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <h3 class="panel-title" style="margin:0;">${tipLabel('Competitor Google Reviews Miner (Map Pack Leaders)', 'comp_reviews')}</h3>
+              <span class="source-tag">serper.google.serp.reviews ($0.001/business)</span>
+            </div>
+            <p class="panel-subtitle">Real customer reviews from Littleton Map Pack leaders — mine their exact praise/pain-point phrases for your homepage & GBP Q&A.</p>
+            <div class="ad-grid">
+              ${compReviews.map(cr => `
+                <div class="ad-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <strong>${esc(cr.business)}</strong>
+                    <span class="badge badge-pass">${cr.rating}★ (${cr.ratingCount} reviews)</span>
+                  </div>
+                  ${(cr.reviews || []).slice(0, 3).map(r => `
+                    <div style="font-size:0.79rem;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:6px;">
+                      <strong>${esc(r.author)}</strong> (${r.rating}★ · ${esc(r.date)}): "${esc(r.snippet)}"
+                    </div>
+                  `).join('')}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${metaAds.length ? `
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <h3 class="panel-title" style="margin:0;">${tipLabel('Competitor Meta Ad Library Spy (Live Active Ads)', 'meta_ads')}</h3>
+              <span class="source-tag">crawl4ai.meta-ads.library.advertiser ($0.00165/advertiser)</span>
+            </div>
+            <p class="panel-subtitle">Live active Facebook & Instagram ads running right now for DistroPixel’s direct paid-social agency competitors.</p>
+            <div class="ad-grid">
+              ${metaAds.map(ma => `
+                <div class="ad-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <strong class="mono">${esc(ma.competitor)}</strong>
+                    <span class="badge badge-pass">${ma.activeCount} active ads sampled</span>
+                  </div>
+                  ${(ma.ads || []).slice(0, 2).map(ad => `
+                    <div style="font-size:0.79rem;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:7px;">
+                      <div style="display:flex;justify-content:space-between;gap:6px;margin-bottom:3px;">
+                        <span class="badge badge-neutral">${esc(ad.format || 'ad')}</span>
+                        ${ad.cta ? `<span class="badge badge-warn">CTA: ${esc(ad.cta)}</span>` : ''}
+                      </div>
+                      <div>${esc(ad.body || '(Creative-only / video hook)')}</div>
+                      ${ad.adUrl ? `<a class="ext-link mono" style="font-size:0.71rem;" href="${esc(ad.adUrl)}" target="_blank" rel="noopener">Inspect in Meta Ad Library ↗</a>` : ''}
+                    </div>
+                  `).join('')}
+                </div>
+              `).join('')}
             </div>
           </div>
         ` : ''}
@@ -1035,10 +1204,14 @@
     `;
   }
 
-  // --- STEPS 10–12 ---
+  // --- STEPS 10–12: PUBLISH, OUTREACH CONTACTS & COMMUNITY MONITOR ---
   function renderStep1012(site) {
     const pubKey = `treg_pub_${site.meta.domain}`;
     const savedPub = JSON.parse(localStorage.getItem(pubKey) || '{}');
+    const v2 = site.enriched?.v2 || {};
+    const contacts = v2.outreachContacts || [];
+    const reddit = v2.communityMonitor?.redditThreads || [];
+    const yt = v2.communityMonitor?.youtubeVideos || [];
     const pubChecks = [
       'Inspect published URL in Search Console (index status + Google canonical matches user canonical).',
       'Confirm URL is in sitemap.xml and linked from at least 2 existing indexed pages (Step 9).',
@@ -1050,11 +1223,12 @@
       <div class="stack-md">
         <div class="section-header">
           <div>
-            <p class="eyebrow">Steps 10, 11 & 12 · Publish Safety, 28-Day Log & Off-Site Mentions</p>
-            <h2 class="section-title">${esc(site.meta.domain)} — Execution Protocol & Citation Outreach</h2>
+            <p class="eyebrow">Steps 10, 11 & 12 · Publish Safety, Outreach Contacts & Reddit/YouTube Monitor</p>
+            <h2 class="section-title">${esc(site.meta.domain)} — Citation Outreach & Community Play</h2>
           </div>
-          <span class="source-tag">One change/week/page · Brand-name anchor text only</span>
+          <span class="source-tag">Tomba Emails + Reddit SERPs + Serper YouTube Videos</span>
         </div>
+
         <div class="broadsheet-split">
           <div class="panel">
             <h3 class="panel-title">Step 12 · Off-Site Mention Targets & Draft Pitches</h3>
@@ -1073,7 +1247,31 @@
               `).join('')}
             </div>
           </div>
+
           <div class="stack-md">
+            <div class="panel">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+                <h3 class="panel-title" style="margin:0;">${tipLabel('Verified Outreach Contacts (Tomba)', 'outreach_emails')}</h3>
+                <span class="source-tag">tomba.companies.emails.list</span>
+              </div>
+              <div class="stack-sm">
+                ${contacts.map(c => `
+                  <div style="padding:10px 12px;border:1px solid var(--rule);background:var(--paper);font-size:0.8rem;">
+                    <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                      <strong class="mono">${esc(c.domain)}</strong>
+                      <span class="badge ${c.emails?.length ? 'badge-pass' : 'badge-neutral'}">${c.totalFound || 0} found</span>
+                    </div>
+                    ${(c.emails || []).length ? c.emails.map(e => `
+                      <div style="display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-top:1px solid var(--rule);">
+                        <span class="mono">${esc(e.email)}</span>
+                        <span style="color:var(--muted);">${esc(e.name)}${e.position ? ` · ${esc(e.position)}` : ''}</span>
+                      </div>
+                    `).join('') : '<div style="color:var(--muted);">Use site contact form / editorial submission page.</div>'}
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
             <div class="panel">
               <h3 class="panel-title">Step 10 · Pre- & Post-Publish Safety Gate</h3>
               <div>
@@ -1085,16 +1283,41 @@
                 `).join('')}
               </div>
             </div>
-            <div class="panel">
-              <h3 class="panel-title">Step 11 · 28-Day Weekly Change Log</h3>
-              <p class="panel-subtitle">Baseline recorded 2026-12-12 → First 28-day verdict window opens 2027-01-09.</p>
-              <div class="table-wrap">
-                <table>
-                  <thead><tr><th>Date</th><th>Change</th><th>Review</th><th>Verdict</th></tr></thead>
-                  <tbody>
-                    <tr><td class="mono">2026-12-12</td><td>Full 12-Step Treg AEO/SEO/GEO Baseline + Moz/CWV/Maps</td><td class="mono">2027-01-09</td><td><span class="badge badge-neutral">Baseline</span></td></tr>
-                  </tbody>
-                </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+            <h3 class="panel-title" style="margin:0;">${tipLabel('Reddit & YouTube AI-Citation Thread Monitor (Step 12 Community Play)', 'community_monitor')}</h3>
+            <span class="source-tag">${reddit.length} Reddit Threads · ${yt.length} YouTube Videos</span>
+          </div>
+          <p class="panel-subtitle">Playbook rule: One honest founder reply from your own account (check subreddit self-promotion rules first — never stage threads or buy mentions).</p>
+          <div class="broadsheet-split">
+            <div>
+              <h4 class="panel-title" style="font-size:0.95rem;margin-bottom:10px;">Active Reddit Threads Ranking in Google US</h4>
+              <div class="stack-sm">
+                ${reddit.map(r => `
+                  <div style="padding:11px 13px;border:1px solid var(--rule);background:var(--paper);font-size:0.81rem;">
+                    <div style="margin-bottom:4px;"><span class="badge badge-warn">${esc(r.subreddit)}</span> <span style="font-size:0.72rem;color:var(--muted);">${esc(r.query)}</span></div>
+                    <a class="ext-link" href="${esc(r.url)}" target="_blank" rel="noopener"><strong>${esc(r.title)}</strong></a>
+                    <div style="font-size:0.76rem;color:var(--ink-2);margin-top:3px;">${esc(r.snippet)}</div>
+                  </div>
+                `).join('') || '<p class="panel-subtitle">No Reddit threads captured.</p>'}
+              </div>
+            </div>
+            <div>
+              <h4 class="panel-title" style="font-size:0.95rem;margin-bottom:10px;">Top Ranking YouTube Videos</h4>
+              <div class="stack-sm">
+                ${yt.map(v => `
+                  <div style="padding:11px 13px;border:1px solid var(--rule);background:var(--paper);font-size:0.81rem;">
+                    <div style="display:flex;justify-content:space-between;gap:6px;margin-bottom:3px;">
+                      <span class="badge badge-neutral">${esc(v.channel || 'YouTube')}</span>
+                      <span class="mono" style="font-size:0.71rem;color:var(--muted);">${esc(v.publishedAt)} ${v.duration ? `· ${esc(v.duration)}` : ''}</span>
+                    </div>
+                    <a class="ext-link" href="${esc(v.url)}" target="_blank" rel="noopener"><strong>${esc(v.title)}</strong></a>
+                    <div style="font-size:0.76rem;color:var(--ink-2);margin-top:3px;">${esc(v.description)}</div>
+                  </div>
+                `).join('') || '<p class="panel-subtitle">No YouTube videos captured.</p>'}
               </div>
             </div>
           </div>
@@ -1110,7 +1333,7 @@
         <div class="section-header">
           <div>
             <p class="eyebrow">Full Provenance · Treg CLI v1.1.1 Telemetry & Endpoint Ledger</p>
-            <h2 class="section-title">All 15 Live Data Sources Behind This Dossier</h2>
+            <h2 class="section-title">All ${DATA.dataSourcesCatalog.length} Live Data Sources Behind This Dossier</h2>
           </div>
           <span class="source-tag">Total Spent: $${DATA.tregCostSummary.totalSpentUsd.toFixed(4)} · Credit Left: $${DATA.tregCostSummary.endingBalanceUsd.toFixed(4)}</span>
         </div>
