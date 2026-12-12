@@ -1,8 +1,9 @@
+import {fileURLToPath} from 'node:url';
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = 'C:/Users/zbail/.gemini/antigravity/scratch/treg-workspace/dashboard';
+const ROOT = path.resolve(process.env.AUDIT_WORKSPACE || fileURLToPath(new URL('..',import.meta.url)), 'dashboard');
 const PORT = 4173;
 const MIME = {
   '.html': 'text/html; charset=utf-8',

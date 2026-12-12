@@ -2,3 +2,9 @@ node_modules/
 .DS_Store
 *.log
 .firecrawl/
+.env
+.env.*
+!.env.example
+.local/
+.netlify/
+publish/

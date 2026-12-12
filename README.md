@@ -1,3 +1,36 @@
+# SEO GEO GO
+
+A second zer0shot product, styled to match Pathworthy: cream, yellow and black with a globe-O wordmark. The public product includes a separate splash, the complete original DistroPixel and SEO Littleton dashboards, two styled findings reports, Markdown/CSV handoffs, standalone offline dashboards and an email-safe summary.
+
+Live product: https://seogeogo.netlify.app
+
+## Setup
+
+Node 22+: `npm ci`, `npm run doctor`, `npm run build`, then `npm run dev` (http://127.0.0.1:4173). Rebuilding uses saved source evidence and makes no paid research calls. The existing Treg CLI connection is used only when explicitly refreshing research. `npm test` checks output completeness, source coverage and private job queue boundaries.
+
+The original collectors and all eleven dashboard tab groups are retained. Machine-specific paths are now portable, and explicit site selection opens either full property dashboard. Provider logos include accessible role tooltips. All 23 source-ledger entries and the expanded 21 AI capability groups are documented in the splash; expanded routes are not misrepresented as results in the five-engine saved examples. The Doubao route is provider-key-only, unpriced and deprecated upstream.
+
+## Reports and dashboards
+
+- [SEO Littleton dashboard](https://seogeogo.netlify.app/dashboard/?site=seolittleton) and [styled report](https://seogeogo.netlify.app/reports/seolittleton/).
+- [DistroPixel dashboard](https://seogeogo.netlify.app/dashboard/?site=distropixel) and [styled report](https://seogeogo.netlify.app/reports/distropixel/).
+- Report headers offer print/save PDF, complete Markdown and offline HTML. Dashboard headers include these exports and the email summary. CSVs remain available in the corresponding report folder.
+- Samples retain their actual December 12 collection date and search windows. They are saved research, not a live visitor scan, a broad share-of-voice estimate, or a guarantee of rankings.
+
+## Production foundation
+
+The installed stack is Node + a static Netlify build, with Supabase client dependencies for gated server API handlers. A separate durable job queue migration, ownership RLS, private output storage, idempotent enqueue, completion fencing, a saved-report worker and 60-second signed downloads are scaffolded. They are not connected to hosted credentials or enabled for public customer jobs. Fresh metered collection remains an explicit operator command.
+
+Read [production setup and remaining gates](docs/PRODUCTION.md) before enabling refreshes or hosted jobs. The original Google Search Console and Analytics integrations require authorized property access; the source workflow's two configured properties do not become a general public audit service merely by being hosted.
+
+## Brand and source
+
+`site/wordmark.svg` contains the outlined SEO GEO GO wordmark with globe O letters; `site/mark.svg` is the compact yellow globe mark. DM Sans is self-hosted with its OFL license. Small provider identification icons are served locally, with English role descriptions; they do not imply partnership.
+
+The existing source documentation below is retained for the audit's data provenance. Source prices describe the recorded sample, not retail pricing or a new-run cost cap.
+
+---
+
 # AEO / SEO / GEO Intelligence Dossier — DistroPixel.com & SEOlittleton.com
 
 Live 12-step **Treg AI SEO Playbook** intelligence suite and standalone interactive dashboard for **DistroPixel.com** and **SEOlittleton.com**, powered by **23 live Treg endpoints** and connected Google OAuth accounts.

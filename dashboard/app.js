@@ -6,8 +6,8 @@
   }
 
   const state = {
-    mode: 'seolittleton', // 'distropixel' | 'seolittleton'
-    tab: 'overview',
+    mode: ['seolittleton','distropixel'].includes(new URLSearchParams(location.search).get('site')) ? new URLSearchParams(location.search).get('site') : (document.body.dataset.defaultSite || 'seolittleton'), // 'distropixel' | 'seolittleton'
+    tab: Array.from(document.querySelectorAll('[data-tab]')).some(t=>t.dataset.tab===new URLSearchParams(location.search).get('tab')) ? new URLSearchParams(location.search).get('tab') : 'overview',
     kwSearch: '',
     kwSort: 'volume',
     serpIdx: 0,
@@ -1415,6 +1415,9 @@
     `;
 
     root.innerHTML = html;
+    document.querySelectorAll('[data-report-link]').forEach(a=>a.href='/reports/'+state.mode+'/');
+    document.querySelectorAll('[data-markdown-link]').forEach(a=>a.href='/reports/'+state.mode+'/implementation-dossier.md');
+    document.querySelectorAll('[data-offline-link]').forEach(a=>a.href='/downloads/'+state.mode+'-dashboard.html');
     bindDynamicEvents();
     wireChartTooltips();
     wireMetricTips();

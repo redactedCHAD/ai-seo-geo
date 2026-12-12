@@ -1,8 +1,9 @@
+import {fileURLToPath} from 'node:url';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const WORKSPACE = 'C:/Users/zbail/.gemini/antigravity/scratch/treg-workspace';
+const WORKSPACE = path.resolve(process.env.AUDIT_WORKSPACE || fileURLToPath(new URL('..', import.meta.url)));
 
 const SITES = [
   {
@@ -35,7 +36,7 @@ function tregCall(toolPath, { method = 'GET', data = null } = {}) {
   if (data !== null) {
     args.push('--data', JSON.stringify(data));
   }
-  const out = execFileSync('treg', args, {
+  const out = execFileSync(process.env.TREG_CLI || 'treg', args, {
     encoding: 'utf8',
     maxBuffer: 20 * 1024 * 1024,
   });
@@ -481,5 +482,6 @@ async function runForSite(site) {
 }
 
 for (const s of SITES) {
+  if (process.env.AUDIT_SITE && s.key !== process.env.AUDIT_SITE) continue;
   await runForSite(s);
 }

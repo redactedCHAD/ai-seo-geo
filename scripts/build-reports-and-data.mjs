@@ -1,7 +1,8 @@
+import {fileURLToPath} from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const WORKSPACE = 'C:/Users/zbail/.gemini/antigravity/scratch/treg-workspace';
+const WORKSPACE = path.resolve(process.env.AUDIT_WORKSPACE || fileURLToPath(new URL('..', import.meta.url)));
 
 const SITE_META = {
   distropixel: {

@@ -1,10 +1,11 @@
+import {fileURLToPath} from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import fs from 'node:fs';
 import path from 'node:path';
 
 const execFileAsync = promisify(execFile);
-const WORKSPACE = 'C:/Users/zbail/.gemini/antigravity/scratch/treg-workspace';
+const WORKSPACE = path.resolve(process.env.AUDIT_WORKSPACE || fileURLToPath(new URL('..', import.meta.url)));
 
 const CONFIGS = [
   {
@@ -66,7 +67,7 @@ async function tregCall(toolId, { method = 'POST', data = null, query = {}, head
     args.push('--header', `${k}: ${v}`);
   }
   if (data !== null) args.push('--data', JSON.stringify(data));
-  const { stdout } = await execFileAsync('treg', args, {
+  const { stdout } = await execFileAsync(process.env.TREG_CLI || 'treg', args, {
     encoding: 'utf8',
     maxBuffer: 25 * 1024 * 1024,
   });
@@ -74,7 +75,7 @@ async function tregCall(toolId, { method = 'POST', data = null, query = {}, head
 }
 
 async function tregBalance() {
-  const { stdout } = await execFileAsync('treg', ['balance'], { encoding: 'utf8' });
+  const { stdout } = await execFileAsync(process.env.TREG_CLI || 'treg', ['balance'], { encoding: 'utf8' });
   return stdout.trim();
 }
 
@@ -421,6 +422,7 @@ async function runForSite(cfg) {
 
 console.log('Starting balance:\n' + await tregBalance());
 for (const cfg of CONFIGS) {
+  if (process.env.AUDIT_SITE && cfg.key !== process.env.AUDIT_SITE) continue;
   await runForSite(cfg);
 }
 console.log('\nEnding balance:\n' + await tregBalance());
