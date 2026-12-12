@@ -2,7 +2,7 @@
 
 ## Shipped product surfaces
 
-A separate Netlify splash, the original complete interactive dashboard for both saved properties, two styled report dossiers, downloadable Markdown/CSV and standalone offline HTML dashboards. The cream, yellow and black visual system follows Pathworthy, with a separate globe-O wordmark. Provider-logo tooltips explain the role of every core connector. The source guide documents the ten core research areas and all 21 expanded AI capabilities supplied for this product.
+A separate Netlify splash, the original complete interactive dashboard for both saved properties, two styled report dossiers, downloadable Markdown/CSV and standalone offline HTML dashboards. The cream, yellow and black visual system follows Pathworthy, with a separate wordmark with a globe only for the final O in GO. Provider-logo tooltips explain the role of every core connector. The source guide documents the ten core research areas and all 21 expanded AI capabilities supplied for this product.
 
 The original dashboard renderer and all eleven tab groups remain in place: overview; baseline; technical; keywords/SERPs; authority/backlinks; five-engine AI/local; brief/draft; refresh; links; outreach/community; and sources. Property selection, query/keyword search and filters, sorting, chart metrics/tooltips, AI answer expansion, local checklists and copy-pitch actions remain available. The two reports use all saved Markdown/CSV inputs rather than a shortened mock dashboard.
 
