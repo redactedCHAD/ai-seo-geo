@@ -1,0 +1,483 @@
+{
+  "domain": "distropixel.com",
+  "collectedAt": "2026-12-12T21:23:35.084Z",
+  "mozMetrics": [
+    {
+      "domain": "distropixel.com",
+      "isSelf": true,
+      "da": 10,
+      "pa": 25,
+      "spamScore": -1,
+      "linkingRootDomains": 39,
+      "externalLinks": 181,
+      "nofollowLinks": 9,
+      "lastCrawled": "2026-11-12"
+    },
+    {
+      "domain": "biddyco.com",
+      "isSelf": false,
+      "da": 24,
+      "pa": 48,
+      "spamScore": 2,
+      "linkingRootDomains": 2047,
+      "externalLinks": 4917,
+      "nofollowLinks": 648,
+      "lastCrawled": "2026-10-04"
+    },
+    {
+      "domain": "darkroomagency.com",
+      "isSelf": false,
+      "da": 30,
+      "pa": 49,
+      "spamScore": 1,
+      "linkingRootDomains": 2002,
+      "externalLinks": 8204,
+      "nofollowLinks": 3784,
+      "lastCrawled": "2026-10-15"
+    },
+    {
+      "domain": "inbeat.agency",
+      "isSelf": false,
+      "da": 37,
+      "pa": 50,
+      "spamScore": 1,
+      "linkingRootDomains": 5577,
+      "externalLinks": 24387,
+      "nofollowLinks": 3630,
+      "lastCrawled": "2026-12-03"
+    },
+    {
+      "domain": "flighted.co",
+      "isSelf": false,
+      "da": 20,
+      "pa": 31,
+      "spamScore": 6,
+      "linkingRootDomains": 1256,
+      "externalLinks": 1833,
+      "nofollowLinks": 151,
+      "lastCrawled": "2026-10-08"
+    }
+  ],
+  "domainOverview": [
+    {
+      "domain": "distropixel.com",
+      "isSelf": true,
+      "visibility": "N/A",
+      "estTraffic": 0,
+      "organicKeywords": 0,
+      "paidKeywords": 0,
+      "ads": "N/A"
+    },
+    {
+      "domain": "biddyco.com",
+      "isSelf": false,
+      "visibility": 0.0002,
+      "estTraffic": 535,
+      "organicKeywords": 49,
+      "paidKeywords": 0,
+      "ads": 0
+    },
+    {
+      "domain": "darkroomagency.com",
+      "isSelf": false,
+      "visibility": 0.0343,
+      "estTraffic": 13058,
+      "organicKeywords": 1403,
+      "paidKeywords": 0,
+      "ads": 0
+    },
+    {
+      "domain": "inbeat.agency",
+      "isSelf": false,
+      "visibility": 0.1406,
+      "estTraffic": 26239,
+      "organicKeywords": 4839,
+      "paidKeywords": 0,
+      "ads": 0
+    },
+    {
+      "domain": "flighted.co",
+      "isSelf": false,
+      "visibility": 0,
+      "estTraffic": 117,
+      "organicKeywords": 49,
+      "paidKeywords": 0,
+      "ads": 0
+    }
+  ],
+  "backlinkSummary": [
+    {
+      "domain": "distropixel.com",
+      "isSelf": true,
+      "srank": null,
+      "referringDomains": 2,
+      "totalBacklinks": 117,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 1
+    },
+    {
+      "domain": "biddyco.com",
+      "isSelf": false,
+      "srank": null,
+      "referringDomains": 75,
+      "totalBacklinks": 184,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 51
+    },
+    {
+      "domain": "darkroomagency.com",
+      "isSelf": false,
+      "srank": null,
+      "referringDomains": 669,
+      "totalBacklinks": 3526,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 249
+    },
+    {
+      "domain": "inbeat.agency",
+      "isSelf": false,
+      "srank": null,
+      "referringDomains": 1654,
+      "totalBacklinks": 13645,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 688
+    }
+  ],
+  "lighthouse": [
+    {
+      "device": "mobile",
+      "lighthouseVersion": "13.4.0",
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "cwv": {
+        "lcp": {
+          "displayValue": "2.7 s",
+          "numericValue": 2724.4973,
+          "score": 0.85
+        },
+        "cls": {
+          "displayValue": "0.001",
+          "numericValue": 0.0014135353335052343,
+          "score": 1
+        },
+        "fcp": {
+          "displayValue": "2.7 s",
+          "numericValue": 2724.4973,
+          "score": 0.59
+        },
+        "tbt": {
+          "displayValue": "0 ms",
+          "numericValue": 0,
+          "score": 1
+        },
+        "si": {
+          "displayValue": "2.7 s",
+          "numericValue": 2724.4973,
+          "score": 0.96
+        },
+        "ttfb": {
+          "displayValue": "Root document took 390 ms",
+          "numericValue": 392,
+          "score": 1
+        }
+      },
+      "opportunities": [
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 1,580 ms",
+          "score": 0
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "displayValue": "Est savings of 2 KiB",
+          "score": 50
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 281 KiB",
+          "score": 50
+        }
+      ]
+    },
+    {
+      "device": "desktop",
+      "lighthouseVersion": "13.4.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "cwv": {
+        "lcp": {
+          "displayValue": "0.8 s",
+          "numericValue": 827.1849,
+          "score": 0.97
+        },
+        "cls": {
+          "displayValue": "0.009",
+          "numericValue": 0.008992828999211978,
+          "score": 1
+        },
+        "fcp": {
+          "displayValue": "0.8 s",
+          "numericValue": 827.1849,
+          "score": 0.94
+        },
+        "tbt": {
+          "displayValue": "0 ms",
+          "numericValue": 0,
+          "score": 1
+        },
+        "si": {
+          "displayValue": "0.8 s",
+          "numericValue": 827.1849,
+          "score": 0.99
+        },
+        "ttfb": {
+          "displayValue": "Root document took 120 ms",
+          "numericValue": 120,
+          "score": 1
+        }
+      },
+      "opportunities": [
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 450 ms",
+          "score": 0
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "displayValue": "Est savings of 2 KiB",
+          "score": 50
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 282 KiB",
+          "score": 50
+        }
+      ]
+    }
+  ],
+  "multiEngineAi": {
+    "gemini": [
+      {
+        "engine": "Google Gemini",
+        "prompt": "What are the best creative agencies for Meta ads and short-form video production for growth-stage brands?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "firstsparkdigital.com",
+          "www.biddyco.com",
+          "apexbrands.io",
+          "www.flighted.co",
+          "www.sparkugc.com"
+        ],
+        "excerpt": "The strongest agencies for growth-stage brands (typically spending $25K to $500K+/month on paid social) fall into two buckets: pure-play performance creative studios that feed your internal media buyers, and full-funnel growth agencies that manage both creative production and media buying under one roof.\n\nTop Creative-Only Studios (If You Have In-House Media Buying)\n\nBiddyco — Best for multi-format creative variety (UGC, motion graphics, statics, and UGC-motion hybrids). Built for brands spending $100K+/month on Meta, they recruit and coach creators from a private network and deliver fresh asset batches every 2 to 4 weeks backed by data across $20M+ in monthly managed spend.\n\nThesis — Best for high-volume, iterative Meta testing. They operate as a dedicated creative strategy and production arm, focusing heavily on rapid hook testing, modular video edits, and systematic creative refreshes"
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "Who builds high-converting paid social creative and landing pages together as one connected system?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.sovyn.com",
+          "sweatpantsagency.com",
+          "www.simpletiger.com",
+          "directiveconsulting.com"
+        ],
+        "excerpt": "Several performance agencies and specialized studios treat paid social ads and post-click landing pages as a single, continuous conversion funnel rather than separate deliverables.\n\nBecause a connected system looks different for an e-commerce brand than for a B2B software company, the right partner depends on your business model:\n\n1. Best for E-Commerce & Consumer Brands (DTC)\n\nIn DTC, connecting paid social to landing pages usually means matching high-velocity ad creative (like UGC, founder stories, or problem/solution hooks) to dedicated listicles, advertorials, or custom product detail pages (PDPs).\n\nPilothouse: Known for high-volume creative testing across Meta and TikTok paired with their in-house conversion rate optimization (CRO) and landing page studio. They build custom pre-sell pages and advertorials specifically mapped to individual ad angles.\n\nCommon Thread Collective (CTC): "
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "How do I choose a performance creative agency for Meta ad campaigns?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.darkroomagency.com",
+          "www.flighted.co",
+          "www.biddyco.com",
+          "www.sparkugc.com",
+          "firstsparkdigital.com"
+        ],
+        "excerpt": "Choosing the right performance creative agency for Meta comes down to verifying that they operate as a data-driven testing system rather than a traditional production house that simply sells pretty assets. Because Meta’s algorithm now relies heavily on creative targeting, your agency’s core job is to turn ad spend into predictable customer acquisition.\n\nEvaluate agencies across four operational pillars and vet them with targeted pitch questions:\n\n1. Match Their Engagement Model to Your Setup\n\nBefore comparing portfolios, clarify what role the agency needs to fill based on your internal team and monthly ad spend:\n\nCreative-Only Studio: Best if you already have a strong in-house media buyer or media agency, and simply need a consistent pipeline of tested ad concepts.\n\nFull-Stack Paid Social Agency: Best if you spend at least $15K–$30K+/month and want one team managing both media buying and"
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "What is the best boutique digital media agency for paid ads, short-form video, and conversion web design?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.darkroomagency.com",
+          "nogood.io",
+          "www.webtonic.io"
+        ],
+        "excerpt": "No single agency dominates all three disciplines equally across every budget and business model, because boutique shops tend to skew either creative-first (paid social + short-form video) or funnel-first (paid acquisition + conversion web design).\n\nThe strongest boutique options that genuinely combine all three capabilities under one roof depend on your business type and monthly budget:\n\nAgency\nCore Strength Across the 3 Pillars\nBest Fit For\nStarting Pricing (2026)\nDarkroom\nPaid Media + Short-Form Video + Shopify/CRO: Integrates Meta/TikTok/Google buying, dedicated short-form/UGC production, and full Shopify design/CRO.\nMid-market & scaling consumer/DTC brands ($10M+ revenue) needing full-stack execution.\nModular; paid media or creative from $10,000/mo each; web builds from $15,000.\nNoGood\nGrowth Squads + Video Studio + CRO: Pairs performance paid social/search with an in-house TikTok/co"
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "How much does a paid social creative and media buying agency typically cost?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.darkroomagency.com",
+          "plaidtesting.com",
+          "www.lor-media.com",
+          "tripledigital.com",
+          "parahgroup.com"
+        ],
+        "excerpt": "A paid social creative and media buying agency typically charges $3,000 to $20,000+ per month in agency fees alone, with paid ad spend billed separately directly to platforms like Meta, TikTok, LinkedIn, or Pinterest. Most growing brands land in the $5,000 to $15,000/month range when combining ongoing ad buying with regular performance creative production.\n\nCommon Pricing Models\n\nPricing Model\nTypical Rate\nBest For\nKey Trade-Off\nPercentage of Ad Spend\n10% – 20% of monthly media spend (often with a $1,000–$3,000/mo minimum)\nVariable or scaling ad budgets where management effort tracks spend.\nFees rise as spend grows; creative production may cost extra.\nFlat Monthly Retainer\n$3,000 – $20,000+/mo depending on scope and creative volume\nPredictable budgets with clearly defined monthly ad and creative deliverables.\nCan feel steep during slow periods if deliverables are underutilized.\nHybrid (B"
+      }
+    ],
+    "googleAiMode": [
+      {
+        "engine": "Google AI Mode",
+        "prompt": "What are the best creative agencies for Meta ads and short-form video production for growth-stage brands?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "newengen.com",
+          "kynship.co",
+          "www.airpost.ai",
+          "www.flighted.co",
+          "growthcurve.co"
+        ],
+        "excerpt": "For growth-stage brands looking to scale Meta ads with high-performing short-form video, the strongest partners combine creative strategy, rapid video production, and media-buying feedback loops into one workflow.\n\nI recommend starting with\n\nKynship\n\nfor creator-led UGC and high-volume testing,\n\nFlighted\n\nfor agile Meta-specific creative sprints, or\n\nNew Engen\n\nif you need an omnichannel powerhouse to solve severe creative fatigue.\n\nTop Performance Creative & Meta Agencies\n\nKynship\n\nCore Strength: Full-funnel creative strategy combined with high-volume User-Generated Content (UGC), creator seeding, and Meta ad optimization.\nBest For: Scaling Direct-to-Consumer (DTC) brands focused on profitable growth and rapid creative testing.\n\nFlighted\n\nCore Strength: High-frequency creative testing—including UGC video, AI voiceover Video Sales Letters (VSLs), and statics—paired with structured Meta s"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "Who builds high-converting paid social creative and landing pages together as one connected system?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.thewojomedia.com",
+          "flixr.co",
+          "www.heydigital.co",
+          "swipepages.com",
+          "www.youtube.com"
+        ],
+        "excerpt": "If you want paid social creative and landing pages built as a single connected system—so pre-click hooks match post-click messaging—the right partner depends on whether you want a done-for-you agency or a self-serve software platform.\n\nFull-Service Agencies (Done-For-You)\n\nThese agencies unify ad creative production, landing page design, and conversion rate optimization (CRO) under one roof so the same performance data drives both assets:\n\nUpgrow\n\nBest For: Tech and B2B companies wanting bundled ad design and landing pages with transparent starting prices.\nConnected System: Sells copywriting, ad design, and landing pages as a single unified package to prevent message mismatch.\nChannels: LinkedIn, Meta, X, Reddit, and Google Ads.\n\nHey Digital\n\nBest For: B2B SaaS teams seeking pipeline and revenue growth from one integrated team.\nConnected System: Connects in-house video/static ad creative"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "How do I choose a performance creative agency for Meta ad campaigns?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.sparkugc.com",
+          "kynship.co",
+          "www.reddit.com",
+          "www.flighted.co",
+          "www.biddyco.com"
+        ],
+        "excerpt": "To choose a performance creative agency for Meta ads, evaluate their data-driven iteration process, testing speed, and account-level accountability rather than just their highlight reel. On Meta, creative is the primary lever for targeting and customer acquisition, so your agency needs to operate as a growth partner rather than a traditional video production house.\n\n1. Core Evaluation Criteria\n\nData-driven iteration loop. Ask how they turn performance data into new concepts. A strong agency reads ad-level metrics—such as hook rate (3-second thumbstop), hold rate, click-through rate (CTR), and cost per acquisition (CPA)—to diagnose why an ad failed or won before writing the next brief.\n\nBrief-to-live turnaround speed. Meta creative fatigues quickly. Confirm their exact production timeline from initial concept approval to delivering launch-ready assets (typically 2 to 3 weeks for structure"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "What is the best boutique digital media agency for paid ads, short-form video, and conversion web design?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "digitalagencynetwork.com",
+          "thriveagency.com",
+          "brandify.io",
+          "www.reddit.com",
+          "www.growthmentor.com"
+        ],
+        "excerpt": "There is no single \"best\" boutique agency for every business, as the right fit depends on your industry and budget,\n\n9AM\n\nis my top pick for consumer/DTC brands needing high-volume creative, while\n\nKonstruct Digital\n\nstands out for B2B companies.\n\nCombining paid media, short-form video, and conversion web design under one roof works best when an agency treats ad creative and landing pages as a single feedback loop rather than disconnected services. Commenters on\n\nReddit's r/digital_marketing\n\nemphasize that smaller boutique shops typically deliver closer collaboration and faster creative iteration than bloated, generalist firms.\n\nTop Boutique Agencies by Focus\n\n9AM\n\nBest for: Direct-to-consumer (DTC) and e-commerce brands bottlenecked by ad creative volume.\nCore strengths: Runs media buying, short-form UGC production, and creator whitelisting as a single unified loop (~50 employees, NYC-"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "How much does a paid social creative and media buying agency typically cost?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "tripledigital.com",
+          "quimbydigital.com",
+          "superdupr.com",
+          "www.darkroomagency.com",
+          "lumiflo.io"
+        ],
+        "excerpt": "A full-service paid social creative and media buying agency typically costs $3,000 to $15,000+ per month in agency fees, separate from your actual ad spend.\n\nBecause you are bundling both media buying (campaign management, audience targeting, optimization) and performance creative (static graphics, video editing, UGC production), pricing depends heavily on your monthly ad budget and the volume of ad creatives required.\n\nCommon Pricing Models\n\nAgencies generally structure combined creative and media buying engagements in one of three ways:\n\nPricing Model\nTypical Cost\nHow It Works\nFlat Monthly Retainer\n$3,000 – $15,000+ / mo\nA fixed monthly fee covering a set number of ad creatives (e.g., 8–20 assets/month) and campaign management up to a certain ad spend cap.\nPercentage of Ad Spend\n10% – 20% of spend\nScales with your budget (often sliding down to 8%–12% if you spend over $100k/month). Usu"
+      }
+    ],
+    "perplexity": [
+      {
+        "engine": "Perplexity Sonar",
+        "prompt": "What are the best creative agencies for Meta ads and short-form video production for growth-stage brands?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "knowlify.com",
+          "www.medianug.com",
+          "kynship.co",
+          "www.nine.am",
+          "marketingo.com"
+        ],
+        "excerpt": "For a growth-stage consumer or ecommerce brand, the strongest shortlist is **Chamber Media, Darkroom, Pilothouse, inBeat, MuteSix, and Kynship**. They combine short-form/UGC production with Meta testing or media buying—rather than treating video as a standalone brand-content project.\n\n| Agency | Best fit | Why consider it |\n|---|---|---|\n| **Chamber Media** | Ecommerce brands wanting one integrated partner | Produces short-form video, UGC, long-form video, and statics, while also providing ad buyers and campaign management. Its published minimum is roughly $5,000–$10,000/month, excluding media.[1][2] |\n| **Darkroom** | Larger consumer brands needing full-funnel growth support | Combines UGC, motion, static, AI, and higher-production creative with paid media and broader growth services. It is generally positioned for more established brands.[1][7] |\n| **Pilothouse** | DTC brands wanting c"
+      },
+      {
+        "engine": "Perplexity Sonar",
+        "prompt": "Who builds high-converting paid social creative and landing pages together as one connected system?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.agencyautom8.com",
+          "angelstouchamerica.com",
+          "growthpadsouth.com",
+          "inbeat.agency",
+          "digitalmindsagency.com"
+        ],
+        "excerpt": "**Autom8 Agency** builds paid social creative and high-converting landing pages together as one connected client-acquisition system. Its offering combines strategy, creative, media buying, funnels, and automation, with ads and landing pages designed, built, and optimized as one machine.[1]"
+      },
+      {
+        "engine": "Perplexity Sonar",
+        "prompt": "How do I choose a performance creative agency for Meta ad campaigns?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.sparkugc.com",
+          "knowlify.com",
+          "www.medianug.com",
+          "bngr.io",
+          "inbeat.agency"
+        ],
+        "excerpt": "Choose the agency that can demonstrate a repeatable **creative-testing and learning loop**, not merely attractive ads or a polished portfolio. The strongest partner links each concept to Meta results, quickly iterates winners, and has a production model suited to your budget and volume.[1][5]\n\n## 1. Define what you need\n\nDecide whether you need:\n\n- **Creative only:** Your existing media buyer runs campaigns.\n- **Creative plus testing support:** The agency produces assets and helps interpret results.\n- **Full-service Meta management:** The agency handles creative, media buying, optimization, and reporting.\n\nAlso identify your main bottleneck: new concepts, UGC creators, static ads, video editing, landing-page alignment, or declining creative performance.\n\n## 2. Evaluate the testing system\n\nAsk each agency:\n\n- How many **distinct concepts**, not merely resized assets, will you receive mont"
+      }
+    ]
+  },
+  "localPack": [],
+  "ga4": null,
+  "gbpStatus": {
+    "connected": true,
+    "status": "paused_by_treg",
+    "note": "Google Business Profile API is connected on your Treg account, currently paused pending Google API approval (auto-enables once approved)."
+  }
+}

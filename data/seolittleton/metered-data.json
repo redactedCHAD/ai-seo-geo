@@ -1,0 +1,3376 @@
+{
+  "domain": "seolittleton.com",
+  "collectedAt": "2026-12-12T21:13:58.603Z",
+  "step3_keywords": {
+    "provider": "Serpstat + Treg Routed SERP",
+    "keywords": [
+      {
+        "keyword": "google business profile optimization",
+        "volume": 5400,
+        "difficulty": 13,
+        "cpc": 7.470419,
+        "competition": 6,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo agency",
+        "volume": 3600,
+        "difficulty": 22,
+        "cpc": 6.327832,
+        "competition": 9,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo company",
+        "volume": 2900,
+        "difficulty": 15,
+        "cpc": 9.967354851771002,
+        "competition": 7,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "adlocal",
+        "volume": 2900,
+        "difficulty": 49,
+        "cpc": 9.577936,
+        "competition": 47,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo experts",
+        "volume": 1300,
+        "difficulty": 7.23,
+        "cpc": 9.170603,
+        "competition": 2,
+        "intents": [
+          "informational",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local search engine optimization services",
+        "volume": 1000,
+        "difficulty": 15,
+        "cpc": 3.3380029999999996,
+        "competition": 7,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo marketing services",
+        "volume": 880,
+        "difficulty": 27,
+        "cpc": 9.675458,
+        "competition": 8,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo consultants",
+        "volume": 880,
+        "difficulty": 17,
+        "cpc": 11.85,
+        "competition": 3,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo consultation",
+        "volume": 880,
+        "difficulty": 22,
+        "cpc": 7.521836,
+        "competition": 3,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "service seo local",
+        "volume": 880,
+        "difficulty": 35,
+        "cpc": 10.78216,
+        "competition": 3,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "best local search engine optimization companies",
+        "volume": 720,
+        "difficulty": 13,
+        "cpc": 778.450363,
+        "competition": 5,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo services for small business",
+        "volume": 720,
+        "difficulty": 14,
+        "cpc": 17.90784,
+        "competition": 25,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo services for small businesses",
+        "volume": 720,
+        "difficulty": 17,
+        "cpc": 17.90784,
+        "competition": 25,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "small business local seo services",
+        "volume": 720,
+        "difficulty": 16,
+        "cpc": 11.22262,
+        "competition": 19,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "google business search engine optimization",
+        "volume": 720,
+        "difficulty": 50,
+        "cpc": 9.052524,
+        "competition": 29,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google business optimization",
+        "volume": 590,
+        "difficulty": 26,
+        "cpc": 8.92,
+        "competition": 3,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google business profile gbp optimization",
+        "volume": 590,
+        "difficulty": 35,
+        "cpc": 17.504212,
+        "competition": 45,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "optimising google my business",
+        "volume": 590,
+        "difficulty": 24,
+        "cpc": 10.39,
+        "competition": 25,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google my business optimizer",
+        "volume": 590,
+        "difficulty": 8,
+        "cpc": 10.39,
+        "competition": 25,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo denver",
+        "volume": 480,
+        "difficulty": 14,
+        "cpc": 9.775253,
+        "competition": 14,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "denver local seo",
+        "volume": 480,
+        "difficulty": 8,
+        "cpc": 6.300670250471033,
+        "competition": 7,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo firms",
+        "volume": 320,
+        "difficulty": 7,
+        "cpc": 12.63,
+        "competition": 5,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "google business profile seo",
+        "volume": 320,
+        "difficulty": 40,
+        "cpc": 11.698899,
+        "competition": 27,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "local citations service",
+        "volume": 320,
+        "difficulty": 5,
+        "cpc": 8.06619,
+        "competition": 28,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo firm",
+        "volume": 260,
+        "difficulty": 22,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "atlanta local seo",
+        "volume": 260,
+        "difficulty": 5,
+        "cpc": 0,
+        "competition": 2,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "how to optimize google business profile",
+        "volume": 260,
+        "difficulty": 15,
+        "cpc": 2.9999999999999996,
+        "competition": 48,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google business profile optimization for local businesses",
+        "volume": 260,
+        "difficulty": 21,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google my business profile optimization",
+        "volume": 260,
+        "difficulty": 17,
+        "cpc": 0,
+        "competition": 7,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo pricing",
+        "volume": 260,
+        "difficulty": 5,
+        "cpc": 5.041655332625603,
+        "competition": 9,
+        "intents": [
+          "transactional"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "gbp optimization",
+        "volume": 210,
+        "difficulty": 8,
+        "cpc": 5.577193,
+        "competition": 35,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google my business services",
+        "volume": 170,
+        "difficulty": 21,
+        "cpc": 5.864504999999999,
+        "competition": 23,
+        "intents": [
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "atlanta seo consulting",
+        "volume": 110,
+        "difficulty": 25,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "how much does local seo cost",
+        "volume": 110,
+        "difficulty": 11,
+        "cpc": 4.292287,
+        "competition": 13,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "atlanta local seo company",
+        "volume": 90,
+        "difficulty": 21,
+        "cpc": 0,
+        "competition": 4,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "how to optimize my google business profile",
+        "volume": 50,
+        "difficulty": 18,
+        "cpc": 5.685742,
+        "competition": 36,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "best local seo company in the nation",
+        "volume": 30,
+        "difficulty": 11,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "local seo services for contractors",
+        "volume": 30,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "improve google business profile engagement",
+        "volume": 20,
+        "difficulty": 2,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "gmb profile optimization",
+        "volume": 20,
+        "difficulty": 1,
+        "cpc": 10.127144,
+        "competition": 16,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "atlanta website optimization",
+        "volume": 10,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 7,
+        "intents": [
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:local seo services",
+        "myRank": null
+      },
+      {
+        "keyword": "optimized google business profile",
+        "volume": 10,
+        "difficulty": 17,
+        "cpc": 5.88,
+        "competition": 32,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "how to optimize my business on google",
+        "volume": 10,
+        "difficulty": 4,
+        "cpc": 0,
+        "competition": 86,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "boost google business profile",
+        "volume": 10,
+        "difficulty": null,
+        "cpc": 13.529493410704134,
+        "competition": 61,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google listing optimization",
+        "volume": 10,
+        "difficulty": 14,
+        "cpc": 6.489671999999999,
+        "competition": 43,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google my business optimization tips",
+        "volume": 10,
+        "difficulty": 18,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "google my business strategy",
+        "volume": 10,
+        "difficulty": 4,
+        "cpc": 0,
+        "competition": 36,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:google business profile optimization",
+        "myRank": null
+      },
+      {
+        "keyword": "seo centennial co",
+        "volume": 10,
+        "difficulty": null,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": {
+          "page": "https://seolittleton.com/centennial-seo.html",
+          "position": 12.5,
+          "impressions": 12
+        }
+      },
+      {
+        "keyword": "littleton seo",
+        "volume": 1,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": {
+          "page": "https://seolittleton.com/learn/",
+          "position": 6.437229437229437,
+          "impressions": 231
+        }
+      }
+    ],
+    "serps": [
+      {
+        "keyword": "littleton seo",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Reviews For Top 10 SEO Link Building Software-Littlefield ...",
+            "url": "https://www.10seos.com/us/link-building-software-companies-in-littlefield-usa",
+            "domain": "www.10seos.com",
+            "snippet": "We deploy digital marketing strategies to help companies rank on the first page of google, give website and mobile application overhaul design & development ...Read more"
+          },
+          {
+            "position": 2,
+            "title": "Local SEO & National SEO Services | Stratton Digital",
+            "url": "https://www.youtube.com/watch?v=jGn3HFNQfBY",
+            "domain": "www.youtube.com",
+            "snippet": ""
+          },
+          {
+            "position": 3,
+            "title": "Why SEO Agency Doesn't Matter To Anyone by Cortney",
+            "url": "https://branions.com/profile/lbl-niche-seo-agency6122",
+            "domain": "branions.com",
+            "snippet": "A niche SEO For Competitive Markets agency specializes in a particular market, business model, or geographical market. By narrowing their focus, these agencies ...Read more"
+          },
+          {
+            "position": 4,
+            "title": "20 Best Colorado SEO Experts for 2026",
+            "url": "https://www.plerdy.com/seo-experts-colorado/",
+            "domain": "www.plerdy.com",
+            "snippet": "The list features Colorado SEO experts based on proven experience, visibility in the SEO community, client results, thought leadership, and unique skill sets.Read more"
+          },
+          {
+            "position": 5,
+            "title": "Advertising agency in Littleton, Colorado - WSI Digital Marketing",
+            "url": "https://wsidms.com/advertising-agency/colorado/littleton/",
+            "domain": "wsidms.com",
+            "snippet": "Advertising agency in Littleton, Colorado. WSI Digital Marketing. Unlocking ... Home Advertising Agency Colorado Littleton. Contact us (720) 868-8050Read more"
+          },
+          {
+            "position": 6,
+            "title": "Feedback - Denver Colorado SEO Consultant Marketing",
+            "url": "https://coloradoseo.webnode.page/feedback/",
+            "domain": "coloradoseo.webnode.page",
+            "snippet": "Contact. Colorado SEO Consultant Marketing 5744 S. Harlan St Littleton, CO 80123 303-501-4944 denverseomarketing@yahoo.com. © 2011 All rights reserved. Create ...Read more"
+          },
+          {
+            "position": 7,
+            "title": "Local SEO Training - Extra Resources - 6",
+            "url": "https://www.youtube.com/watch?v=NNLaPQcVH3c",
+            "domain": "www.youtube.com",
+            "snippet": ""
+          },
+          {
+            "position": 8,
+            "title": "Little Rock AR SEO Agency",
+            "url": "https://www.seoteric.com/little-rock-ar-digital-marketing/little-rock-ar-seo/",
+            "domain": "www.seoteric.com",
+            "snippet": "SEOteric is Little Rock's premier SEO company and digital marketing agency. We provide branding, custom design, SEO, social media, and marketing solutions, ..."
+          },
+          {
+            "position": 9,
+            "title": "Google Local SEO | Littlejohn's Web Shop",
+            "url": "https://littlejohnswebshop.com/local-seo/",
+            "domain": "littlejohnswebshop.com",
+            "snippet": "We'll get you listed on Google Maps, Bing, Yelp, Apple Maps, and Facebook to help increase website and foot traffic to your business.Read more"
+          }
+        ]
+      },
+      {
+        "keyword": "local seo company littleton co",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Best SEO Agencies in Denver",
+            "url": "https://www.socialappshq.com/seo/best-agencies/usa/denver/",
+            "domain": "www.socialappshq.com",
+            "snippet": "Boulder SEO Marketing is a specialized SEO agency that focuses solely on search engine optimization. Their team of experts uses a proprietary SEO methodology ...Read more"
+          },
+          {
+            "position": 2,
+            "title": "Best Web Development Companies in Golden 2026",
+            "url": "https://agencies.semrush.com/list/web-development/golden/",
+            "domain": "agencies.semrush.com",
+            "snippet": "SeoProfy is an ROI-driven SEO agency that. Local maps + organic rankings + high-converting websites + AI Optimization. We provide web design, SEO, social media ..."
+          },
+          {
+            "position": 3,
+            "title": "Contact Us - Denver Colorado SEO Consultant Marketing",
+            "url": "https://coloradoseo.webnode.page/contact-us/",
+            "domain": "coloradoseo.webnode.page",
+            "snippet": "5744 S. Harlan St 80123 Littleton, CO 303-501-4944 Feel visit from the hours of: Mon - Fri 9:00AM - 6:00PM Or send us an email 24 hours a day,"
+          },
+          {
+            "position": 4,
+            "title": "Local Denver SEO | BBB Business Profile",
+            "url": "https://www.bbb.org/us/co/denver/profile/seo-services/local-denver-seo-1296-1000191338",
+            "domain": "www.bbb.org",
+            "snippet": "Phone: (720) 258-6062. SEO Services in Denver, CO. See BBB rating, reviews, complaints, and more. Hours MMonday 8:00 AM - 6:00 PM. FFriday 8:00 AM - 6:00 PM"
+          },
+          {
+            "position": 5,
+            "title": "Top Seo SMM Management Co - Estes Park",
+            "url": "https://www.mapquest.com/us/colorado/top-seo-smm-management-co-364671511",
+            "domain": "www.mapquest.com",
+            "snippet": "Top Seo SMM Management Co is a digital marketing agency based in Estes Park, CO, specializing in search engine optimization and social media management services ...Read more"
+          },
+          {
+            "position": 6,
+            "title": "Foundation Digital Strategies - Littleton, CO",
+            "url": "https://locatefaith.com/business/foundation-digital-strategies",
+            "domain": "locatefaith.com",
+            "snippet": "Foundation Digital Strategies is an SEO/AEO and Google Ads agency that helps small and mid-sized businesses get found online by their target audiences.Read more"
+          },
+          {
+            "position": 7,
+            "title": "Best Digital Marketing Agencies for Small Business in ...",
+            "url": "https://agencies.semrush.com/list/lakewood/small-business/",
+            "domain": "agencies.semrush.com",
+            "snippet": "Griffin Digital is your trusted digital marketing team. With expertise in Website Development, SEO, CRM, Social Media, Paid Ads, and more, we elevate your ...Read more"
+          },
+          {
+            "position": 8,
+            "title": "Colorado SEO Expert Marketing | Littleton CO",
+            "url": "https://www.facebook.com/100057731886904?locale=mk_MK",
+            "domain": "www.facebook.com",
+            "snippet": "Colorado SEO Expert Marketing, Littleton. 73 следачи. If you need reliable web marketing please visit http://www.contentmarketingspot.com/search-engine-op."
+          },
+          {
+            "position": 9,
+            "title": "Business Development in Littleton, CO",
+            "url": "https://local.yahoo.com/business-services/business-development/co/littleton/4/",
+            "domain": "local.yahoo.com",
+            "snippet": "Reputation Local. Reputation Local is a small business digital marketing agency offering local SEO, online reputation management, social media marketing, Google ...Read more"
+          }
+        ]
+      },
+      {
+        "keyword": "seo highlands ranch co",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Denver SEO Agency | SEO Company Denver | COSEOCO",
+            "url": "https://coseoco.com/locations/denver/",
+            "domain": "coseoco.com",
+            "snippet": "Increase visibility & leads with the top Denver SEO agency. Local strategies, real results. Get found by the right customers—fast with COSEOCO."
+          },
+          {
+            "position": 2,
+            "title": "Something went wrong! Show Error",
+            "url": "https://highcountrydigital.io/seo",
+            "domain": "highcountrydigital.io",
+            "snippet": "Something went wrong! Show Error"
+          },
+          {
+            "position": 3,
+            "title": "The Best 19 Colorado SEO Companies to Choose From",
+            "url": "https://www.taylorscherseo.com/blog/best-seo-agencies-colorado",
+            "domain": "www.taylorscherseo.com",
+            "snippet": "1. Taylor Scher Consulting, LLC (Best for B2B Tech Companies) · 2. Firestarter SEO · 3. Intero Digital Marketing Agency · 4. Epidemic Marketing · 5.Read more"
+          },
+          {
+            "position": 4,
+            "title": "Top 20 Search Engine Optimization Companies in Colorado",
+            "url": "https://www.inven.ai/company-lists/top-20-search-engine-optimization-companies-in-colorado",
+            "domain": "www.inven.ai",
+            "snippet": "Search engine optimization (SEO) companies in Colorado operate in a dynamic market focused on enhancing the online presence of businesses.Read more"
+          },
+          {
+            "position": 5,
+            "title": "20 Best SEO Agencies in Denver, Colorado for 2026",
+            "url": "https://seos.co/rankings/cities/best-seo-agencies-denver-colorado/",
+            "domain": "seos.co",
+            "snippet": "Intero Digital ranks #1 as the best SEO agency serving Denver, Colorado. Fuel Online ranks #2 and Firestarter SEO ranks #3. 4.8 rating from 147 ..."
+          },
+          {
+            "position": 6,
+            "title": "Denver SEO Companies, Experts, and Consultants",
+            "url": "https://markitors.com/denver-seo-companies-experts-consultants/",
+            "domain": "markitors.com",
+            "snippet": "List of the best Denver SEO Companies, experts, and top consultants. Carefully vetted and hand selected for Denver small businesses."
+          },
+          {
+            "position": 7,
+            "title": "https://g.co/kgs/c67Gd7B",
+            "url": "https://g.co/kgs/c67Gd7B",
+            "domain": "g.co",
+            "snippet": "No information is available for this page."
+          },
+          {
+            "position": 8,
+            "title": "Top Link Building Agencies in Denver, Colorado",
+            "url": "https://www.50pros.com/hire/search-engine-optimization/link-building/in/denver-colorado",
+            "domain": "www.50pros.com",
+            "snippet": "Find and compare the best link building agencies in Denver, Colorado. Part of SEO Agencies. All vetted with real client reviews. 250+ Hourly Rate"
+          },
+          {
+            "position": 9,
+            "title": "Honorable SEO - Evergreen",
+            "url": "https://www.mapquest.com/us/colorado/honorable-seo-evergreen-443240991",
+            "domain": "www.mapquest.com",
+            "snippet": "4961 Little Cub Creek Rd, Evergreen, CO, 80439 Honorable SEO is a search engine marketing firm located in Evergreen, Colorado. Hours Open until 8 pm Sun 8 am - ..."
+          }
+        ]
+      },
+      {
+        "keyword": "google business profile optimization service",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Get Listed on Google - Google Business Profile US",
+            "url": "https://business.google.com/us/business-profile/",
+            "domain": "business.google.com",
+            "snippet": "List your business on Google with a free Business Profile. Optimize with the right keyword. Personalize your profile with photos, manage customer reviews, and ..."
+          },
+          {
+            "position": 2,
+            "title": "Tips to improve your local ranking on Google",
+            "url": "https://support.google.com/business/answer/7091?hl=en",
+            "domain": "support.google.com",
+            "snippet": "You can use your Business Profile to improve your business's local ranking. Make sure your business info is as complete as possible in your Business Profile. ..."
+          },
+          {
+            "position": 3,
+            "title": "The Ultimate Guide to Google Business Profile Optimization",
+            "url": "https://www.haleymarketing.com/resources/ask-haley-blog/ultimate-guide-google-business-profile-optimization",
+            "domain": "www.haleymarketing.com",
+            "snippet": "Simply put, it's the process of updating and enhancing your business listing so that it shows up prominently in Google Search and Google Maps"
+          },
+          {
+            "position": 4,
+            "title": "Google My Business (GMB) Optimization Services",
+            "url": "https://www.fiverr.com/categories/online-marketing/local-seo-services/google-my-business",
+            "domain": "www.fiverr.com",
+            "snippet": "Optimize your Google My Business listing with top freelance services. Improve your local search visibility and attract more customers!"
+          },
+          {
+            "position": 5,
+            "title": "Google Business Profile Optimization Services",
+            "url": "https://www.searchbloom.com/google-business-profile-optimization-services/",
+            "domain": "www.searchbloom.com",
+            "snippet": "Boost your online presence with our Google Business Profile Optimization Services. Discover how to rank higher and attract more customers today!"
+          },
+          {
+            "position": 6,
+            "title": "Google My Business Optimization Service | GMB SEO",
+            "url": "https://movingminds.io/google-my-business-optimization-service/",
+            "domain": "movingminds.io",
+            "snippet": "Google My Business optimization is the process of fine-tuning your GMB profile so it can compete in local search results and Google Maps.Read more"
+          },
+          {
+            "position": 7,
+            "title": "How To Optimize A Google Business Profile (Free Checklist For ...",
+            "url": "https://www.youtube.com/watch?v=srBGQd_27RU",
+            "domain": "www.youtube.com",
+            "snippet": ""
+          },
+          {
+            "position": 8,
+            "title": "Google Business Profile Optimization & Analytics Tips",
+            "url": "https://uberall.com/en-us/resources/blog/how-to-optimize-google-business-profiles",
+            "domain": "uberall.com",
+            "snippet": "This Is How to Optimize Google Business Profiles · 1. Keep Your GBP Accurate and Up to Date · 2. Generate and Respond to Customer Reviews · 3. Publish Google Posts.Read more"
+          }
+        ]
+      },
+      {
+        "keyword": "how much does local seo cost",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Local SEO Pricing: Why 86% of Agencies Hide Their Rates",
+            "url": "https://www.youtube.com/watch?v=UdyyNlt1j7U",
+            "domain": "www.youtube.com",
+            "snippet": ""
+          },
+          {
+            "position": 2,
+            "title": "The Cost of Local SEO",
+            "url": "https://www.proceedinnovative.com/blog/local-seo-cost/",
+            "domain": "www.proceedinnovative.com",
+            "snippet": "businesses that work with a digital marketing agency will generally spend between $1500 and $5000 per month for local SEO services."
+          },
+          {
+            "position": 3,
+            "title": "How Much Does Local SEO Cost?",
+            "url": "https://wolfpackadvising.com/blog/how-much-does-local-seo-cost/",
+            "domain": "wolfpackadvising.com",
+            "snippet": "Local SEO costs vary depending on various factors. But, pricing tends to range from $20/month to $299+/month."
+          },
+          {
+            "position": 4,
+            "title": "Local SEO Pricing: 2026 Cost & Scope Guide - Rank Outlaw",
+            "url": "https://rankoutlaw.com/seo/local-seo-pricing/",
+            "domain": "rankoutlaw.com",
+            "snippet": "64% charging monthly retainers under $1,000, with $500 to $1,000 the most common band; hourly rates most commonly between $50 and $100; and ..."
+          },
+          {
+            "position": 5,
+            "title": "How Much Does SEO Cost for a Small Business? (2027 ...",
+            "url": "https://sapphireseosolutions.com/blog/how-much-does-seo-cost-for-a-small-business",
+            "domain": "sapphireseosolutions.com",
+            "snippet": "local SEO pricing at $1,557 a month on average, based on providers serving local markets. Agencies averaged $1,819 and freelancers about $1,150."
+          },
+          {
+            "position": 6,
+            "title": "How Much Does SEO Cost for Local Service Businesses?",
+            "url": "https://onlinevisibilitypros.com/marketing-for-service-business/how-much-does-local-seo-cost/",
+            "domain": "onlinevisibilitypros.com",
+            "snippet": "Typically, you should budget anywhere from $100 to $5,000 a month for your company's SEO services. The main types of local SEO include: Small- ...Read more"
+          },
+          {
+            "position": 7,
+            "title": "SEO Packages Cost: What Each Price Level Includes | KRS",
+            "url": "https://savemyrank.com/blog/seo-packages-cost/",
+            "domain": "savemyrank.com",
+            "snippet": "Local SEO in the same poll: providers serving local markets charge $1,557 a month on average. Agencies average $1,819 and freelancers about ...Read more"
+          },
+          {
+            "position": 8,
+            "title": "Local SEO Cost: A Realistic 2026 Pricing Guide",
+            "url": "https://ai-tools-for-local-seo.com/blog/local-seo-cost",
+            "domain": "ai-tools-for-local-seo.com",
+            "snippet": "Local SEO usually costs $500 to $3,000 per month, with hourly work commonly priced at $50 to $300 per hour. That wide range exists because ...Read more"
+          }
+        ]
+      },
+      {
+        "keyword": "local seo denver",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Denver Local SEO Company | Frustrated with Your ...",
+            "url": "https://www.clickmentality.com/services/search-engine-optimization/denver-local-seo/",
+            "domain": "www.clickmentality.com",
+            "snippet": "Our local SEO services help Denver businesses improve visibility in Google, Google Maps, and AI Search. Whether you own a restaurant, retail store, ...Read more"
+          },
+          {
+            "position": 2,
+            "title": "Denver Local SEO recommendations : r/localseo",
+            "url": "https://www.reddit.com/r/localseo/comments/19de4yt/denver_local_seo_recommendations/",
+            "domain": "www.reddit.com",
+            "snippet": "Working with Aber SEO made the difference: they handled local setup, optimized my Google Business Profile, managed citations, and provided clear ...Read more"
+          },
+          {
+            "position": 3,
+            "title": "Local SEO Denver | Local SEO Services",
+            "url": "https://localseodenver.com/",
+            "domain": "localseodenver.com",
+            "snippet": "Local SEO helps your business show up when nearby customers are ready to buy. We optimize your Google Business Profile, target location-based keywords, and ...Read more"
+          },
+          {
+            "position": 4,
+            "title": "Local SEO Denver, CO",
+            "url": "https://www.consultpr.net/local-seo-denver-co",
+            "domain": "www.consultpr.net",
+            "snippet": "Our team is the best in Local SEO in Denver, CO and can help you get to the top! Give us a call to get started!"
+          },
+          {
+            "position": 5,
+            "title": "The Best Local SEO Companies in Denver - Oct 2026 - Manifest",
+            "url": "https://themanifest.com/seo/local/agencies/denver",
+            "domain": "themanifest.com",
+            "snippet": "Highly reviewed Local SEO companies in Denver include SmartSites, Breakline, Hibu, Firestarter SEO, Eclipse Marketing, Legal Guardian Digital, ..."
+          },
+          {
+            "position": 6,
+            "title": "15 Top Denver SEO Agencies to Know",
+            "url": "https://www.builtincolorado.com/articles/seo-agencies-denver-colorado",
+            "domain": "www.builtincolorado.com",
+            "snippet": "What it does: Colorado SEO Services focuses on local SEO for small businesses competing in the Denver market. It builds visibility in local search results ...Read more"
+          },
+          {
+            "position": 7,
+            "title": "Local Denver SEO Agency",
+            "url": "https://www.v9digital.com/denver-seo/",
+            "domain": "www.v9digital.com",
+            "snippet": "With decades of SEO experience, we help companies both large and small to maximize their organic search presence in the Denver area. We love Denver and look ..."
+          },
+          {
+            "position": 8,
+            "title": "Denver SEO Company: Expert Search Engine Optimization ...",
+            "url": "https://www.getfoundfast.com/",
+            "domain": "www.getfoundfast.com",
+            "snippet": "Looking for the best Denver SEO company? Get Found Fast is one of Colorado's most trusted SEO agencies. Contact us for a FREE Consultation."
+          },
+          {
+            "position": 9,
+            "title": "Best Local SEO Companies in Denver 2026",
+            "url": "https://agencies.semrush.com/list/local-seo/denver/",
+            "domain": "agencies.semrush.com",
+            "snippet": "Firestarter SEO is Denver's #1 SEO agency and has been serving businesses for over 12 years. We have built 1000s of successful SEO strategies and more ...Read more"
+          }
+        ]
+      }
+    ]
+  },
+  "step4_competitors": {
+    "topCompetitors": [
+      {
+        "domain": "agencies.semrush.com",
+        "appearances": 3
+      },
+      {
+        "domain": "coloradoseo.webnode.page",
+        "appearances": 2
+      },
+      {
+        "domain": "10seos.com",
+        "appearances": 1
+      },
+      {
+        "domain": "branions.com",
+        "appearances": 1
+      },
+      {
+        "domain": "plerdy.com",
+        "appearances": 1
+      }
+    ],
+    "gaps": [
+      {
+        "keyword": "agencies for marketing",
+        "volume": 60500,
+        "difficulty": 20,
+        "cpc": 17.15999984741211,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 8,
+        "competitorPage": "https://agencies.semrush.com/list/texas/"
+      },
+      {
+        "keyword": "and marketing agency",
+        "volume": 60500,
+        "difficulty": 52,
+        "cpc": 17.15999984741211,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 8,
+        "competitorPage": "https://agencies.semrush.com/list/los-angeles/"
+      },
+      {
+        "keyword": "marketing agencies",
+        "volume": 60500,
+        "difficulty": 77,
+        "cpc": 17.15999984741211,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://agencies.semrush.com/list/united-states/"
+      },
+      {
+        "keyword": "marketing agency",
+        "volume": 60500,
+        "difficulty": 73,
+        "cpc": 17.15999984741211,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://agencies.semrush.com/list/san-diego/"
+      },
+      {
+        "keyword": "agencies for digital marketing",
+        "volume": 40500,
+        "difficulty": 22,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://agencies.semrush.com/list/"
+      },
+      {
+        "keyword": "and seo services",
+        "volume": 40500,
+        "difficulty": 20,
+        "cpc": 42.400001525878906,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://agencies.semrush.com/list/seo/california/"
+      },
+      {
+        "keyword": "digital marketing ads agency",
+        "volume": 40500,
+        "difficulty": 29,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 9,
+        "competitorPage": "https://agencies.semrush.com/list/greensboro/"
+      },
+      {
+        "keyword": "digital marketing advertising agency",
+        "volume": 40500,
+        "difficulty": 45,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://agencies.semrush.com/list/"
+      },
+      {
+        "keyword": "digital marketing advertising companies",
+        "volume": 40500,
+        "difficulty": 52,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 14,
+        "competitorPage": "https://agencies.semrush.com/list/illinois/"
+      },
+      {
+        "keyword": "digital marketing agency",
+        "volume": 40500,
+        "difficulty": 83,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://agencies.semrush.com/list/united-states/"
+      },
+      {
+        "keyword": "digital marketing and advertising companies",
+        "volume": 40500,
+        "difficulty": 26,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 9,
+        "competitorPage": "https://agencies.semrush.com/list/illinois/"
+      },
+      {
+        "keyword": "digital marketing and advertising company",
+        "volume": 40500,
+        "difficulty": 41,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 7,
+        "competitorPage": "https://agencies.semrush.com/list/salt-lake-city/"
+      },
+      {
+        "keyword": "digital marketing for agencies",
+        "volume": 40500,
+        "difficulty": 33,
+        "cpc": 19.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 2,
+        "competitorPage": "https://agencies.semrush.com/list/united-states/"
+      },
+      {
+        "keyword": "seo optimization services",
+        "volume": 40500,
+        "difficulty": 40,
+        "cpc": 42.400001525878906,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 3,
+        "competitorPage": "https://agencies.semrush.com/list/seo/united-states/"
+      },
+      {
+        "keyword": "seo services",
+        "volume": 40500,
+        "difficulty": 34,
+        "cpc": 42.400001525878906,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 8,
+        "competitorPage": "https://agencies.semrush.com/list/seo/houston/"
+      },
+      {
+        "keyword": "seo services seo",
+        "volume": 40500,
+        "difficulty": 29,
+        "cpc": 42.400001525878906,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 2,
+        "competitorPage": "https://agencies.semrush.com/list/seo/united-states/"
+      },
+      {
+        "keyword": "seo services services",
+        "volume": 40500,
+        "difficulty": 29,
+        "cpc": 42.400001525878906,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 7,
+        "competitorPage": "https://agencies.semrush.com/list/seo/houston/"
+      },
+      {
+        "keyword": "a g agency",
+        "volume": 27100,
+        "difficulty": 0,
+        "cpc": 25.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://agencies.semrush.com/list/agriculture/california/"
+      },
+      {
+        "keyword": "ad agencies",
+        "volume": 27100,
+        "difficulty": 22,
+        "cpc": 25.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://agencies.semrush.com/list/advertising/san-diego/"
+      },
+      {
+        "keyword": "advertising firms",
+        "volume": 27100,
+        "difficulty": 21,
+        "cpc": 25.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://agencies.semrush.com/list/advertising/michigan/"
+      },
+      {
+        "keyword": "agencies of advertising",
+        "volume": 27100,
+        "difficulty": 34,
+        "cpc": 25.809999465942383,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://agencies.semrush.com/list/advertising/san-diego/"
+      },
+      {
+        "keyword": "digital marketing agencies near me",
+        "volume": 27100,
+        "difficulty": 12,
+        "cpc": 18.149999618530273,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 2,
+        "competitorPage": "https://agencies.semrush.com/list/salt-lake-city/"
+      },
+      {
+        "keyword": "digital marketing agency near me",
+        "volume": 27100,
+        "difficulty": 44,
+        "cpc": 18.149999618530273,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://agencies.semrush.com/list/salt-lake-city/"
+      },
+      {
+        "keyword": "agency for seo",
+        "volume": 22200,
+        "difficulty": 32,
+        "cpc": 41.97999954223633,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 1,
+        "competitorPage": "https://agencies.semrush.com/list/seo/new-york/"
+      },
+      {
+        "keyword": "seo agency",
+        "volume": 22200,
+        "difficulty": 32,
+        "cpc": 41.97999954223633,
+        "competitor": "agencies.semrush.com",
+        "competitorPosition": 2,
+        "competitorPage": "https://agencies.semrush.com/list/seo/united-states/"
+      },
+      {
+        "keyword": "i hate google",
+        "volume": 3600,
+        "difficulty": 0,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 20,
+        "competitorPage": "https://www.10seos.com/blog/25-things-i-hate-about-google-reoccurring-after-5-years"
+      },
+      {
+        "keyword": "link building seo service",
+        "volume": 880,
+        "difficulty": 26,
+        "cpc": 30.079999923706055,
+        "competitor": "10seos.com",
+        "competitorPosition": 18,
+        "competitorPage": "https://www.10seos.com/us/link-building-companies-in-san-diego-usa"
+      },
+      {
+        "keyword": "what is the business consumer alliance",
+        "volume": 720,
+        "difficulty": 12,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 20,
+        "competitorPage": "https://www.10seos.com/company/business-consumer-alliance/148265"
+      },
+      {
+        "keyword": "advertising agencies in denver co",
+        "volume": 590,
+        "difficulty": 36,
+        "cpc": 9.869999885559082,
+        "competitor": "10seos.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-denver"
+      },
+      {
+        "keyword": "appjaxx",
+        "volume": 590,
+        "difficulty": 0,
+        "cpc": 30.559999465942383,
+        "competitor": "10seos.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.10seos.com/us/mobile-app-marketing-companies-in-st-louis-usa"
+      },
+      {
+        "keyword": "best seos",
+        "volume": 590,
+        "difficulty": 36,
+        "cpc": 67.86000061035156,
+        "competitor": "10seos.com",
+        "competitorPosition": 10,
+        "competitorPage": "https://www.10seos.com/us/seo-software-companies-in-index-usa"
+      },
+      {
+        "keyword": "warren douglas advertising",
+        "volume": 390,
+        "difficulty": 0,
+        "cpc": 117.91000366210938,
+        "competitor": "10seos.com",
+        "competitorPosition": 20,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-fort-worth"
+      },
+      {
+        "keyword": "price weber louisville",
+        "volume": 320,
+        "difficulty": 19,
+        "cpc": 1.6299999952316284,
+        "competitor": "10seos.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-louisville"
+      },
+      {
+        "keyword": "priceweber",
+        "volume": 320,
+        "difficulty": 20,
+        "cpc": 1.6299999952316284,
+        "competitor": "10seos.com",
+        "competitorPosition": 17,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-louisville"
+      },
+      {
+        "keyword": "priceweber louisville ky",
+        "volume": 320,
+        "difficulty": 19,
+        "cpc": 1.6299999952316284,
+        "competitor": "10seos.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-louisville"
+      },
+      {
+        "keyword": "enet web services",
+        "volume": 260,
+        "difficulty": 33,
+        "cpc": 10.489999771118164,
+        "competitor": "10seos.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.10seos.com/company/enet-web-services/150383"
+      },
+      {
+        "keyword": "business consumer alliance logo",
+        "volume": 210,
+        "difficulty": 85,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 19,
+        "competitorPage": "https://www.10seos.com/company/business-consumer-alliance/148265"
+      },
+      {
+        "keyword": "amra & elma",
+        "volume": 170,
+        "difficulty": 17,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 8,
+        "competitorPage": "https://www.10seos.com/company/amra-elma-digital-marketing-agency-new-york/338111"
+      },
+      {
+        "keyword": "enet web services west chester",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 14,
+        "competitorPage": "https://www.10seos.com/company/enet-web-services/150383"
+      },
+      {
+        "keyword": "missoula seo",
+        "volume": 170,
+        "difficulty": 0,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 14,
+        "competitorPage": "https://www.10seos.com/us/best-seo-companies-in-missoula-usa"
+      },
+      {
+        "keyword": "seo company in delhi india",
+        "volume": 170,
+        "difficulty": 26,
+        "cpc": 0.38999998569488525,
+        "competitor": "10seos.com",
+        "competitorPosition": 18,
+        "competitorPage": "https://www.10seos.com/in/best-seo-companies-in-delhi-india?page=2"
+      },
+      {
+        "keyword": "seo missoula",
+        "volume": 170,
+        "difficulty": 0,
+        "cpc": null,
+        "competitor": "10seos.com",
+        "competitorPosition": 12,
+        "competitorPage": "https://www.10seos.com/us/best-seo-companies-in-missoula-usa"
+      },
+      {
+        "keyword": "3 advertising albuquerque",
+        "volume": 140,
+        "difficulty": 21,
+        "cpc": 23.56999969482422,
+        "competitor": "10seos.com",
+        "competitorPosition": 19,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-albuquerque"
+      },
+      {
+        "keyword": "ad agencies birmingham al",
+        "volume": 140,
+        "difficulty": 48,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 14,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "ad agencies in birmingham al",
+        "volume": 140,
+        "difficulty": 48,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "ad agency birmingham al",
+        "volume": 140,
+        "difficulty": 48,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "advertising agencies birmingham al",
+        "volume": 140,
+        "difficulty": 48,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "advertising agencies in birmingham al",
+        "volume": 140,
+        "difficulty": 62,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 18,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "advertising agencies in birmingham alabama",
+        "volume": 140,
+        "difficulty": 62,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 10,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "advertising agency birmingham al",
+        "volume": 140,
+        "difficulty": 48,
+        "cpc": 5.389999866485596,
+        "competitor": "10seos.com",
+        "competitorPosition": 18,
+        "competitorPage": "https://www.10seos.com/agencies/advertising-agencies-in-birmingham"
+      },
+      {
+        "keyword": "seo consulting denver",
+        "volume": 50,
+        "difficulty": 0,
+        "cpc": null,
+        "competitor": "coloradoseo.webnode.page",
+        "competitorPosition": 9,
+        "competitorPage": "https://coloradoseo.webnode.page/"
+      }
+    ]
+  },
+  "step5_ai_answers": {
+    "provider": "cloro.ai-search.chatgpt.scrape (Live ChatGPT US + Web Search)",
+    "questions": [
+      {
+        "question": "Who are the best local SEO companies in Littleton, Colorado for home service businesses?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 3,
+        "siteCitedInRuns": 2,
+        "entities": [
+          "Elevation Marketing™",
+          "SEO Littleton",
+          "Arrivo Digital Marketing",
+          "Clicta",
+          "Growth Marketing Media",
+          "Mavericks Marketing",
+          "Be Found SEO",
+          "Window Marketers",
+          "Firestarter SEO",
+          "Elevation Marketing",
+          "Wit Digital",
+          "Clicta Digital"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "Elevation Marketing",
+            "url": "https://www.elevationmarketing.com/",
+            "domain": "www.elevationmarketing.com"
+          },
+          {
+            "label": "Local SEO Company in Littleton, CO",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Best SEO Companies in Denver for Home Services (2026)",
+            "url": "https://builtrightdigital.com/best-home-service-seo-companies-denver/",
+            "domain": "builtrightdigital.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.befoundseo.com/",
+            "domain": "www.befoundseo.com"
+          },
+          {
+            "label": "",
+            "url": "https://windowmarketers.com/",
+            "domain": "windowmarketers.com"
+          },
+          {
+            "label": "",
+            "url": "https://mavericksmarketing.com/",
+            "domain": "mavericksmarketing.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.firestarterseo.com",
+            "domain": "www.firestarterseo.com"
+          },
+          {
+            "label": "Littleton, CO Digital Marketing & Local SEO | Bent Tree Marketing",
+            "url": "https://benttreemarketing.com/locations/littleton/",
+            "domain": "benttreemarketing.com"
+          },
+          {
+            "label": "Local SEO for Littleton Businesses | Get Found in Your City | Casey's SEO",
+            "url": "https://caseysseo.com/local-seo-for-littleton-businesses/",
+            "domain": "caseysseo.com"
+          },
+          {
+            "label": "Top-rated local services in Littleton, CO · DashPages",
+            "url": "https://dashpages.io/colorado/littleton",
+            "domain": "dashpages.io"
+          },
+          {
+            "label": "Contractor Marketing in Littleton, CO | Local SEO, AEO & Map Pack | Engineered Reach",
+            "url": "https://engineeredreach.com/contractor-marketing-littleton-co",
+            "domain": "engineeredreach.com"
+          },
+          {
+            "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "Front Range Company | Websites & Local SEO in Littleton, CO",
+            "url": "https://frontrangewebco.com/",
+            "domain": "frontrangewebco.com"
+          },
+          {
+            "label": "REFERRED PROS 2026 DIRECTORY",
+            "url": "https://img1.wsimg.com/blobby/go/d957d1ac-bbda-4ede-9c14-a0e162d34714/downloads/15f67f21-d48e-4783-981a-86552985d972/2026%20Arapahoe%20County%20Directory.pdf#page=11",
+            "domain": "img1.wsimg.com"
+          },
+          {
+            "label": "",
+            "url": "https://img1.wsimg.com/blobby/go/d957d1ac-bbda-4ede-9c14-a0e162d34714/downloads/23a0b53b-cc2c-4d64-a20f-00e47e35ac14/2026%20Douglas%20County%20Directory.pdf#page=11",
+            "domain": "img1.wsimg.com"
+          },
+          {
+            "label": "The contractors of Littleton, CO, most reviewed (September 2026) | Pickup and Pliers",
+            "url": "https://pickupandpliers.com/contractors/littleton-colorado",
+            "domain": "pickupandpliers.com"
+          },
+          {
+            "label": "Littleton Home Service Marketing | More Leads in Littleton, CO",
+            "url": "https://rankingtitan.com/locations/littleton-co",
+            "domain": "rankingtitan.com"
+          },
+          {
+            "label": "Top Contractors Companies in Littleton, CO | Birdeye",
+            "url": "https://reviews.birdeye.com/d/contractors/littleton-co/",
+            "domain": "reviews.birdeye.com"
+          },
+          {
+            "label": "Contractors in Littleton, CO (2026): 36 Trades Ranked",
+            "url": "https://www.contractorsranked.com/contractors/littleton-co",
+            "domain": "www.contractorsranked.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.thorntonco.gov/media/file/all-licensed-contractors-0#page=16",
+            "domain": "www.thorntonco.gov"
+          },
+          {
+            "label": "CITY OF THORNTON LICENSED CONTRACTORS",
+            "url": "https://www.thorntonco.gov/media/file/all-licensed-contractors-2#page=49",
+            "domain": "www.thorntonco.gov"
+          },
+          {
+            "label": "Best Handyman, Roofing Companies & More in Littleton, CO (2026)",
+            "url": "https://handymannearmee.com/littleton-co",
+            "domain": "handymannearmee.com"
+          },
+          {
+            "label": "HVAC Companies in Littleton, CO | Costs & Repair",
+            "url": "https://homeownerhenry.com/hvac/colorado/littleton",
+            "domain": "homeownerhenry.com"
+          },
+          {
+            "label": "Plumbers in Littleton, CO — who's winning on Google Maps | KennChoi",
+            "url": "https://kennchoi.com/insights/plumbers/littleton-co",
+            "domain": "kennchoi.com"
+          },
+          {
+            "label": "The contractors of Littleton, CO, most reviewed (September 2026) | Pickup and Pliers",
+            "url": "https://pickupandpliers.com/contractors/littleton-colorado",
+            "domain": "pickupandpliers.com"
+          },
+          {
+            "label": "",
+            "url": "https://pickupandpliers.com/plumbers/littleton-colorado",
+            "domain": "pickupandpliers.com"
+          },
+          {
+            "label": "Best plumbers and HVAC contractors in Littleton, CO: 12 ranked",
+            "url": "https://plumbinginformationsite.com/co/arapahoe-county/city/littleton/",
+            "domain": "plumbinginformationsite.com"
+          },
+          {
+            "label": "",
+            "url": "https://plumbinginformationsite.com/co/douglas-county/city/littleton/",
+            "domain": "plumbinginformationsite.com"
+          },
+          {
+            "label": "Top Contractors Companies in Littleton, CO | Birdeye",
+            "url": "https://reviews.birdeye.com/d/contractors/littleton-co/",
+            "domain": "reviews.birdeye.com"
+          },
+          {
+            "label": "24 Best Contractors Near Littleton, CO - 2026 BestProsInTown",
+            "url": "https://www.bestprosintown.com/co/littleton/contractors/",
+            "domain": "www.bestprosintown.com"
+          },
+          {
+            "label": "Contractors in Littleton, CO (2026): 36 Trades Ranked",
+            "url": "https://www.contractorsranked.com/contractors/littleton-co",
+            "domain": "www.contractorsranked.com"
+          },
+          {
+            "label": "seolittleton.com",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Best SEO Companies in Denver for Home Services (2026)",
+            "url": "https://builtrightdigital.com/best-home-service-seo-companies-denver/",
+            "domain": "builtrightdigital.com"
+          },
+          {
+            "label": "Top SEO Agencies in Littleton",
+            "url": "https://www.designrush.com/agency/search-engine-optimization/colorado/littleton",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Reputation Local",
+            "url": "https://onbaze.com/profile/reputation-local/",
+            "domain": "onbaze.com"
+          },
+          {
+            "label": "",
+            "url": "https://elevmarketing.com/",
+            "domain": "elevmarketing.com"
+          },
+          {
+            "label": "",
+            "url": "http://arrivodigitalmarketing.com/",
+            "domain": "arrivodigitalmarketing.com"
+          },
+          {
+            "label": "",
+            "url": "https://clictadigital.com/",
+            "domain": "clictadigital.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.befoundseo.com/",
+            "domain": "www.befoundseo.com"
+          },
+          {
+            "label": "",
+            "url": "https://growthmarketingco.com/",
+            "domain": "growthmarketingco.com"
+          },
+          {
+            "label": "Littleton, CO Digital Marketing & Local SEO | Bent Tree Marketing",
+            "url": "https://benttreemarketing.com/locations/littleton/",
+            "domain": "benttreemarketing.com"
+          },
+          {
+            "label": "",
+            "url": "https://builtrightdigital.com/best-home-service-seo-companies-colorado-springs/",
+            "domain": "builtrightdigital.com"
+          },
+          {
+            "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "Front Range Company | Websites & Local SEO in Littleton, CO",
+            "url": "https://frontrangewebco.com/",
+            "domain": "frontrangewebco.com"
+          },
+          {
+            "label": "SEO Company Littleton, CO | Digital Marketing Agency | HMS",
+            "url": "https://hmsdenver.com/marketing-agency-littleton-co/",
+            "domain": "hmsdenver.com"
+          },
+          {
+            "label": "Littleton Home Service Marketing | More Leads in Littleton, CO",
+            "url": "https://rankingtitan.com/locations/littleton-co",
+            "domain": "rankingtitan.com"
+          },
+          {
+            "label": "Littleton Web Design & SEO | The Affordable Web Guy",
+            "url": "https://theaffordablewebguy.com/littleton-website-design/",
+            "domain": "theaffordablewebguy.com"
+          },
+          {
+            "label": "Rankings of the Best Local SEO Companies in Littleton, Colorado | 2026",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          }
+        ],
+        "sampleAnswer": "For home service businesses in Littleton, Colorado, I'd prioritize agencies that understand contractor marketing—not just general website SEO.\n\nThe most important capabilities are:\n\nGoogle Business Profile optimization and Google Maps rankings.\n\nRanking for high-intent searches like \"plumber near me,\" \"HVAC repair Littleton,\" and \"roof replacement Littleton.\"\n\nService-area SEO targeting Littleton, Highlands Ranch, Columbine, Ken Caryl, and nearby communities.\n\nReview generation and reputation management.\n\nWebsite pages that turn search traffic into phone calls and estimate requests.\n\nGoogle Local Services Ads integration and lead tracking.\n\nBased on the local search results, agency specialization, and publicly available business information, here is my shortlist.\n\nBest local SEO companies to investigate\n\n1. Elevation Marketing™\n\nBest contractor-focused local option\n\n10727 W Roxbury Ave, Littleton\n\nSpecifically focused on home service contractors and construction businesses.\n\nSEO and online visibility aimed at generating qualified leads and booked jobs.\n\nWorth interviewing first if you're an HVAC, plumbing, roofing, or remodeling company.\n\n5.0 Google rating · 23 reviews\n\nWebsite: Elevation Marketing . Confirm the current service offering and contractor case studies.\n\n2. SEO Littleton\n\nBest owner-led local SEO option\n\n6038 S Hill St, Littleton\n\nFocuses on Google Business Profile optimization.\n\nLocal SEO, service pages, website improvements, and AI search visibility.\n\nPublishes pricing: $395 for GBP setup and $995/month for its Local Growth offering.\n\nA particularly interesting option for smaller service businesses.\n\nWebsite-published pricing; verify current terms.\n\nWebsite: SEO Littleton .\n\n3. Arrivo Digital Marketing\n\nBest for lead-focused local search\n\n7415 S Alkire St, Littleton\n\nFocuses on service-based businesses.\n\nLocal SEO and Google Maps visibility.\n\nAlso emphasizes newer AI search discovery.\n\nWorth considering if you want a smaller consultancy rather than a large agency.\n\n5.0 Google rating · 7 reviews\n\n4. Clicta\n\n2679 Main St #300, Littleton\n\nFull-service digital marketing agency.\n\nTechnical SEO, local SEO, content, and link building.\n\nGood candidate if y"
+      },
+      {
+        "question": "How much does local SEO cost in Littleton and Denver, Colorado?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 3,
+        "siteCitedInRuns": 3,
+        "entities": [
+          "SEO Littleton",
+          "LocalForge",
+          "Wired Byte IT Solutions",
+          "Elite SEO Consulting",
+          "Peaks Digital Marketing | Denver SEO",
+          "BSM - A Denver SEO Company",
+          "Eye To Ad Media",
+          "Summit Digital Marketing"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "View published pricing",
+            "url": "https://seolittleton.com/pricing.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "View published pricing",
+            "url": "https://lclfrge.com/locations/colorado/denver/services/local-seo",
+            "domain": "lclfrge.com"
+          },
+          {
+            "label": "View service information",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "View service information",
+            "url": "https://wiredbyteit.com/service-areas/littleton-co/seo-services",
+            "domain": "wiredbyteit.com"
+          },
+          {
+            "label": "Littleton SEO Services",
+            "url": "https://eliteseoconsulting.com/littleton-seo-services/",
+            "domain": "eliteseoconsulting.com"
+          },
+          {
+            "label": "Local SEO in Denver, CO | SEO Services From $750/mo",
+            "url": "https://lclfrge.com/locations/colorado/denver/services/local-seo",
+            "domain": "lclfrge.com"
+          },
+          {
+            "label": "Simple Local SEO Pricing",
+            "url": "https://seolittleton.com/pricing.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "SEO Services in Littleton, CO",
+            "url": "https://wiredbyteit.com/service-areas/littleton-co/seo-services",
+            "domain": "wiredbyteit.com"
+          },
+          {
+            "label": "How Much Does SEO Cost in Colorado? Real Prices, No Fluff",
+            "url": "https://coloradowebimpressions.com/learn/seo-pricing-colorado",
+            "domain": "coloradowebimpressions.com"
+          },
+          {
+            "label": "Denver SEO Companies (2026): 18 Local Agencies Compared",
+            "url": "https://onfolio.com/reviewed/seo-agencies/usa/colorado/denver/",
+            "domain": "onfolio.com"
+          },
+          {
+            "label": "How Much Does Local SEO Cost for Denver Contractors?",
+            "url": "https://engineeredreach.com/local-seo-cost-denver-contractors",
+            "domain": "engineeredreach.com"
+          },
+          {
+            "label": "",
+            "url": "https://boulderseomarketing.com/denver-seo/",
+            "domain": "boulderseomarketing.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.peaksdigitalmarketing.com/",
+            "domain": "www.peaksdigitalmarketing.com"
+          },
+          {
+            "label": "",
+            "url": "https://summitdigitalmarketing.com/",
+            "domain": "summitdigitalmarketing.com"
+          },
+          {
+            "label": "",
+            "url": "https://eyetoad.com/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "How Much Does Local SEO Cost in Littleton? | 2026 Prices",
+            "url": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Denver SEO Company & SEO Agency | RankEmpire",
+            "url": "https://www.rankempire.us/locations/denver/",
+            "domain": "www.rankempire.us"
+          },
+          {
+            "label": "Local SEO Agency in Denver | ZAVYANS",
+            "url": "https://zavyans.com/locations/denver/local-seo-gbp/",
+            "domain": "zavyans.com"
+          },
+          {
+            "label": "SEO Littleton pricing",
+            "url": "https://seolittleton.com/pricing.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "LocalForge Denver SEO pricing",
+            "url": "https://lclfrge.com/locations/colorado/denver/services/local-seo",
+            "domain": "lclfrge.com"
+          },
+          {
+            "label": "RankEmpire pricing",
+            "url": "https://www.rankempire.us/locations/denver/",
+            "domain": "www.rankempire.us"
+          },
+          {
+            "label": "Littleton SEO services and pricing",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.centennialco.gov/Government/Departments/Parks-Trails-Open-Spaces/City-Parks-Trails/Centennial-Center-Park",
+            "domain": "www.centennialco.gov"
+          },
+          {
+            "label": "",
+            "url": "https://www.englewoodco.gov/government/city-departments/community-development/citycenter-englewood",
+            "domain": "www.englewoodco.gov"
+          },
+          {
+            "label": "",
+            "url": "https://www.downtownlittleton.com",
+            "domain": "www.downtownlittleton.com"
+          }
+        ],
+        "sampleAnswer": "For Littleton and Denver, Colorado, local SEO typically costs $500–$2,500 per month for a small or midsize business. More competitive industries or businesses targeting multiple cities can spend $3,000–$5,000+ per month.\n\nBased on current published pricing from Colorado SEO providers, here is a realistic breakdown for 2026.\n\n1. Local SEO pricing in Littleton and Denver\n\nEstimated market pricing, USD\n\nService level\n\nMonthly cost\n\nBest for\n\nBasic local SEO\n\n$300–$600\n\nSmall businesses\n\nStandard local SEO\n\n$600–$1,000\n\nSingle-location businesses\n\nGrowth SEO\n\n$1,000–$1,800\n\nCompetitive local markets\n\nAggressive SEO\n\n$1,800–$3,000\n\nCompetitive industries\n\nMulti-city SEO\n\n$3,000–$5,000+\n\nMultiple service areas\n\nThese are market estimates, not fixed city-specific rates.\n\n2. What local SEO services cost individually\n\nService\n\nTypical cost\n\nGoogle Business Profile optimization\n\n$200–$500 one-time\n\nLocal SEO audit\n\n$250–$750\n\nCitation building and cleanup\n\n$150–$500\n\nLocal keyword research\n\n$150–$400\n\nLocal landing pages\n\n$200–$500 per page\n\nReview management\n\n$100–$300/month\n\nMonthly SEO management\n\n$500–$2,500\n\nLink building\n\n$200–$1,000+/month\n\n3. Actual published Colorado SEO pricing\n\nHere are some examples of publicly advertised pricing.\n\nSEO Littleton\n\nLittleton, Colorado\n\nGoogle Business Profile foundation: $395 one-time\n\nOngoing local SEO: $995/month\n\nWebsite project: $1,295–$1,995\n\nView published pricing\n\nLocalForge\n\nDenver market\n\nEssential: $750/month\n\nGrowth: $1,500/month\n\nPro: $2,500/month\n\nView published pricing\n\nEye To Ad Media\n\nLittleton and Denver metro\n\nLocal SEO: $500–$3,000/month\n\nOne-time tasks starting at $100\n\nView service information\n\nWired Byte IT Solutions\n\nLittleton market\n\nLocal SEO starts at $599/month\n\nComprehensive campaigns: $2,000–$5,000/month\n\nView service information\n\n4. What should a business budget?\n\nFor a typical local business targeting Littleton, Denver, Highlands Ranch, and surrounding communities, I would use these budget ranges:\n\nMonthly budget\n\nRecommended scope\n\n$500–$750\n\nGoogle Maps optimization and foundational SEO\n\n$750–$1,200\n\nMaps, citations, reviews, and website optimization\n\n$1,200–$2,000\n\nFull local SEO, content, landi"
+      },
+      {
+        "question": "Which agency should I hire for Google Business Profile optimization in Littleton, CO?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 3,
+        "siteCitedInRuns": 3,
+        "entities": [
+          "SEO",
+          "Be Found SEO",
+          "Elevation Marketing™",
+          "Clicta",
+          "SEO Littleton",
+          "Bijan Marketing",
+          "Netvantage SEO"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "SEO Littleton services and pricing",
+            "url": "https://seolittleton.com/services/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Clicta Digital",
+            "url": "https://clictadigital.com/",
+            "domain": "clictadigital.com"
+          },
+          {
+            "label": "",
+            "url": "https://seolittleton.com",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.yelp.com/biz/seo-littleton-3?adjust_creative=openai",
+            "domain": "www.yelp.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.befoundseo.com/",
+            "domain": "www.befoundseo.com"
+          },
+          {
+            "label": "Wonderful Digital | Web Design & SEO for Local Service Businesses",
+            "url": "https://wonderfuldigital.com/results",
+            "domain": "wonderfuldigital.com"
+          },
+          {
+            "label": "",
+            "url": "https://elevmarketing.com/",
+            "domain": "elevmarketing.com"
+          },
+          {
+            "label": "FinancialContent - Clicta Digital Named the #1 SEO Company in Denver by Tech Behemoths",
+            "url": "https://markets.financialcontent.com/stocks/article/prlog-2025-11-15-clicta-digital-named-the-1-seo-company-in-denver-by-tech-behemoths",
+            "domain": "markets.financialcontent.com"
+          },
+          {
+            "label": "Home | Elevation Marketing",
+            "url": "https://elevation-marketing.square.site/",
+            "domain": "elevation-marketing.square.site"
+          },
+          {
+            "label": "Littleton, CO Digital Marketing & Local SEO | Bent Tree Marketing",
+            "url": "https://benttreemarketing.com/locations/littleton/",
+            "domain": "benttreemarketing.com"
+          },
+          {
+            "label": "Google Business Profile Optimization | Bijan",
+            "url": "https://bijanmarketing.com/services/google-business-profile/",
+            "domain": "bijanmarketing.com"
+          },
+          {
+            "label": "What a Local SEO Package Should Include in Littleton - Elements AI",
+            "url": "https://elementsai.net/blog/local-seo-services-package-what-to-include/",
+            "domain": "elementsai.net"
+          },
+          {
+            "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "Pricing | What Each Job Includes | Front Range Company",
+            "url": "https://frontrangewebco.com/pricing",
+            "domain": "frontrangewebco.com"
+          },
+          {
+            "label": "AI Search Visibility & Local SEO Services | ICAI",
+            "url": "https://icai.com/",
+            "domain": "icai.com"
+          },
+          {
+            "label": "Local SEO Company in Littleton, CO | SEO Littleton",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.anewmediagroup.com/local-seo/google-my-business",
+            "domain": "www.anewmediagroup.com"
+          },
+          {
+            "label": "Littleton, CO SEO + CRO Agency | Anew Media Group",
+            "url": "https://www.anewmediagroup.com/seo-services-littleton-co",
+            "domain": "www.anewmediagroup.com"
+          },
+          {
+            "label": "Littleton SEO Company | Simply Works",
+            "url": "https://www.simplyworks.agency/littleton/seo",
+            "domain": "www.simplyworks.agency"
+          },
+          {
+            "label": "Goodjuju Marketing Review/Case Study: Beacon PM 20X More Phone Calls - YouTube",
+            "url": "https://www.youtube.com/watch?v=EbMihrJ9lao",
+            "domain": "www.youtube.com"
+          },
+          {
+            "label": "SEO Littleton",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Bijan Marketing GBP services",
+            "url": "https://bijanmarketing.com/services/google-business-profile/",
+            "domain": "bijanmarketing.com"
+          },
+          {
+            "label": "ICAI Strategic AI & SEO - Littleton, CO",
+            "url": "https://www.alignable.com/littleton-co/icai-strategic-ai-seo?cyattr=f-n-&cyfid=e65d70ed79514183b8f19f95f810df62",
+            "domain": "www.alignable.com"
+          },
+          {
+            "label": "Google Business Profile Rescue & Optimization by ICAI Strategic AI & SEO in Littleton, CO",
+            "url": "https://www.alignable.com/littleton-co/icai-strategic-ai-seo/google-business-profile-rescue-optimization",
+            "domain": "www.alignable.com"
+          },
+          {
+            "label": "ICAI Strategic AI & SEO",
+            "url": "https://icai.com/",
+            "domain": "icai.com"
+          },
+          {
+            "label": "",
+            "url": "https://seolittleton.com",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Local SEO for Littleton Businesses | Get Found in Your City | Casey's SEO",
+            "url": "https://caseysseo.com/local-seo-for-littleton-businesses/",
+            "domain": "caseysseo.com"
+          },
+          {
+            "label": "Digital Marketing Agency Denver | Clicta",
+            "url": "https://clictadigital.com/",
+            "domain": "clictadigital.com"
+          },
+          {
+            "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "Google Business Profile Optimization",
+            "url": "https://immense.design/services/local-seo/google-business-profile",
+            "domain": "immense.design"
+          },
+          {
+            "label": "Digital Marketing Agency in Littleton, CO | Prime Media",
+            "url": "https://primemediaconsulting.com/littleton-co/",
+            "domain": "primemediaconsulting.com"
+          },
+          {
+            "label": "Best Littleton SEO Company | SEO Services Littleton - Breakline",
+            "url": "https://www.breaklineagency.com/seo-agency/littleton-colorado/",
+            "domain": "www.breaklineagency.com"
+          },
+          {
+            "label": "Littleton SEO Company | Simply Works",
+            "url": "https://www.simplyworks.agency/littleton/seo",
+            "domain": "www.simplyworks.agency"
+          },
+          {
+            "label": "Goodjuju Marketing Review/Case Study: Beacon PM 20X More Phone Calls - YouTube",
+            "url": "https://www.youtube.com/watch?v=EbMihrJ9lao",
+            "domain": "www.youtube.com"
+          },
+          {
+            "label": "SEO Littleton – Services and pricing",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Bijan Marketing – GBP optimization",
+            "url": "https://bijanmarketing.com/services/google-business-profile/",
+            "domain": "bijanmarketing.com"
+          },
+          {
+            "label": "Agency profile and services",
+            "url": "https://www.designrush.com/agency/search-engine-optimization/colorado/littleton",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Service Area & City Landing Pages: How to Do Them Right (2026)",
+            "url": "https://coloradowebimpressions.com/learn/service-area-pages",
+            "domain": "coloradowebimpressions.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.befoundseo.com/",
+            "domain": "www.befoundseo.com"
+          },
+          {
+            "label": "Wonderful Digital | Web Design & SEO for Local Service Businesses",
+            "url": "https://wonderfuldigital.com/results",
+            "domain": "wonderfuldigital.com"
+          },
+          {
+            "label": "",
+            "url": "https://netvantageseo.com/contact-us/denver/",
+            "domain": "netvantageseo.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.google.com/maps/place/Netvantage+SEO/@39.6228543,-105.0211962,17z/data=!3m1!4b1!4m6!3m5!1s0x876c816fe4f523ef:0x3b3d01ab37231ab!8m2!3d39.6228502!4d-105.0186213!16s%2Fg%2F11h229g63c?hl=en&entry=ttu&g_ep=EgoyMDI2MDExMy4wIKXMDSoKLDEwMDc5MjA3M0gBUAM%3D",
+            "domain": "www.google.com"
+          },
+          {
+            "label": "Day Fire Company",
+            "url": "https://dayfirecompany.com/",
+            "domain": "dayfirecompany.com"
+          },
+          {
+            "label": "NetVantage Solutions - Your Marketing Gurus",
+            "url": "https://netvantagesolutions.com/",
+            "domain": "netvantagesolutions.com"
+          },
+          {
+            "label": "",
+            "url": "https://seolittleton.com",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Local SEO for Littleton Businesses | Get Found in Your City | Casey's SEO",
+            "url": "https://caseysseo.com/local-seo-for-littleton-businesses/",
+            "domain": "caseysseo.com"
+          },
+          {
+            "label": "Google Business Profile Checklist for Littleton, CO | Egmer Marketing",
+            "url": "https://egmermarketing.com/blog/gbp-checklist-littleton-co",
+            "domain": "egmermarketing.com"
+          },
+          {
+            "label": "What a Local SEO Package Should Include in Littleton - Elements AI",
+            "url": "https://elementsai.net/blog/local-seo-services-package-what-to-include/",
+            "domain": "elementsai.net"
+          },
+          {
+            "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+            "url": "https://eyetoad.com/locations/littleton-seo/",
+            "domain": "eyetoad.com"
+          },
+          {
+            "label": "SEO Company Littleton, CO | Digital Marketing Agency | HMS",
+            "url": "https://hmsdenver.com/marketing-agency-littleton-co/",
+            "domain": "hmsdenver.com"
+          },
+          {
+            "label": "AI Search Visibility & Local SEO Services | ICAI",
+            "url": "https://icai.com/",
+            "domain": "icai.com"
+          },
+          {
+            "label": "Digital Marketing Agency in Littleton, CO | Prime Media",
+            "url": "https://primemediaconsulting.com/littleton-co/",
+            "domain": "primemediaconsulting.com"
+          },
+          {
+            "label": "Littleton SEO Agency - RankPa",
+            "url": "https://rankpa.com/colorado/littleton/",
+            "domain": "rankpa.com"
+          },
+          {
+            "label": "Best Littleton SEO Company | SEO Services Littleton - Breakline",
+            "url": "https://www.breaklineagency.com/seo-agency/littleton-colorado/",
+            "domain": "www.breaklineagency.com"
+          }
+        ],
+        "sampleAnswer": "If I were hiring an agency for Google Business Profile (GBP) optimization in Littleton, Colorado, I'd start with SEO Littleton, then compare it against Bijan Marketing and Be Found SEO.\n\nI wouldn't automatically choose the biggest digital marketing agency. For this particular job, I'd prioritize someone who understands Google Maps rankings, local competitors, review strategy, and converting profile views into phone calls.\n\nMy top 5 agencies to consider\n\n1. SEO\n\nMy first call\n\nLittleton-based · Owner-led\n\nExplicitly offers Google Business Profile setup and optimization.\n\nWorks on categories, services, photos, posts and reviews.\n\nPublished pricing: $395 one-time GBP setup; $995/month ongoing local SEO.\n\nDirect access to the person doing the work.\n\nBest for: Small businesses and service-area businesses wanting hands-on attention.\n\nWebsite: SEO Littleton services and pricing .\n\n2. Be Found SEO\n\nLittleton-based SEO provider\n\n5.0/5\n\n6 Google reviews\n\nAudit-first approach.\n\nSEO roadmaps and ongoing measurement.\n\nFocus on organic visibility and lead generation.\n\nBest for: Someone wanting a broader SEO strategy alongside GBP optimization.\n\nPhone: (720) 880-8084.\n\n3. Elevation Marketing™\n\nLittleton-based · Home services specialization\n\n5.0/5\n\n23 Google reviews\n\nLocal SEO and Google Business optimization.\n\nTechnical SEO and content strategy.\n\nAuthority building and reporting.\n\nBest for: Contractors, home improvement companies, and other home-service businesses.\n\nPhone: (888) 744-3463.\n\n4. Clicta\n\nLittleton office · Full-service agency\n\n5.0/5\n\n8 Google reviews\n\nLocal SEO and Google Maps visibility.\n\nTechnical, on-page and off-page SEO.\n\nGoogle Ads and broader digital marketing.\n\nBest for: Businesses wanting GBP optimization as part of a larger marketing program.\n\nPhone: (720) 772-8297. Website: Clicta Digital .\n\nThese are my shortlist based on publicly described services and available business information, not a verified ranking of agency performance. I would request recent GBP-specific case studies before signing.\n\nWhere they're located\n\nWhat I would require before signing a contract\n\nRegardless of which agency you choose, make sure its proposal includes:\n\nGBP category opt"
+      },
+      {
+        "question": "What are the best SEO agencies near Highlands Ranch and Littleton, Colorado?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [
+          "ComXL Web Design & SEO",
+          "Be Found SEO",
+          "SpearPoint Marketing",
+          "Epidemic Marketing",
+          "Rialto Marketing",
+          "Kameleon Digital Marketing",
+          "Paprika Creative Marketing Agency",
+          "Mavericks Marketing",
+          "Summit Digital Marketing",
+          "ComXL Web Design",
+          "Denver Digital Agency",
+          "Volume Nine",
+          "Automated Marketing Group",
+          "Elevation Marketing",
+          "Elevation Marketing™",
+          "SpearPoint Marketing LLC",
+          "Mass Division Digital Marketing"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "Top SEO companies in Littleton",
+            "url": "https://www.topseos.com/best-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "Clutch – Colorado SEO agencies",
+            "url": "https://clutch.co/seo-firms/colorado",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "Expertise.com – Highlands Ranch SEO agencies",
+            "url": "https://www.expertise.com/business/seo-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "",
+            "url": "https://paprikacreative.com/",
+            "domain": "paprikacreative.com"
+          },
+          {
+            "label": "",
+            "url": "https://mavericksmarketing.com/",
+            "domain": "mavericksmarketing.com"
+          },
+          {
+            "label": "",
+            "url": "http://www.e-kameleon.com/",
+            "domain": "www.e-kameleon.com"
+          },
+          {
+            "label": "",
+            "url": "https://summitdigitalmarketing.com/",
+            "domain": "summitdigitalmarketing.com"
+          },
+          {
+            "label": "Top SEO Agencies in Littleton | 2026",
+            "url": "https://www.designrush.com/agency/search-engine-optimization/colorado/littleton",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.expertise.com/business/digital-marketing-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.expertise.com/business/ppc-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "Best Highlands Ranch, Colorado Based Digital Marketing & SEO...",
+            "url": "https://www.pandia.com/us/highlandsranch-co/seo-company",
+            "domain": "www.pandia.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-highlands-ranch-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "Rankings of the Best Search Engine Optimization Companies in Highlands Ranch, Colorado | 2026",
+            "url": "https://www.topseos.com/best-seo-companies-in-highlands-ranch-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "Top SEO companies in Littleton",
+            "url": "https://www.topseos.com/best-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "Top SEO Companies in Denver - Dec 2026 Rankings",
+            "url": "https://clutch.co/seo-firms/denver",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "11 Best Highlands Ranch, CO SEO Agencies",
+            "url": "https://www.expertise.com/business/seo-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "",
+            "url": "https://clutch.co/seo-firms/colorado",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "",
+            "url": "https://www.expertise.com/business/ppc-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.expertise.com/business/seo-agencies/colorado/lakewood",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "Best Highlands Ranch, Colorado Based Digital Marketing & SEO...",
+            "url": "https://www.pandia.com/us/highlandsranch-co/seo-company",
+            "domain": "www.pandia.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-highlands-ranch-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "Rankings of the Best Search Engine Optimization Companies in Highlands Ranch, Colorado | 2026",
+            "url": "https://www.topseos.com/best-seo-companies-in-highlands-ranch-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "11 Best Highlands Ranch, CO SEO Agencies",
+            "url": "https://www.expertise.com/business/seo-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "Top SEO Companies in Colorado - Dec 2026 Rankings",
+            "url": "https://clutch.co/seo-firms/colorado",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "12 Best Highlands Ranch, CO Digital Marketing Agencies",
+            "url": "https://www.expertise.com/business/digital-marketing-agencies/colorado/highlands-ranch",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "",
+            "url": "https://clutch.co/seo-firms/denver",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "Top SEO Agencies in Littleton | 2026",
+            "url": "https://www.designrush.com/agency/search-engine-optimization/colorado/littleton",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-highlands-ranch-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-local-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "Rankings of the Best Search Engine Optimization Companies in Highlands Ranch, Colorado | 2026",
+            "url": "https://www.topseos.com/best-seo-companies-in-highlands-ranch-colorado",
+            "domain": "www.topseos.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.topseos.com/best-seo-companies-in-littleton-colorado",
+            "domain": "www.topseos.com"
+          }
+        ],
+        "sampleAnswer": "If you're looking for a good SEO agency near Highlands Ranch or Littleton, Colorado, I'd start with locally based firms rather than automatically choosing a large Denver agency.\n\nI've identified several promising options, including specialists in local SEO, Google Maps rankings, organic search, technical SEO, and lead generation.\n\nMy shortlist below weighs local presence, SEO specialization, available customer reviews, and the services each company appears to offer. It's not a definitive ranking of agency performance.\n\nBest SEO agencies to consider\n\n1. ComXL Web Design & SEO\n\nStrong local option\n\n9358 Crosspointe Dr, Highlands Ranch\n\nLocal SEO and website optimization\n\nWebsite design and development\n\nSmall-business SEO consulting\n\n5.0 Google rating (26 reviews)\n\nWhy consider them: An established local option combining website development with SEO. Worth interviewing if you want one company handling both.\n\n2. Be Found SEO\n\nSEO-focused option\n\n2679 Main St, Littleton\n\nLocal SEO\n\nOrganic traffic growth\n\nSEO audits and implementation\n\nMonthly performance measurement\n\n5.0 Google rating (6 reviews)\n\nWhy consider them: Particularly worth investigating if you want a company focused on search visibility rather than a broad creative agency.\n\n3. SpearPoint Marketing\n\n7371 S Clermont Dr, Centennial\n\nOrganic SEO\n\nContent marketing\n\nLink building and digital PR\n\nSEO consulting and analytics\n\n5.0 Google rating (17 reviews)\n\nWhy consider them: A good candidate if you want to build long-term organic search authority and improve rankings for competitive keywords.\n\n4. Epidemic Marketing\n\n825 E Speer Blvd, Denver\n\nTechnical and on-page SEO\n\nKeyword research\n\nContent development\n\nLink building\n\nConversion optimization\n\nWhy consider them: A more comprehensive SEO and digital marketing option, particularly if your goal is to turn increased organic traffic into qualified leads.\n\n5. Rialto Marketing\n\n9457 S University Blvd, Highlands Ranch\n\nB2B marketing strategy\n\nMarketing consulting\n\nWebsite and marketing strategy\n\nParticularly focused on technology companies and MSPs\n\n5.0 Google rating (48 reviews)\n\nWhy consider them: Especially interesting for B2B companies that need SEO integrated "
+      },
+      {
+        "question": "How can a local service business in Littleton, CO get recommended by ChatGPT and Google AI Overviews?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [
+          "Littleton Business Chamber",
+          "South Metro Denver Chamber",
+          "Google Business Profile",
+          "Yelp",
+          "Better Business Bureau",
+          "Bing Places",
+          "Angi",
+          "Thumbtack"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "Overview of OpenAI Crawlers",
+            "url": "https://developers.openai.com/api/docs/bots?app=1",
+            "domain": "developers.openai.com"
+          },
+          {
+            "label": "Searching the web with ChatGPT",
+            "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "Local Business (LocalBusiness) Structured Data | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "Organization Schema Markup | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/organization",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "AI Features and Your Website | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://ccn.web.tr/web-api/iframe-proxy?url=https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Fappearance%2Fai-features",
+            "domain": "ccn.web.tr"
+          },
+          {
+            "label": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?version=published",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "9569 Elk Mountain Circle, Littleton, CO 80125 | Zillow",
+            "url": "https://www.zillow.com/homedetails/9569-Elk-Mountain-Cir-Littleton-CO-80125/52461476_zpid/",
+            "domain": "www.zillow.com"
+          },
+          {
+            "label": "Littleton CO Homes for Sale | Local Expert Guide Bryan Messick, REALTOR®",
+            "url": "https://livinginlittleton.com/home",
+            "domain": "livinginlittleton.com"
+          },
+          {
+            "label": "5599 S Rio Grande St, Littleton, CO 80120 | LoopNet",
+            "url": "https://www.loopnet.com/Listing/5599-S-Rio-Grande-St-Littleton-CO/33519229/",
+            "domain": "www.loopnet.com"
+          },
+          {
+            "label": "Heritage Neighborhood Guide | Living in Heritage - Homes.com",
+            "url": "https://www.homes.com/local-guide/littleton-co/heritage-neighborhood/",
+            "domain": "www.homes.com"
+          },
+          {
+            "label": "Discover the Charm of Littleton, Colorado Real Estate: Find Your Dream Home Today! — Desiree Stephenson, Colorado Broker Associate",
+            "url": "https://www.colodreamhome.com/littleton",
+            "domain": "www.colodreamhome.com"
+          },
+          {
+            "label": "Old Littleton, Littleton | Everything You Need to Know",
+            "url": "https://nextdoor.com/neighborhood/oldlittleton--littleton--co/",
+            "domain": "nextdoor.com"
+          },
+          {
+            "label": "Denver’s 8 Best Suburbs - 5280",
+            "url": "https://www.5280.com/best-suburbs-denver/",
+            "domain": "www.5280.com"
+          },
+          {
+            "label": "Littleton, CO Real Estate | Littleton Homes for Sale",
+            "url": "https://heatherchristensenre.com/neighborhoods/littleton",
+            "domain": "heatherchristensenre.com"
+          },
+          {
+            "label": "The Shop | Two Ravens Soap",
+            "url": "https://www.tworavenssoap.com/the-shop",
+            "domain": "www.tworavenssoap.com"
+          },
+          {
+            "label": "10627 W Chautauga Mtn, Littleton, CO 80127 [Updated 6/27]",
+            "url": "https://www.realtor.com/realestateandhomes-detail/10627-W-Chautauga-Mtn_Littleton_CO_80127_M12031-53166",
+            "domain": "www.realtor.com"
+          },
+          {
+            "label": "The Guide to Historic Downtown Littleton - 5280",
+            "url": "https://www.5280.com/the-5280-guide-to-historic-downtown-littleton/",
+            "domain": "www.5280.com"
+          },
+          {
+            "label": "1621 W Canal Cir, Littleton, CO 80120 | LoopNet",
+            "url": "https://www.loopnet.com/Listing/1621-W-Canal-Cir-Littleton-CO/16650938/",
+            "domain": "www.loopnet.com"
+          },
+          {
+            "label": "AVC Partner Solutions | AI Findability & Generative Search Optimization",
+            "url": "https://avcpp.com/Guides/How-to-Get-Recommended-by-ChatGPT",
+            "domain": "avcpp.com"
+          },
+          {
+            "label": "How ChatGPT and AI assistants choose local businesses to recommend",
+            "url": "https://citecheck.torontosoft.com/guides/local-business-ai-recommendations",
+            "domain": "citecheck.torontosoft.com"
+          },
+          {
+            "label": "How to get your business recommended by ChatGPT – Cited",
+            "url": "https://cited.io/guides/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "cited.io"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/appearance/establish-business-details?content_language=English",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business?error=error_code",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business?via=topaitools",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies?isappinstalled=0",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies?version=published",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/essentials?rd=1&visit_id=639264568311000292-3978727767",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?roistat_visit=2540962",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/ranking?hl=en",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "How to Rank a Local Business in ChatGPT Search",
+            "url": "https://generativeengineoptimization.solutions/blog/chatgpt-local-seo/",
+            "domain": "generativeengineoptimization.solutions"
+          },
+          {
+            "label": "2026 SEO in AI Search Guide for Marketers",
+            "url": "https://services.google.com/fh/files/misc/2026_seo_in_ai_search_guide_for_marketers.pdf#page=6",
+            "domain": "services.google.com"
+          },
+          {
+            "label": "How to get your business recommended by ChatGPT | Snowball SEO",
+            "url": "https://snowballrank.com/guides/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "snowballrank.com"
+          },
+          {
+            "label": "How to Get Recommended by ChatGPT and Google AI | DLP",
+            "url": "https://thedlp.company/show-up-in-chatgpt/",
+            "domain": "thedlp.company"
+          },
+          {
+            "label": "How to Get ChatGPT to Recommend Your Business | Workhorse",
+            "url": "https://workhorsewebsites.com/guides/chatgpt-local-business-recommendations/",
+            "domain": "workhorsewebsites.com"
+          },
+          {
+            "label": "Getting Your Business Recommended by ChatGPT and AI Search",
+            "url": "https://www.centriweb.com/guides/get-business-recommended-by-chatgpt-ai-search/",
+            "domain": "www.centriweb.com"
+          },
+          {
+            "label": "How a Local Business Gets Recommended by ChatGPT | Epic",
+            "url": "https://www.epicdevsolutions.com/guides/get-recommended-by-chatgpt",
+            "domain": "www.epicdevsolutions.com"
+          },
+          {
+            "label": "AI features and your website · Google SEO Guide Google SEO Central Docs",
+            "url": "https://www.iamseo.com/google-guide/en/appearance-ai-features",
+            "domain": "www.iamseo.com"
+          },
+          {
+            "label": "How to Get Your Business Recommended by ChatGPT | Lighthouse Local",
+            "url": "https://www.lighthouselocal.ai/blog/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "www.lighthouselocal.ai"
+          },
+          {
+            "label": "How ChatGPT recommends local businesses | One Store SEO",
+            "url": "https://www.onestoreseo.com/blog/ai-search/chatgpt-local-recommendations/",
+            "domain": "www.onestoreseo.com"
+          },
+          {
+            "label": "How to Get ChatGPT to Recommend Your Business (Local Guide) | Surf Rider Media",
+            "url": "https://www.surfridermedia.com/surfriderblog/how-to-get-chatgpt-to-recommend-your-business",
+            "domain": "www.surfridermedia.com"
+          },
+          {
+            "label": "Google Search's Guidance on Generative AI Content on Your Website | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?version=published",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "AI Features and Your Website | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://ccn.web.tr/web-api/iframe-proxy?url=https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Fappearance%2Fai-features",
+            "domain": "ccn.web.tr"
+          },
+          {
+            "label": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?error=error_code",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "Overview of OpenAI Crawlers",
+            "url": "https://developers.openai.com/api/docs/bots?rc=novicell",
+            "domain": "developers.openai.com"
+          },
+          {
+            "label": "Searching the web with ChatGPT",
+            "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "Google Search Console",
+            "url": "https://search.google.com/search-console/",
+            "domain": "search.google.com"
+          },
+          {
+            "label": "Bing Places",
+            "url": "https://www.bingplaces.com/",
+            "domain": "www.bingplaces.com"
+          },
+          {
+            "label": "The Beginner’s Guide to Doing Local Marketing - Honct.com",
+            "url": "https://honct.com/the-beginners-guide-to-doing-local-marketing/",
+            "domain": "honct.com"
+          },
+          {
+            "label": "New Google Search Features: Online Estimates Filter and “Have AI Check Prices” — what does this mean for service pros? | Home Service Community - 8058",
+            "url": "https://community.getjobber.com/discussions/operations-forum/new-google-search-features-online-estimates-filter-and-%E2%80%9Chave-ai-check-prices%E2%80%9D-%E2%80%94-/8058",
+            "domain": "community.getjobber.com"
+          },
+          {
+            "label": "Top HVAC Google Profiles: Secrets & Strategies Revealed",
+            "url": "https://rsgonzales.com/blog/best-hvac-google-business-profiles/",
+            "domain": "rsgonzales.com"
+          },
+          {
+            "label": "Google Business Profiles Showing Reviews Within Photo Carousels",
+            "url": "https://www.seroundtable.com/google-business-profiles-reviews-within-photo-carousels-38303.html",
+            "domain": "www.seroundtable.com"
+          },
+          {
+            "label": "Google Business Profile Manager: How to Boost Your Online Visibility",
+            "url": "https://www.gosite.com/blog/google-business-profile-manager",
+            "domain": "www.gosite.com"
+          },
+          {
+            "label": "What is Local Search? (+6 Ways Your SMB Can Dominate It)",
+            "url": "https://www.thryv.com/blog/local-search/",
+            "domain": "www.thryv.com"
+          },
+          {
+            "label": "SEO for Plumbers: 10 Tips to Get Found On Google | Thryv",
+            "url": "https://www.thryv.com/blog/seo-for-plumbers/",
+            "domain": "www.thryv.com"
+          },
+          {
+            "label": "How To Add Products and Services to Google Business Profile",
+            "url": "https://wiremo.co/blog/products-and-services-to-google-business-profile/",
+            "domain": "wiremo.co"
+          },
+          {
+            "label": "Mastering Google Business Profiles: The Intro Guide for Savvy Marketers — PhotoSesh | On - Demand Affordable Local Photographers Near Me.  Easiest & fastest way to find a photographer.",
+            "url": "https://www.photosesh.com/blog-source/2023/5/30/mastering-google-business-profiles-the-intro-guide-for-savvy-marketers",
+            "domain": "www.photosesh.com"
+          },
+          {
+            "label": "Tactical local SEO for service area businesses | Krystal Taing | Wix SEO Hub",
+            "url": "https://www.wix.com/seo/learn/resource/local-seo-for-service-area-businesses",
+            "domain": "www.wix.com"
+          },
+          {
+            "label": "How to See Customer Reviews on Google Business Profile",
+            "url": "https://localith.ai/blog/how-to-see-my-google-reviews/",
+            "domain": "localith.ai"
+          },
+          {
+            "label": "Handyman Services in Denver | Complete Handy Care",
+            "url": "https://completehandycare.com/",
+            "domain": "completehandycare.com"
+          },
+          {
+            "label": "10 Contractor Review Sites You Should Reply On",
+            "url": "https://www.responsescribe.com/blogs/contractor-review-sites",
+            "domain": "www.responsescribe.com"
+          },
+          {
+            "label": "PureAir Heating & Cooling - HVAC Website Template",
+            "url": "https://www.zarla.com/website-templates/hvac/pureair-heating-cooling",
+            "domain": "www.zarla.com"
+          },
+          {
+            "label": "Google Review - Conflict of interest - Google Business Profile Community",
+            "url": "https://support.google.com/business/thread/188547169/google-review-conflict-of-interest?hl=en",
+            "domain": "support.google.com"
+          },
+          {
+            "label": "Diving Deep Into Marketing in Construction (My Takeaways)",
+            "url": "https://blog.hubspot.com/marketing/marketing-for-construction-companies",
+            "domain": "blog.hubspot.com"
+          },
+          {
+            "label": "Missing Google Reviews? Here’s How to Get Help! - Google Business Profile Community",
+            "url": "https://support.google.com/business/thread/323392496?hl=en&msgid=324063078",
+            "domain": "support.google.com"
+          },
+          {
+            "label": "Services - Dean Website Design Template for Creatives",
+            "url": "https://aboutdean.framer.website/services",
+            "domain": "aboutdean.framer.website"
+          },
+          {
+            "label": "Unlock Success: The Ultimate Guide to Online Business Reviews",
+            "url": "https://www.lairedigital.com/blog/which-social-media-channels-are-best-for-business-reviews",
+            "domain": "www.lairedigital.com"
+          },
+          {
+            "label": "How to Create a Simple Electrician Website in Minutes (for under $10)",
+            "url": "https://getsiimple.com/blog/how-to-create-a-simple-electrician-website-in-minutes-for-under-10/",
+            "domain": "getsiimple.com"
+          },
+          {
+            "label": "Best General Contractor Website Templates | Renovation & Remodeling Site Designs | Zarla",
+            "url": "https://www.zarla.com/website-templates/contractor",
+            "domain": "www.zarla.com"
+          },
+          {
+            "label": "Is Angi Worth It for Contractors? The Complete Guide",
+            "url": "https://www.usehatchapp.com/blog/is-angi-worth-it-for-contractors",
+            "domain": "www.usehatchapp.com"
+          },
+          {
+            "label": "Contractor Marketing | Ideas to Boost Your Construction Company",
+            "url": "https://contractorgorilla.com/blog/contractor-marketing/",
+            "domain": "contractorgorilla.com"
+          },
+          {
+            "label": "Pinnacle Property Maintenance - Property Maintenance Website Template",
+            "url": "https://www.zarla.com/website-templates/property-maintenance/pinnacle-property-maintenance",
+            "domain": "www.zarla.com"
+          },
+          {
+            "label": "How to Get ChatGPT to Recommend Your Business | Ansoar",
+            "url": "https://ansoar.io/blog/how-to-get-chatgpt-to-recommend-your-business",
+            "domain": "ansoar.io"
+          },
+          {
+            "label": "AVC Partner Solutions | AI Findability & Generative Search Optimization",
+            "url": "https://avcpp.com/Guides/How-to-Get-Recommended-by-ChatGPT",
+            "domain": "avcpp.com"
+          },
+          {
+            "label": "Marketing Agency in Littleton, CO | Bricked Up Systems",
+            "url": "https://brickedupsystems.com/marketing-agency/colorado/littleton",
+            "domain": "brickedupsystems.com"
+          },
+          {
+            "label": "Local SEO for Littleton Businesses | Get Found in Your City | Casey's SEO",
+            "url": "https://caseysseo.com/local-seo-for-littleton-businesses/",
+            "domain": "caseysseo.com"
+          },
+          {
+            "label": "Preventing URL-Based Data Exfiltration in Language-Model Agents",
+            "url": "https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf#page=6",
+            "domain": "cdn.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://community.openai.com/t/anyone-else-seeing-a-ddos-level-crawler-attack-spoofing-oai-searchbot-1-5k-global-ips/1383088",
+            "domain": "community.openai.com"
+          },
+          {
+            "label": "Can OpenAI Actually Remove My Domain from Its Search Results? - Feature requests - OpenAI Developer Community",
+            "url": "https://community.openai.com/t/can-openai-actually-remove-my-domain-from-its-search-results/1407718",
+            "domain": "community.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://community.openai.com/t/chatgpt-business-hub-website-access-permanently-stuck-on-check-requested-case-22126869/1428108",
+            "domain": "community.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://community.openai.com/t/oai-searchbot-visits-robots-txt-every-day-but-never-crawls-website-pages/1425997",
+            "domain": "community.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://community.openai.com/t/responses-api-web-search-returns-zero-on-domain-sources-for-a-publicly-accessible-site/1415793",
+            "domain": "community.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?autm_content=blog_emails",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?es_p=801892",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?roistat_visit=2540962",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "",
+            "url": "https://developers.openai.com/api/docs/guides/tools-web-search",
+            "domain": "developers.openai.com"
+          },
+          {
+            "label": "How to get ChatGPT to recommend your local business (2026)",
+            "url": "https://geocitely.com/blog/how-to-get-chatgpt-to-recommend-your-local-business",
+            "domain": "geocitely.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/10169521",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/20001212-creating-ads-in-ads-manager",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/20001243-allowing-openai-web-crawlers-to-access-your-ad-landing-pages",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "How to Get Found and Recommended by ChatGPT | Hendricks",
+            "url": "https://hendricks.ai/guides/how-to-get-recommended-by-chatgpt",
+            "domain": "hendricks.ai"
+          },
+          {
+            "label": "How to Get Recommended by ChatGPT | Set & Seen Studio",
+            "url": "https://setandseen.com/resources/show-up-in-chatgpt-and-google-ai/",
+            "domain": "setandseen.com"
+          },
+          {
+            "label": "How to get your business recommended by ChatGPT | Snowball SEO",
+            "url": "https://snowballrank.com/guides/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "snowballrank.com"
+          },
+          {
+            "label": "How to Get ChatGPT to Recommend Your Business | Workhorse",
+            "url": "https://workhorsewebsites.com/guides/chatgpt-local-business-recommendations/",
+            "domain": "workhorsewebsites.com"
+          },
+          {
+            "label": "How a Local Business Gets Recommended by ChatGPT | Epic",
+            "url": "https://www.epicdevsolutions.com/guides/get-recommended-by-chatgpt",
+            "domain": "www.epicdevsolutions.com"
+          },
+          {
+            "label": "How to Get Your Business Recommended by ChatGPT | Lighthouse Local",
+            "url": "https://www.lighthouselocal.ai/blog/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "www.lighthouselocal.ai"
+          },
+          {
+            "label": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "Google Search's Guidance on Generative AI Content on Your Website | Google Search Central  |  Documentation  |  Google for Developers",
+            "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?k=EAIaIQobChMIv-DY8f-b9QIVSOvjBx0PJAOcEAAYAiAAEgK71_D_BwE",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "Claim your business",
+            "url": "https://biz.yelp.com/",
+            "domain": "biz.yelp.com"
+          },
+          {
+            "label": "Manage your profile",
+            "url": "https://business.google.com/",
+            "domain": "business.google.com"
+          },
+          {
+            "label": "BBB website",
+            "url": "https://www.bbb.org/",
+            "domain": "www.bbb.org"
+          },
+          {
+            "label": "Manage Bing listing",
+            "url": "https://www.bingplaces.com/",
+            "domain": "www.bingplaces.com"
+          },
+          {
+            "label": "Angi website",
+            "url": "https://www.angi.com/",
+            "domain": "www.angi.com"
+          },
+          {
+            "label": "Thumbtack website",
+            "url": "https://www.thumbtack.com/",
+            "domain": "www.thumbtack.com"
+          },
+          {
+            "label": "Tips to improve your local ranking on Google",
+            "url": "https://support.google.com/business/answer/7091?hl=en-en-4",
+            "domain": "support.google.com"
+          },
+          {
+            "label": "Searching the web with ChatGPT",
+            "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "Google Business Profile | Wix App Market | Wix.com",
+            "url": "https://www.wix.com/app-market/google-business-profile",
+            "domain": "www.wix.com"
+          },
+          {
+            "label": "Careers at Yelp | Search for jobs at Yelp",
+            "url": "https://www.yelp.careers/us/en",
+            "domain": "www.yelp.careers"
+          },
+          {
+            "label": "Découvrez l'intérêt de créer une fiche Bing Places for ...",
+            "url": "https://www.consultant-seo-local.com/blog/pourquoi-creer-une-fiche-bing-places-for-business",
+            "domain": "www.consultant-seo-local.com"
+          },
+          {
+            "label": "Get listed on Better Business Bureau | Uberall",
+            "url": "https://uberall.com/en-us/directories/better-business-bureau-bbb",
+            "domain": "uberall.com"
+          },
+          {
+            "label": "Angi Logo Vector PNG | Angi modern wordmark  - freepng",
+            "url": "https://freepng.com/angi-logo-vector-png-7071",
+            "domain": "freepng.com"
+          },
+          {
+            "label": "Home Repair Estimates | Thumbtack Home Repair Estimates",
+            "url": "https://repair.thumbtack.com/",
+            "domain": "repair.thumbtack.com"
+          },
+          {
+            "label": "How Local Businesses Get Recommended in AI Search | Avante Visibility",
+            "url": "https://avantevisibility.com/ai-visibility-for-local-businesses",
+            "domain": "avantevisibility.com"
+          },
+          {
+            "label": "AVC Partner Solutions | AI Findability & Generative Search Optimization",
+            "url": "https://avcpp.com/Guides/How-to-Get-Recommended-by-ChatGPT",
+            "domain": "avcpp.com"
+          },
+          {
+            "label": "How ChatGPT and AI assistants choose local businesses to recommend",
+            "url": "https://citecheck.torontosoft.com/guides/local-business-ai-recommendations",
+            "domain": "citecheck.torontosoft.com"
+          },
+          {
+            "label": "How to get your business recommended by ChatGPT – Cited",
+            "url": "https://cited.io/guides/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "cited.io"
+          },
+          {
+            "label": "",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?roistat_visit=2540962",
+            "domain": "developers.google.com"
+          },
+          {
+            "label": "How to get ChatGPT to recommend your local business (2026)",
+            "url": "https://geocitely.com/blog/how-to-get-chatgpt-to-recommend-your-local-business",
+            "domain": "geocitely.com"
+          },
+          {
+            "label": "How to Get Your Local Business Recommended by ChatGPT",
+            "url": "https://geohats.com/blog/how-to-get-your-local-business-recommended-by-chatgpt",
+            "domain": "geohats.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/10093903-chatgpt-search-for-enterprise-and-edu",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/10984597-chatgpt-generated-links",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/20001203-offline-web-search-for-chatgpt-workspaces",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/20001243-allowing-openai-web-crawlers-to-access-your-ad-landing-pages",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/20001337-understanding-responsibilities-for-your-chatgpt-sites",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+            "domain": "help.openai.com"
+          },
+          {
+            "label": "",
+            "url": "https://support.google.com/business/answer/7091?hl=en-GBv",
+            "domain": "support.google.com"
+          },
+          {
+            "label": "How to Get ChatGPT to Recommend Your Business | Workhorse",
+            "url": "https://workhorsewebsites.com/guides/chatgpt-local-business-recommendations/",
+            "domain": "workhorsewebsites.com"
+          },
+          {
+            "label": "How to get ChatGPT to recommend your local business",
+            "url": "https://wrengeo.com/local-business-chatgpt",
+            "domain": "wrengeo.com"
+          },
+          {
+            "label": "AI Local Report, October 2026: AI changed its #1 local pick in 52% of markets in one month",
+            "url": "https://www.aisyndicate.com/research/ai-local-report-october-2026/ai-local-report-october-2026.pdf#page=14",
+            "domain": "www.aisyndicate.com"
+          },
+          {
+            "label": "How to Get Recommended by ChatGPT: A Local Playbook | Dekodi",
+            "url": "https://www.dekodi.com/blog/how-to-get-recommended-by-chatgpt",
+            "domain": "www.dekodi.com"
+          },
+          {
+            "label": "How to Get Your Business Recommended by ChatGPT | Lighthouse Local",
+            "url": "https://www.lighthouselocal.ai/blog/how-to-get-your-business-recommended-by-chatgpt",
+            "domain": "www.lighthouselocal.ai"
+          },
+          {
+            "label": "How ChatGPT recommends local businesses | One Store SEO",
+            "url": "https://www.onestoreseo.com/blog/ai-search/chatgpt-local-recommendations/",
+            "domain": "www.onestoreseo.com"
+          }
+        ],
+        "sampleAnswer": "A local service business in Littleton, Colorado, can improve its chances of being recommended by both ChatGPT and Google AI Overviews by becoming one of the most trusted, well-documented, locally relevant businesses on the internet.\n\nThe key is to optimize for more than traditional SEO.\n\nYou want your business to be recognized as:\n\nA legitimate, established Littleton-area business.\n\nAn authority in its specific service category.\n\nHighly rated by real local customers.\n\nFrequently mentioned and recommended by credible third-party websites.\n\nThe best match for specific questions people ask AI assistants.\n\nThis is increasingly referred to as GEO (Generative Engine Optimization) or AI Search Optimization.\n\nHere's how I'd approach it.\n\n1. Build a strong local SEO foundation\n\nAI search engines need reliable information about your business before they can confidently recommend it.\n\nStart with your Google Business Profile.\n\nUse your exact business name.\n\nSelect the most accurate primary business category.\n\nAdd all relevant secondary categories.\n\nSpecify Littleton and the surrounding service areas.\n\nList every service you offer.\n\nAdd high-quality photos of your work, team, vehicles, and projects.\n\nKeep your business hours, phone number, website, and address accurate.\n\nPublish regular Google Business Profile updates.\n\nMake sure your website has consistent business information, especially your business name, address, phone number, service descriptions, and service areas.\n\nYour business should be consistently identified across Google, Bing, Apple Maps, Yelp, BBB, and relevant local directories.\n\n2. Create service pages specifically for Littleton\n\nThis is one of the most important opportunities.\n\nDon't rely on a single homepage that says you serve the Denver metro area.\n\nCreate dedicated pages for each service and location you genuinely serve.\n\nFor example, a plumbing company might have:\n\nWebsite page\n\nTarget search\n\nPlumbing Services in Littleton, CO\n\nPlumber in Littleton\n\nWater Heater Repair in Littleton\n\nWater heater repair near me\n\nEmergency Plumbing in Littleton\n\nEmergency plumber Littleton\n\nDrain Cleaning in Littleton\n\nDrain cleaning Littleton\n\nPlumbing Services in High"
+      }
+    ],
+    "topCitedPages": [
+      {
+        "url": "https://eyetoad.com/locations/littleton-seo/",
+        "domain": "eyetoad.com",
+        "label": "Littleton SEO | Local SEO for Littleton, CO and Ken Caryl",
+        "count": 8
+      },
+      {
+        "url": "https://seolittleton.com/",
+        "domain": "seolittleton.com",
+        "label": "Local SEO Company in Littleton, CO",
+        "count": 6
+      },
+      {
+        "url": "https://www.befoundseo.com/",
+        "domain": "www.befoundseo.com",
+        "label": "",
+        "count": 4
+      },
+      {
+        "url": "https://caseysseo.com/local-seo-for-littleton-businesses/",
+        "domain": "caseysseo.com",
+        "label": "Local SEO for Littleton Businesses | Get Found in Your City | Casey's SEO",
+        "count": 4
+      },
+      {
+        "url": "https://www.designrush.com/agency/search-engine-optimization/colorado/littleton",
+        "domain": "www.designrush.com",
+        "label": "Top SEO Agencies in Littleton",
+        "count": 4
+      },
+      {
+        "url": "https://www.topseos.com/best-local-seo-companies-in-littleton-colorado",
+        "domain": "www.topseos.com",
+        "label": "Rankings of the Best Local SEO Companies in Littleton, Colorado | 2026",
+        "count": 4
+      },
+      {
+        "url": "https://benttreemarketing.com/locations/littleton/",
+        "domain": "benttreemarketing.com",
+        "label": "Littleton, CO Digital Marketing & Local SEO | Bent Tree Marketing",
+        "count": 3
+      },
+      {
+        "url": "https://clictadigital.com/",
+        "domain": "clictadigital.com",
+        "label": "",
+        "count": 3
+      },
+      {
+        "url": "https://seolittleton.com/pricing.html",
+        "domain": "seolittleton.com",
+        "label": "View published pricing",
+        "count": 3
+      },
+      {
+        "url": "https://lclfrge.com/locations/colorado/denver/services/local-seo",
+        "domain": "lclfrge.com",
+        "label": "View published pricing",
+        "count": 3
+      },
+      {
+        "url": "https://seolittleton.com",
+        "domain": "seolittleton.com",
+        "label": "",
+        "count": 3
+      },
+      {
+        "url": "https://bijanmarketing.com/services/google-business-profile/",
+        "domain": "bijanmarketing.com",
+        "label": "Google Business Profile Optimization | Bijan",
+        "count": 3
+      }
+    ],
+    "brandChecks": [
+      {
+        "run": 1,
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "text": "SEO Littleton (seolittleton.com) is an owner-operated local SEO and digital marketing business serving Littleton, Colorado, and the surrounding Denver metropolitan area.\n\nIts primary purpose is to help local businesses become easier to find on Google, Google Maps, and AI-powered search platforms such as ChatGPT and Gemini—and turn that visibility into phone calls, inquiries, appointments, and customers.\n\nThe website identifies Zach Bailey as the person handling strategy and implementation, rather than passing clients between account managers and junior staff.\n\nWhat services does SEO Littleton offer?\n\n1. Local SEO and Google Maps optimization\n\nHelps businesses appear when nearby customers search for their services. Includes Google Business Profile setup, optimization, reviews, photos, and local listings.\n\n2. Website SEO and design\n\nBuilds or improves websites, service pages, website structure, technical SEO, and content to attract and convert potential customers.\n\n3. AI search visibility (GEO/AEO)\n\nHelps businesses become more understandable and discoverable in ChatGPT, Gemini, Google AI Overviews, and other AI answer engines.\n\n4. Content and digital marketing\n\nCreates useful website content, social media material, business listings, and press-release coordination.\n\nWho is it for?\n\nSEO Littleton is primarily designed for small and medium-sized local businesses that depend on customers finding them online.\n\nIts target customers include:\n\nBusiness type\n\nPotential benefit\n\nContractors and home services\n\nMore estimate requests and qualified calls\n\nPlumbers and HVAC companies\n\nBetter visibility in local searches\n\nDentists and medical practices\n\nMore patient inquiries and appointments\n\nLawyers and professional services\n\nMore local leads\n\nMed spas and wellness businesses\n\nMore bookings\n\nRestaurants and retailers\n\nMore local discovery and foot traffic\n\nSpecialty service providers\n\nMore targeted customer inquiries\n\nIt also serves businesses in surrounding communities such as Centennial, Highlands Ranch, Ken Caryl, Englewood, and Lakewood.\n\nWhat does it cost?\n\nThe website publishes the following starting prices:\n\nFree visibility checkup\n\nThree recommended improvement prior",
+        "sources": [
+          {
+            "label": "Local Marketing Services in Littleton, CO",
+            "url": "https://seolittleton.com/services/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Local SEO Company in Littleton, CO",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Simple Local SEO Pricing",
+            "url": "https://seolittleton.com/pricing.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Ultimate Guide to Customizable SEO Dashboard Templates",
+            "url": "https://www.marketingseodirectory.com/blog/ultimate-guide-to-customizable-seo-dashboard-templates/",
+            "domain": "www.marketingseodirectory.com"
+          },
+          {
+            "label": "Why Most Local Service Businesses Don’t Show Up in Google’s Map Pack (And How to Fix It)",
+            "url": "https://www.twofourmedia.com/post/why-most-local-service-businesses-don-t-show-up-in-google-s-map-pack-and-how-to-fix-it",
+            "domain": "www.twofourmedia.com"
+          },
+          {
+            "label": "AI SEO Strategy: How Businesses Can Rank in AI Search Results",
+            "url": "https://www.innovatrixtech.com/blog-single/ai-seo-strategy-rank-in-ai-search-results",
+            "domain": "www.innovatrixtech.com"
+          },
+          {
+            "label": "Blog | Local Marketing Insights in CT | CAM Marketing Group",
+            "url": "https://www.cammarketinggroup.com/blog",
+            "domain": "www.cammarketinggroup.com"
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "text": "SEO Littleton (seolittleton.com) is an owner-operated local SEO and digital marketing business serving Littleton, Colorado, and the surrounding Denver metro area.\n\nIts purpose is to help local businesses become easier to find on Google, Google Maps, and increasingly AI-powered search platforms such as ChatGPT and Gemini.\n\nIt is positioned less like a large traditional marketing agency and more like a hands-on SEO partner for small and midsize businesses.\n\nWebsite: seolittleton.com\n\n1. What does SEO Littleton actually do?\n\nAccording to its website, the business offers five main areas of service:\n\nGoogle Business Profile optimization\n\nHelps businesses improve their Google Maps presence, business information, reviews, categories, photos, and visibility in local searches.\n\nLocal SEO and AI search visibility\n\nImproves websites and online information so businesses can be discovered through Google, ChatGPT, Gemini, and other answer engines.\n\nWebsite design and content\n\nBuilds or refreshes websites, service pages, educational content, and conversion-focused landing pages.\n\nLocal citations and business listings\n\nHelps establish consistent business information across directories and relevant online platforms.\n\nPress releases and media coordination\n\nHelps businesses prepare and coordinate press releases and media opportunities through third-party providers.\n\n2. Who is SEO Littleton for?\n\nIts ideal customers are businesses that depend on local customers finding them online.\n\nSome examples:\n\nBusiness type\n\nPotential benefit\n\nContractors and home services\n\nMore estimate requests and phone calls\n\nDentists and medical practices\n\nMore local patient inquiries\n\nMed spas and wellness businesses\n\nMore appointments\n\nLawyers and professional services\n\nMore qualified leads\n\nRestaurants and retailers\n\nGreater local discovery\n\nSpecialty service providers\n\nBetter visibility for specific services\n\nThe common denominator is that customers search online before deciding whom to call, visit, or hire.\n\nSEO Littleton is particularly relevant to businesses operating in Littleton, Highlands Ranch, Centennial, Ken Caryl, Englewood, and surrounding Denver communities.\n\n3. What does it cost?\n\nThe web",
+        "sources": [
+          {
+            "label": "seolittleton.com",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Local Marketing Services in Littleton, CO",
+            "url": "https://seolittleton.com/services/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Simple Local SEO Pricing",
+            "url": "https://seolittleton.com/pricing.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Google Business Profile SEO Calgary | Rank in Maps | Auto Connect CRM",
+            "url": "https://autoconnectcrm.com/google-business-profile-seo-maps",
+            "domain": "autoconnectcrm.com"
+          },
+          {
+            "label": "How to Rank Higher on Google Maps in Nagpur — Local SEO Guide 2026",
+            "url": "https://digiscale.in/blogs/google-maps-ranking-nagpur-local-seo-guide",
+            "domain": "digiscale.in"
+          },
+          {
+            "label": "Top SEO Strategies for Directory Websites",
+            "url": "https://directify.app/blog/top-seo-strategies-for-directory-websites/",
+            "domain": "directify.app"
+          },
+          {
+            "label": "Website Design for Small Businesses | Web Design for Small Businesses | ETA Web Design",
+            "url": "https://www.etawebdesign.co.uk/web-design-for-small-businesses",
+            "domain": "www.etawebdesign.co.uk"
+          },
+          {
+            "label": "Page 11 - Free and customizable business templates | Canva",
+            "url": "https://www.canva.com/templates/s/business/?continuation=500",
+            "domain": "www.canva.com"
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "text": "SEO Littleton (seolittleton.com) is an independent, owner-operated digital marketing and SEO business based in the Littleton, Colorado area. It helps small and midsize businesses get found online, attract local customers, and generate more phone calls, appointment requests, and sales inquiries.\n\nIt is essentially a local SEO and digital visibility service for businesses that want more customers from Google and increasingly from AI-powered search tools.\n\nWebsite: seolittleton.com\n\n1. What does SEO Littleton actually do?\n\nAccording to its website, the business focuses on five main areas:\n\nGoogle Business Profile optimization\n\nHelps businesses improve their Google Maps listings, business information, categories, photos, reviews, and local visibility.\n\nLocal SEO\n\nImproves website content, service pages, local search relevance, and online business listings so customers can find the business.\n\nWebsite design and content\n\nBuilds or improves websites, service pages, educational content, and customer-focused online experiences.\n\nAI search visibility (GEO/AEO)\n\nHelps businesses become easier to discover and understand through ChatGPT, Google AI Overviews, Gemini, and other AI-powered search experiences.\n\nContent and social media\n\nRepurposes business expertise into Google Business Profile posts, website articles, FAQs, and social media content.\n\n2. Who is SEO Littleton for?\n\nIts ideal customers are local businesses that depend on people finding them online.\n\nSome examples include:\n\nBusiness type\n\nHow SEO Littleton could help\n\nContractors\n\nGenerate more estimate requests\n\nHVAC and plumbing companies\n\nAttract local service calls\n\nDentists\n\nGenerate new-patient inquiries\n\nChiropractors\n\nIncrease appointment requests\n\nLawyers and professional services\n\nAttract qualified local prospects\n\nWellness businesses\n\nImprove local discovery\n\nRetail businesses\n\nIncrease local visibility and foot traffic\n\nIt is particularly relevant to businesses in Littleton and the greater Denver metropolitan area.\n\nThe website also makes clear that it is intended for business owners who want transparency and either want to understand SEO themselves or delegate the implementation.\n\n3. Who runs it?\n\nThe ",
+        "sources": [
+          {
+            "label": "seolittleton.com",
+            "url": "https://seolittleton.com/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Local Marketing Services in Littleton, CO",
+            "url": "https://seolittleton.com/services/",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "How Much Does Local SEO Cost in Littleton?",
+            "url": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+            "domain": "seolittleton.com"
+          },
+          {
+            "label": "Local SEO Case Study in Putney SW15 | PC Macgicians",
+            "url": "https://pcmacgicians.co.uk/support-centre/case-studies/local-seo-campaign-small-business-putney/",
+            "domain": "pcmacgicians.co.uk"
+          },
+          {
+            "label": "Why Most Local Service Businesses Don’t Show Up in Google’s Map Pack (And How to Fix It)",
+            "url": "https://www.twofourmedia.com/post/why-most-local-service-businesses-don-t-show-up-in-google-s-map-pack-and-how-to-fix-it",
+            "domain": "www.twofourmedia.com"
+          },
+          {
+            "label": "Zašto web stranica u 2026. mora biti poslovni sustav, a ne samo dizajn",
+            "url": "https://alba-digital.com/blog/zasto-web-stranica-u-2026-mora-biti-poslovni-sustav-a-ne-samo-dizajn.html",
+            "domain": "alba-digital.com"
+          },
+          {
+            "label": "Blog | Local Marketing Insights in CT | CAM Marketing Group",
+            "url": "https://www.cammarketinggroup.com/blog",
+            "domain": "www.cammarketinggroup.com"
+          },
+          {
+            "label": "How Google AI Overviews Impact SEO",
+            "url": "https://www.somar.co.nz/blog/how-google-ai-overviews-impact-seo/",
+            "domain": "www.somar.co.nz"
+          }
+        ]
+      }
+    ]
+  }
+}

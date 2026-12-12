@@ -1,0 +1,1626 @@
+{
+  "site": {
+    "key": "distropixel",
+    "domain": "distropixel.com",
+    "origin": "https://distropixel.com",
+    "gscProperty": "sc-domain:distropixel.com",
+    "brandTerms": [
+      "distropixel",
+      "distro pixel"
+    ]
+  },
+  "collectedAt": "2026-12-12T21:06:56.909Z",
+  "windows": {
+    "recent": {
+      "start": "2026-09-12",
+      "end": "2026-12-10"
+    },
+    "prior": {
+      "start": "2026-06-12",
+      "end": "2026-09-11"
+    }
+  },
+  "step1_baseline": {
+    "totals": {
+      "clicks": 1,
+      "impressions": 217,
+      "ctr": 0.004608294930875576,
+      "position": 35.1520737327189
+    },
+    "priorTotals": {
+      "clicks": 3,
+      "impressions": 245,
+      "ctr": 0.012244897959183673,
+      "position": 69.55918367346939
+    },
+    "daily": [
+      {
+        "date": "2026-09-12",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 20.2
+      },
+      {
+        "date": "2026-09-13",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 28.333333333333332
+      },
+      {
+        "date": "2026-09-14",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 28.75
+      },
+      {
+        "date": "2026-09-15",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 84
+      },
+      {
+        "date": "2026-09-16",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "date": "2026-09-17",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 85.5
+      },
+      {
+        "date": "2026-09-18",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 48.5
+      },
+      {
+        "date": "2026-09-19",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 52.6
+      },
+      {
+        "date": "2026-09-20",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-09-21",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 80.5
+      },
+      {
+        "date": "2026-09-22",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 59.75
+      },
+      {
+        "date": "2026-09-23",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 84.5
+      },
+      {
+        "date": "2026-09-24",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "date": "2026-09-25",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-09-26",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "date": "2026-09-27",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 44
+      },
+      {
+        "date": "2026-09-28",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 76
+      },
+      {
+        "date": "2026-09-29",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 19.6
+      },
+      {
+        "date": "2026-09-30",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "date": "2026-10-01",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-10-02",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 98
+      },
+      {
+        "date": "2026-10-03",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "date": "2026-10-04",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 73.66666666666667
+      },
+      {
+        "date": "2026-10-05",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 52.666666666666664
+      },
+      {
+        "date": "2026-10-06",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-10-07",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 83.5
+      },
+      {
+        "date": "2026-10-08",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 80.5
+      },
+      {
+        "date": "2026-10-09",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-10-10",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-10-11",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "date": "2026-10-12",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "date": "2026-10-13",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 80
+      },
+      {
+        "date": "2026-10-14",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 79
+      },
+      {
+        "date": "2026-10-15",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 21.6
+      },
+      {
+        "date": "2026-10-16",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 49.5
+      },
+      {
+        "date": "2026-10-17",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 81
+      },
+      {
+        "date": "2026-10-18",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 81
+      },
+      {
+        "date": "2026-10-19",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 45
+      },
+      {
+        "date": "2026-10-20",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 42
+      },
+      {
+        "date": "2026-10-21",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 44
+      },
+      {
+        "date": "2026-10-22",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "date": "2026-10-23",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 16.8
+      },
+      {
+        "date": "2026-10-24",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 80
+      },
+      {
+        "date": "2026-10-25",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 52.5
+      },
+      {
+        "date": "2026-10-26",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-10-27",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "date": "2026-10-28",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "date": "2026-10-29",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-10-30",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-10-31",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 39
+      },
+      {
+        "date": "2026-11-01",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.25
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 24.428571428571427
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.333333333333333
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 33
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 27.666666666666668
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9.4
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 57.714285714285715
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 22.166666666666668
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 100
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1.5
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 28.75
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 96
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 47.2
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 44
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 91
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 69.5
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 23.333333333333332
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 61.333333333333336
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 22.25
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "date": "2026-12-06",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 17.4
+      },
+      {
+        "date": "2026-12-07",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 46.333333333333336
+      },
+      {
+        "date": "2026-12-08",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 29
+      },
+      {
+        "date": "2026-12-09",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 84
+      },
+      {
+        "date": "2026-12-10",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 79.5
+      }
+    ],
+    "brandSplit": {
+      "brand": {
+        "queries": 0,
+        "clicks": 0,
+        "impressions": 0
+      },
+      "nonBrand": {
+        "queries": 7,
+        "clicks": 0,
+        "impressions": 70
+      },
+      "withheld": {
+        "clicks": 1,
+        "impressions": 147
+      }
+    },
+    "topQueries": [
+      {
+        "query": "dcfeed dcrtb-pixel",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "isBrand": false
+      },
+      {
+        "query": "digital agency media",
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 80.55,
+        "isBrand": false
+      },
+      {
+        "query": "digital media agent",
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 83.33333333333333,
+        "isBrand": false
+      },
+      {
+        "query": "digitale media agency",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 86,
+        "isBrand": false
+      },
+      {
+        "query": "distractive company",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 54,
+        "isBrand": false
+      },
+      {
+        "query": "pixel-based attribution for podcasts",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 93.5,
+        "isBrand": false
+      },
+      {
+        "query": "tropixel",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27,
+        "isBrand": false
+      }
+    ],
+    "topPages": [
+      {
+        "page": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+        "clicks": 1,
+        "impressions": 43,
+        "ctr": 0.023255813953488372,
+        "position": 19.697674418604652
+      },
+      {
+        "page": "https://distropixel.com/",
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 9.26530612244898
+      },
+      {
+        "page": "https://distropixel.com/about",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://distropixel.com/about.html",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 5.363636363636363
+      },
+      {
+        "page": "https://distropixel.com/contact",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://distropixel.com/contact.html",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.428571428571429
+      },
+      {
+        "page": "https://distropixel.com/insights/",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 21.533333333333335
+      },
+      {
+        "page": "https://distropixel.com/insights/digital-media-agency.html",
+        "clicks": 0,
+        "impressions": 68,
+        "ctr": 0,
+        "position": 78.08823529411765
+      },
+      {
+        "page": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 25.444444444444443
+      },
+      {
+        "page": "https://distropixel.com/insights/search-content-paid-media.html",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://distropixel.com/privacy.html",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://distropixel.com/services/",
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 5.111111111111111
+      },
+      {
+        "page": "https://distropixel.com/services/creative-production",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 7.666666666666667
+      },
+      {
+        "page": "https://distropixel.com/services/paid-media.html",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://distropixel.com/services/web-conversion.html",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.375
+      },
+      {
+        "page": "https://distropixel.com/work/",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 16
+      }
+    ],
+    "striking100": [],
+    "strikingAll": []
+  },
+  "step2_audit": {
+    "robotsTxt": "# DistroPixel crawler access\r\nUser-agent: *\r\nAllow: /\r\n\r\nSitemap: https://distropixel.com/sitemap.xml\r\n",
+    "robotsStatus": 200,
+    "bots": {
+      "Googlebot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "Bingbot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "OAI-SearchBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "Claude-SearchBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "PerplexityBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "GPTBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "ClaudeBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      }
+    },
+    "disallows": [],
+    "sitemapCount": 17,
+    "sitemapUrls": [
+      "https://distropixel.com/",
+      "https://distropixel.com/services/",
+      "https://distropixel.com/services/creative-production.html",
+      "https://distropixel.com/services/paid-media.html",
+      "https://distropixel.com/services/web-conversion.html",
+      "https://distropixel.com/work/",
+      "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+      "https://distropixel.com/about.html",
+      "https://distropixel.com/contact.html",
+      "https://distropixel.com/insights/",
+      "https://distropixel.com/style-guide-2027/",
+      "https://distropixel.com/insights/digital-media-agency.html",
+      "https://distropixel.com/insights/search-content-paid-media.html",
+      "https://distropixel.com/insights/marketing-measurement-basics.html",
+      "https://distropixel.com/privacy.html",
+      "https://distropixel.com/courses/lead-to-client-lab/",
+      "https://distropixel.com/courses/lead-to-client-lab/syllabus/"
+    ],
+    "gscSitemaps": [
+      {
+        "path": "https://distropixel.com/sitemap.xml/",
+        "lastSubmitted": "2026-09-30T15:24:38.638Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-11T06:36:30.296Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "17",
+            "indexed": "0"
+          },
+          {
+            "type": "image",
+            "submitted": "3",
+            "indexed": "0"
+          },
+          {
+            "type": "video",
+            "submitted": "2",
+            "indexed": "0"
+          }
+        ]
+      },
+      {
+        "path": "https://distropixel.com/sitemap.xml",
+        "lastSubmitted": "2026-07-31T00:17:19.869Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-03T13:56:09.207Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "14",
+            "indexed": "0"
+          },
+          {
+            "type": "image",
+            "submitted": "1",
+            "indexed": "0"
+          },
+          {
+            "type": "video",
+            "submitted": "2",
+            "indexed": "0"
+          }
+        ]
+      }
+    ],
+    "pageAudits": [
+      {
+        "url": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-29T01:13:06Z",
+        "gscGoogleCanonical": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+        "gscUserCanonical": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Andromeda Meta Ads + Short-Form Video Case Study | DistroPixel",
+          "metaDescription": "See how DistroPixel built three coordinated 4:5 Meta ads and two 9:16 short-form videos for AdsAgentMeta.com around lead quality and qualified outcomes.",
+          "h1s": [
+            "Three static concepts. Two vertical shorts."
+          ],
+          "canonical": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large,max-video-preview:-1"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 1209,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/contact?service=creative-production",
+            "https://distropixel.com/insights/marketing-measurement-basics",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/assets/work/andromeda-meta-thinks-every-lead-is-equal-9x16.mp4",
+            "https://distropixel.com/assets/work/andromeda-cheap-lead-expensive-outcome-9x16.mp4",
+            "https://distropixel.com/assets/work/andromeda-lead-quality-864.webp",
+            "https://distropixel.com/assets/work/andromeda-creative-convergence-864.webp",
+            "https://distropixel.com/assets/work/andromeda-cheap-lead-864.webp",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Let’s create Home / Work / Andromeda Meta creative Three static concepts. Two vertical shorts. DistroPixel built a coordinated paid-social system for AdsAgentMeta.com: three 4:5 static concepts and two narrated 9:16 explainers, each designed around the same lead-quality message. Creative strategy and production by Zach Bailey at DistroPixel · Published August 16, 2026 · Updated December 10, 2026 3 static concepts 2 vertical s"
+        }
+      },
+      {
+        "url": "https://distropixel.com/",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-12-11T16:14:08Z",
+        "gscGoogleCanonical": "https://distropixel.com/",
+        "gscUserCanonical": "https://distropixel.com/",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "DistroPixel | Creative Production, Paid Ads & Web Growth",
+          "metaDescription": "DistroPixel connects creative production, content, paid media, social, analytics, and websites into one practical growth system. Senior strategy with hands-on production.",
+          "h1s": [
+            "Connected marketing. Real growth signals."
+          ],
+          "canonical": "https://distropixel.com/",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 451,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/style-guide-2027/",
+            "https://distropixel.com/courses/lead-to-client-lab/",
+            "https://distropixel.com/insights/digital-media-agency",
+            "https://distropixel.com/insights/search-content-paid-media",
+            "https://distropixel.com/insights/marketing-measurement-basics",
+            "https://distropixel.com/contact?intent=free-call",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Connected marketing. Real growth signals. DistroPixel connects creative, content, paid media, social, websites, and analytics around one clear growth goal. Start a project Explore services Services that work together. Start with one focused project or connect the channels that matter most. Graphic + video creative Campaign visuals and short-form video built for ads, feeds, landing pages, and launches. Explore "
+        }
+      },
+      {
+        "url": "https://distropixel.com/about",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/about",
+        "gscVerdict": "NEUTRAL",
+        "gscCoverageState": "Alternate page with proper canonical tag",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-12-12T00:15:13Z",
+        "gscGoogleCanonical": "https://distropixel.com/about.html",
+        "gscUserCanonical": "https://distropixel.com/about.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "About DistroPixel & Founder Zach Bailey",
+          "metaDescription": "Meet DistroPixel founder and published author Zach Bailey. Explore his digital media work, AI systems, operating principles, and Prompt Engineer’s Playbook.",
+          "h1s": [
+            "Senior thinking. Hands-on building."
+          ],
+          "canonical": "https://distropixel.com/about.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 381,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / About Senior thinking. Hands-on building. DistroPixel is an independent digital media agency led by Zach Bailey, who stays close to strategy, production, and delivery. Work with Zach Explore services Marketing work breaks at the handoffs. Campaigns, content, websites, and measurement work better when the same goal connects them. DistroPixel makes those handoffs part of the work. The recommendation stays"
+        }
+      },
+      {
+        "url": "https://distropixel.com/about.html",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/about.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-23T19:39:49Z",
+        "gscGoogleCanonical": "https://distropixel.com/about.html",
+        "gscUserCanonical": "https://distropixel.com/about.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "About DistroPixel & Founder Zach Bailey",
+          "metaDescription": "Meet DistroPixel founder and published author Zach Bailey. Explore his digital media work, AI systems, operating principles, and Prompt Engineer’s Playbook.",
+          "h1s": [
+            "Senior thinking. Hands-on building."
+          ],
+          "canonical": "https://distropixel.com/about.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 381,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / About Senior thinking. Hands-on building. DistroPixel is an independent digital media agency led by Zach Bailey, who stays close to strategy, production, and delivery. Work with Zach Explore services Marketing work breaks at the handoffs. Campaigns, content, websites, and measurement work better when the same goal connects them. DistroPixel makes those handoffs part of the work. The recommendation stays"
+        }
+      },
+      {
+        "url": "https://distropixel.com/contact",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/contact",
+        "gscVerdict": "NEUTRAL",
+        "gscCoverageState": "Alternate page with proper canonical tag",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-15T14:54:35Z",
+        "gscGoogleCanonical": "https://distropixel.com/contact.html",
+        "gscUserCanonical": "https://distropixel.com/contact.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Start a Digital Media Project | Contact DistroPixel",
+          "metaDescription": "Contact DistroPixel founder Zach Bailey about search, paid media, content, websites, social distribution, analytics, or an embedded growth engagement.",
+          "h1s": [
+            "Tell us where growth gets stuck."
+          ],
+          "canonical": "https://distropixel.com/contact.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 159,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / Contact Tell us where growth gets stuck. Tell Zach what you are trying to improve. He will reply with a practical next step. Your name Company or project Work email What do you need help with? Choose one Graphic or video creative production Content systems or editorial production Paid search or paid social Website, landing page, or conversion Social distribution Analytics or measurement Embedded growth "
+        }
+      },
+      {
+        "url": "https://distropixel.com/contact.html",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/contact.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-12-11T22:35:41Z",
+        "gscGoogleCanonical": "https://distropixel.com/contact.html",
+        "gscUserCanonical": "https://distropixel.com/contact.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Start a Digital Media Project | Contact DistroPixel",
+          "metaDescription": "Contact DistroPixel founder Zach Bailey about search, paid media, content, websites, social distribution, analytics, or an embedded growth engagement.",
+          "h1s": [
+            "Tell us where growth gets stuck."
+          ],
+          "canonical": "https://distropixel.com/contact.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 159,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / Contact Tell us where growth gets stuck. Tell Zach what you are trying to improve. He will reply with a practical next step. Your name Company or project Work email What do you need help with? Choose one Graphic or video creative production Content systems or editorial production Paid search or paid social Website, landing page, or conversion Social distribution Analytics or measurement Embedded growth "
+        }
+      },
+      {
+        "url": "https://distropixel.com/insights/",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/insights/",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-20T05:36:36Z",
+        "gscGoogleCanonical": "https://distropixel.com/insights/",
+        "gscUserCanonical": "https://distropixel.com/insights/",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Digital Media Strategy Insights | DistroPixel",
+          "metaDescription": "Plain-English DistroPixel guides to digital media strategy, SEO, content, paid campaigns, websites, analytics, AI-assisted marketing, CAC, LTV, and ROAS.",
+          "h1s": [
+            "Digital media, explained usefully."
+          ],
+          "canonical": "https://distropixel.com/insights/",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 211,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/style-guide-2027/",
+            "https://distropixel.com/insights/digital-media-agency",
+            "https://distropixel.com/insights/search-content-paid-media",
+            "https://distropixel.com/insights/marketing-measurement-basics",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / Insights Digital media, explained usefully. No email gate and no vocabulary test. Use these guides to evaluate channels, ask better questions, and understand the decisions behind the work. 2027 Visual Style Guide Nine creative directions, campaign examples, and prompts ready to use. Explore the guide ↗ Three practical guides. Understand the agency model, how channels work together, and which numbers mat"
+        }
+      },
+      {
+        "url": "https://distropixel.com/insights/digital-media-agency.html",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/insights/digital-media-agency.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-09-18T02:18:26Z",
+        "gscGoogleCanonical": "https://distropixel.com/insights/digital-media-agency.html",
+        "gscUserCanonical": "https://distropixel.com/insights/digital-media-agency.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "What Does a Digital Media Agency Do? | DistroPixel",
+          "metaDescription": "A plain-English guide to what a digital media agency does across strategy, search, content, paid media, websites, social, analytics, and ongoing optimization.",
+          "h1s": [
+            "What does a digital media agency actually do?"
+          ],
+          "canonical": "https://distropixel.com/insights/digital-media-agency.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 924,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/insights/search-content-paid-media",
+            "https://distropixel.com/insights/marketing-measurement-basics",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / Insights / Digital media agency What does a digital media agency actually do? A digital media agency helps a company choose, build, distribute, and measure digital experiences and campaigns. The useful ones connect each channel to a business decision, a clear owner, and a way to measure progress. By Zach Bailey Published July 30, 2026 Updated September 29, 2026 About 8 minutes Short definition A digital"
+        }
+      },
+      {
+        "url": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-08-11T00:50:36Z",
+        "gscGoogleCanonical": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "gscUserCanonical": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Marketing Measurement: CAC, LTV & ROAS Explained | DistroPixel",
+          "metaDescription": "A plain-English guide to impressions, CTR, CPC, conversion rate, CPL, CAC, LTV, payback, contribution margin, and ROAS.",
+          "h1s": [
+            "Measure the path from attention to value."
+          ],
+          "canonical": "https://distropixel.com/insights/marketing-measurement-basics.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 984,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/insights/search-content-paid-media",
+            "https://distropixel.com/contact?service=analytics",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / Insights / Measurement Measure the path from attention to value. Marketing metrics form a chain: exposure can lead to visits, visits can lead to inquiries, qualified inquiries can become customers, and customers can create economic value. Read each metric as one diagnostic layer, then use the full chain to decide what to improve next. By Zach Bailey Published July 30, 2026 Updated December 10, 2026 Abou"
+        }
+      },
+      {
+        "url": "https://distropixel.com/insights/search-content-paid-media.html",
+        "httpStatus": 200,
+        "finalUrl": "https://distropixel.com/insights/search-content-paid-media.html",
+        "gscVerdict": "NEUTRAL",
+        "gscCoverageState": "Crawled - currently not indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-07-31T21:46:11Z",
+        "gscGoogleCanonical": "https://distropixel.com/insights/search-content-paid-media.html",
+        "gscUserCanonical": "https://distropixel.com/insights/search-content-paid-media.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "How Search, Content & Paid Media Work Together | DistroPixel",
+          "metaDescription": "Learn how SEO, useful content, paid search, paid social, landing pages, and measurement work together as one digital growth system.",
+          "h1s": [
+            "Search, content, and paid media should share the map."
+          ],
+          "canonical": "https://distropixel.com/insights/search-content-paid-media.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 886,
+          "internalLinks": [
+            "https://distropixel.com/",
+            "https://distropixel.com/services/",
+            "https://distropixel.com/work/",
+            "https://distropixel.com/about",
+            "https://distropixel.com/insights/",
+            "https://distropixel.com/contact",
+            "https://distropixel.com/contact?service=connected-growth",
+            "https://distropixel.com/services/creative-production",
+            "https://distropixel.com/services/paid-media",
+            "https://distropixel.com/services/web-conversion",
+            "https://distropixel.com/insights/marketing-measurement-basics",
+            "https://distropixel.com/privacy"
+          ],
+          "snippet": "Skip to content Distro Pixel Menu Services Work About Insights Contact Start a project Home / Insights / Connected channels Search, content, and paid media should share the map. Search captures existing demand. Content creates useful evidence. Paid media accelerates distribution and learning. They work best when the audience, offer, landing page, and measurement plan are shared, so every channel can inform the next decision. By Zach Bailey Published July 30, 2026 Updated September 29, 2026 About"
+        }
+      }
+    ],
+    "clickDepth": {
+      "https://distropixel.com/work/andromeda-meta-ad-creatives.html": null,
+      "https://distropixel.com/": 0,
+      "https://distropixel.com/about": 1,
+      "https://distropixel.com/about.html": null,
+      "https://distropixel.com/contact": 1,
+      "https://distropixel.com/contact.html": null,
+      "https://distropixel.com/insights/": 1,
+      "https://distropixel.com/insights/digital-media-agency.html": null,
+      "https://distropixel.com/insights/marketing-measurement-basics.html": null,
+      "https://distropixel.com/insights/search-content-paid-media.html": null
+    },
+    "brokenCrawledPages": [],
+    "aboutPages": [
+      "https://distropixel.com/about.html"
+    ]
+  },
+  "step8_refresh": {
+    "decayingPages": [
+      {
+        "page": "https://distropixel.com/about.html",
+        "recentClicks": 0,
+        "priorClicks": 3,
+        "clickDelta": -3,
+        "recentImpressions": 22,
+        "priorImpressions": 6,
+        "impressionDelta": 16,
+        "recentPosition": 5.363636363636363,
+        "priorPosition": 4.333333333333334
+      },
+      {
+        "page": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 18,
+        "priorImpressions": 140,
+        "impressionDelta": -122,
+        "recentPosition": 25.444444444444443,
+        "priorPosition": 82.26428571428572
+      },
+      {
+        "page": "https://distropixel.com/work/andromeda-meta-ad-creatives",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 0,
+        "priorImpressions": 7,
+        "impressionDelta": -7,
+        "recentPosition": 0,
+        "priorPosition": 39.714285714285715
+      },
+      {
+        "page": "https://distropixel.com/insights/",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 15,
+        "priorImpressions": 21,
+        "impressionDelta": -6,
+        "recentPosition": 21.533333333333335,
+        "priorPosition": 60.523809523809526
+      }
+    ],
+    "priorQueryPagesCount": 23
+  },
+  "step9_links": {
+    "inlinks": [
+      {
+        "url": "https://distropixel.com/services/creative-production.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/services/paid-media.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/services/web-conversion.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/work/andromeda-meta-ad-creatives.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/about.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/contact.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/insights/digital-media-agency.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/insights/search-content-paid-media.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/insights/marketing-measurement-basics.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/privacy.html",
+        "inlinks": 0,
+        "depth": null
+      },
+      {
+        "url": "https://distropixel.com/courses/lead-to-client-lab/syllabus/",
+        "inlinks": 1,
+        "depth": 2
+      },
+      {
+        "url": "https://distropixel.com/style-guide-2027/",
+        "inlinks": 2,
+        "depth": 1
+      },
+      {
+        "url": "https://distropixel.com/courses/lead-to-client-lab/",
+        "inlinks": 2,
+        "depth": 1
+      },
+      {
+        "url": "https://distropixel.com/services/",
+        "inlinks": 13,
+        "depth": 1
+      },
+      {
+        "url": "https://distropixel.com/work/",
+        "inlinks": 13,
+        "depth": 1
+      },
+      {
+        "url": "https://distropixel.com/insights/",
+        "inlinks": 13,
+        "depth": 1
+      },
+      {
+        "url": "https://distropixel.com/",
+        "inlinks": 16,
+        "depth": 0
+      }
+    ]
+  }
+}

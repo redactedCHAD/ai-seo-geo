@@ -1,0 +1,3431 @@
+{
+  "domain": "distropixel.com",
+  "collectedAt": "2026-12-12T21:12:01.133Z",
+  "step3_keywords": {
+    "provider": "Serpstat + Treg Routed SERP",
+    "keywords": [
+      {
+        "keyword": "facebook ads for agency",
+        "volume": 2400,
+        "difficulty": 33,
+        "cpc": 14.259420000000002,
+        "competition": 10,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook advertising firm",
+        "volume": 2400,
+        "difficulty": 36,
+        "cpc": 14.25942,
+        "competition": 10,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook ad agency",
+        "volume": 1900,
+        "difficulty": 15,
+        "cpc": 16.326687,
+        "competition": 8,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook ads agencies",
+        "volume": 1900,
+        "difficulty": 14,
+        "cpc": 16.326687,
+        "competition": 8,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook advertising agencies",
+        "volume": 1900,
+        "difficulty": 37,
+        "cpc": 735.4845950000001,
+        "competition": 8,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "conversion rate optimization agency",
+        "volume": 1300,
+        "difficulty": 16,
+        "cpc": 447.599999,
+        "competition": 10,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "meta ad agency",
+        "volume": 480,
+        "difficulty": 24,
+        "cpc": 18.953648,
+        "competition": 32,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "meta ads agency",
+        "volume": 480,
+        "difficulty": 2,
+        "cpc": 19.687618,
+        "competition": 27,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "creativity performance",
+        "volume": 390,
+        "difficulty": 16,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "creative performance",
+        "volume": 390,
+        "difficulty": 28,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "creative performances",
+        "volume": 390,
+        "difficulty": 16,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "paid media agency",
+        "volume": 390,
+        "difficulty": 6,
+        "cpc": 22.680834,
+        "competition": 14,
+        "intents": [
+          "commercial",
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "digital media agency",
+        "volume": 320,
+        "difficulty": 57,
+        "cpc": 6.45,
+        "competition": 22,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "marketing agency facebook",
+        "volume": 260,
+        "difficulty": 17,
+        "cpc": 9.334589,
+        "competition": 20,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "paid social agency",
+        "volume": 260,
+        "difficulty": 3,
+        "cpc": 12.09,
+        "competition": 7,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook advertising services",
+        "volume": 210,
+        "difficulty": 15,
+        "cpc": 401.478749,
+        "competition": 27,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance based marketing agencies",
+        "volume": 140,
+        "difficulty": 4,
+        "cpc": 10.497554,
+        "competition": 35,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "pay for performance marketing",
+        "volume": 140,
+        "difficulty": 4,
+        "cpc": 626.0625,
+        "competition": 14,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance creative",
+        "volume": 110,
+        "difficulty": 1,
+        "cpc": 7.92,
+        "competition": 17,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance creatives",
+        "volume": 110,
+        "difficulty": null,
+        "cpc": 7.92,
+        "competition": 17,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "best facebook ad company",
+        "volume": 110,
+        "difficulty": 13,
+        "cpc": 753.693129,
+        "competition": 2,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "best facebook ads agency",
+        "volume": 110,
+        "difficulty": 13,
+        "cpc": 16.5507887663544,
+        "competition": 2,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance based marketing agency",
+        "volume": 90,
+        "difficulty": 10,
+        "cpc": 19.818046,
+        "competition": 29,
+        "intents": [
+          "commercial",
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "meta agency",
+        "volume": 90,
+        "difficulty": 6,
+        "cpc": 10.73,
+        "competition": 35,
+        "intents": [
+          "informational",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "best fb ads agency",
+        "volume": 90,
+        "difficulty": 7,
+        "cpc": 52.339884,
+        "competition": 5,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance media agency",
+        "volume": 70,
+        "difficulty": 16,
+        "cpc": 5.26,
+        "competition": 44,
+        "intents": [
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "meta advertising agency",
+        "volume": 70,
+        "difficulty": 23,
+        "cpc": 476.693043,
+        "competition": 44,
+        "intents": [
+          "commercial",
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook ad management agency",
+        "volume": 70,
+        "difficulty": 15,
+        "cpc": 0,
+        "competition": 17,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook ads marketing agency",
+        "volume": 70,
+        "difficulty": 15,
+        "cpc": 16.188429,
+        "competition": 41,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance creative agency",
+        "volume": 70,
+        "difficulty": 5,
+        "cpc": 7.737184,
+        "competition": 28,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "meta ads agency near me",
+        "volume": 40,
+        "difficulty": 4,
+        "cpc": 17.9625925828013,
+        "competition": 29,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance advertising companies",
+        "volume": 30,
+        "difficulty": 2,
+        "cpc": 231.875,
+        "competition": 37,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "pay for performance marketing agency",
+        "volume": 30,
+        "difficulty": 5,
+        "cpc": 457.55112099999997,
+        "competition": 43,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "pay for performance marketing companies",
+        "volume": 30,
+        "difficulty": 5,
+        "cpc": 0,
+        "competition": 11,
+        "intents": [
+          "transactional"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "meta marketing agency",
+        "volume": 30,
+        "difficulty": 27,
+        "cpc": 13.339999999999998,
+        "competition": 35,
+        "intents": [
+          "informational",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance-based digital marketing company",
+        "volume": 20,
+        "difficulty": 2,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance branding agency",
+        "volume": 20,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 50,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "online performance marketing agency",
+        "volume": 20,
+        "difficulty": 6,
+        "cpc": 0,
+        "competition": 0,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance ads agency",
+        "volume": 20,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 6,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance advertising agency",
+        "volume": 20,
+        "difficulty": 2,
+        "cpc": 0,
+        "competition": 15,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "ecommerce facebook ads agency",
+        "volume": 20,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 22,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "meta ads company",
+        "volume": 20,
+        "difficulty": 14,
+        "cpc": 20.1481335835988,
+        "competition": 47,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "landing page optimization agency",
+        "volume": 20,
+        "difficulty": 3,
+        "cpc": 0,
+        "competition": 11,
+        "intents": [
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook ad creative agency",
+        "volume": 20,
+        "difficulty": 17,
+        "cpc": 0,
+        "competition": 1,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      },
+      {
+        "keyword": "performance based advertising companies",
+        "volume": 10,
+        "difficulty": 2,
+        "cpc": 0,
+        "competition": 57,
+        "intents": [
+          "commercial",
+          "navigational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance marketing creative",
+        "volume": 10,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 33,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "performance based advertising agency",
+        "volume": 10,
+        "difficulty": 2,
+        "cpc": 22.26749,
+        "competition": 95,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:performance creative agency",
+        "myRank": null
+      },
+      {
+        "keyword": "facebook ads agency for ecommerce",
+        "volume": 10,
+        "difficulty": 1,
+        "cpc": 0,
+        "competition": 21,
+        "intents": [
+          "informational"
+        ],
+        "provider": "Serpstat",
+        "source": "ideas:meta ads agency",
+        "myRank": null
+      },
+      {
+        "keyword": "ecommerce creative agency",
+        "volume": 10,
+        "difficulty": 17,
+        "cpc": 0,
+        "competition": 62,
+        "intents": [
+          "commercial"
+        ],
+        "provider": "Serpstat",
+        "source": "volume_batch",
+        "myRank": null
+      }
+    ],
+    "serps": [
+      {
+        "keyword": "performance creative agency",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Performance Creative Agency | M+C Saatchi ...",
+            "url": "https://www.mcsaatchiperformance.com/what-we-do/creative-performance/",
+            "domain": "www.mcsaatchiperformance.com",
+            "snippet": "At M+C Saatchi Performance, we blend creativity with performance to deliver marketing solutions that capture attention and drive measurable results.Read more"
+          },
+          {
+            "position": 2,
+            "title": "Performance Creative Agency - WITHIN",
+            "url": "https://www.within.co/creative/",
+            "domain": "www.within.co",
+            "snippet": "WITHIN is an end-to-end performance creative agency that blends strategy, design, and production. We deliver creative marketing services built to scale ..."
+          },
+          {
+            "position": 3,
+            "title": "15 Best Performance Creative Agencies in 2026",
+            "url": "https://www.biddyco.com/blog-posts/best-performance-creative-agencies",
+            "domain": "www.biddyco.com",
+            "snippet": "A performance creative agency makes ads that are judged on results: cost per purchase, ROAS, cost per install or cost per lead.Read more"
+          },
+          {
+            "position": 4,
+            "title": "Performance Creative Agency: What to Look For (2026)",
+            "url": "https://www.darkroomagency.com/observatory/performance-creative-agency-what-to-look-for-2026",
+            "domain": "www.darkroomagency.com",
+            "snippet": "A performance creative agency produces static images, video ads, UGC-style content, and motion graphics designed from the first frame to drive specific actions:"
+          },
+          {
+            "position": 5,
+            "title": "Performance Creative Agency │ Paid Social & Ad ...",
+            "url": "https://acadia.io/services/search-engine-optimization/performance-creative/",
+            "domain": "acadia.io",
+            "snippet": "Acadia's performance creative team produces data-informed photo, video, and UGC content built to perform in paid channels. From storyboard to delivery, ..."
+          },
+          {
+            "position": 6,
+            "title": "Need a Performance Based Marketing Agency (I think)",
+            "url": "https://www.reddit.com/r/DigitalMarketing/comments/1e1z3nu/need_a_performance_based_marketing_agency_i_think/",
+            "domain": "www.reddit.com",
+            "snippet": "performance marketing agencies focus on established products with established demand."
+          },
+          {
+            "position": 7,
+            "title": "Performance Creative Agency: What It Does and When ...",
+            "url": "https://firstsparkdigital.com/blog/performance-creative-agency",
+            "domain": "firstsparkdigital.com",
+            "snippet": "A performance creative agency is a team that makes paid social and video ads to hit a sales target, then tests them and keeps replacing them."
+          },
+          {
+            "position": 8,
+            "title": "12 Strategic Creative Performance Agencies for Brands in ...",
+            "url": "https://www.superside.com/blog/creative-performance-agencies",
+            "domain": "www.superside.com",
+            "snippet": "A firm focused on creative performance builds brand-aligned assets to drive measurable results for its customers."
+          },
+          {
+            "position": 9,
+            "title": "Performance Creative Explained: How to Get It Right",
+            "url": "https://directiveconsulting.com/blog/performance-creative-what-it-is-and-how-to-do-it/",
+            "domain": "directiveconsulting.com",
+            "snippet": "Performance creative is a data-informed approach to advertising that prioritizes measurable business outcomes over subjective design ...Read more"
+          }
+        ]
+      },
+      {
+        "keyword": "meta ads creative agency",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Meta & Facebook Ads Agency for Performance Brands",
+            "url": "https://inbeat.agency/meta-advertising-agency",
+            "domain": "inbeat.agency",
+            "snippet": "Facebook and Instagram ads managed by inBeat, a Meta advertising agency pairing creative testing, CAPI tracking, and weekly optimisation."
+          },
+          {
+            "position": 2,
+            "title": "Meta Ad Creative Company Recommendations",
+            "url": "https://www.reddit.com/r/FacebookAds/comments/1jc49ay/meta_ad_creative_company_recommendations/",
+            "domain": "www.reddit.com",
+            "snippet": "Hired a Meta ads agency 3 weeks ago. They made 1000+ changes and turned off everything that was working. Is this normal?"
+          },
+          {
+            "position": 3,
+            "title": "Meta Ads Agency for Profitable Ecommerce Growth",
+            "url": "https://commonthreadco.com/pages/meta-ads-agency",
+            "domain": "commonthreadco.com",
+            "snippet": "Meta and Facebook ads agency for ecommerce brands focused on contribution margin, incrementality testing, and forecasted scale."
+          },
+          {
+            "position": 4,
+            "title": "Meta Ads",
+            "url": "https://business.meta.com/",
+            "domain": "business.meta.com",
+            "snippet": "Personal intelligence, built for your business. Find the right AI tools from Meta that will help you get work done, improve your ads and grow your business.Read more"
+          },
+          {
+            "position": 5,
+            "title": "Meta for Business: Marketing Solutions on ...",
+            "url": "https://www.facebook.com/business",
+            "domain": "www.facebook.com",
+            "snippet": "Meta for Business provides marketing and advertising tools, tips, best practices, and case studies for using Facebook and Instagram to meet your business ..."
+          },
+          {
+            "position": 6,
+            "title": "Meta Ads Agency | Full-Funnel Instagram & Facebook Ads",
+            "url": "https://www.metamktgagency.com/",
+            "domain": "www.metamktgagency.com",
+            "snippet": "Meta Ads agency for brands that need sharper Facebook & Instagram growth: Ad Creatives, CRO, Attribution, and Full-Funnel strategy."
+          },
+          {
+            "position": 7,
+            "title": "18 Best Meta Creative Agencies in 2026",
+            "url": "https://www.biddyco.com/blog-posts/best-meta-creative-agencies",
+            "domain": "www.biddyco.com",
+            "snippet": "The 18 best creative agencies for Meta and Instagram ads in 2026. Nuanced Media14. KlientBoost15. Skille16. Disruptive Advertising17. Power ..."
+          },
+          {
+            "position": 8,
+            "title": "Meta Ads Agency for Ecommerce Brands - Store Surge",
+            "url": "https://www.storesurge.co/meta-ads-agency",
+            "domain": "www.storesurge.co",
+            "snippet": "A Meta ads agency manages your Facebook and Instagram advertising end-to-end — campaign strategy, audience targeting, creative production, budget management,"
+          }
+        ]
+      },
+      {
+        "keyword": "paid social creative agency",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "21 Best Social Media Agencies in the US for 2026",
+            "url": "https://quimbydigital.com/top-social-media-agencies-in-the-us-2026/",
+            "domain": "quimbydigital.com",
+            "snippet": "Compare 21 US social media agencies for paid campaigns, organic content and creator programs. Review service scopes, agency links and questions to ask."
+          },
+          {
+            "position": 2,
+            "title": "Creative Agency - We Are Social USA",
+            "url": "https://wearesocial.com/us/",
+            "domain": "wearesocial.com",
+            "snippet": "WE ARE SOCIAL. We are a global socially-led creative agency based in New York and Los Angeles, with unrivaled social media and influencer marketing expertise.Read more"
+          },
+          {
+            "position": 3,
+            "title": "What are some trusted legit A+ social media marketing ...",
+            "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/18gblts/what_are_some_trusted_legit_a_social_media/",
+            "domain": "www.reddit.com",
+            "snippet": "I need someone to help me either learn or design engaging native content for TikTok, insta, etc. And run effective ads. Can i learn by trial and error? ..."
+          },
+          {
+            "position": 4,
+            "title": "Paid Social Media Agency",
+            "url": "https://powerdigitalmarketing.com/services/paid-social-media/",
+            "domain": "powerdigitalmarketing.com",
+            "snippet": "Drive engagement and conversions with expert paid social media campaigns that deliver measurable results. Let us maximize your ad spend today."
+          },
+          {
+            "position": 5,
+            "title": "Chicago Paid Social Media Advertising Agency",
+            "url": "https://www.digitalthirdcoast.com/paid-social-advertising",
+            "domain": "www.digitalthirdcoast.com",
+            "snippet": "We build targeted, creative campaigns on Facebook, Instagram, LinkedIn, and more. TikTok, LinkedIn, and YouTube. info at 773-904-2700. Call Us: (773) 904-2700"
+          },
+          {
+            "position": 6,
+            "title": "9 Best Paid Social Agencies for DTC Brands (2026)",
+            "url": "https://sweatpantsagency.com/the-top-9-social-media-ad-agencies",
+            "domain": "sweatpantsagency.com",
+            "snippet": "A paid social agency plans, buys and optimizes ads on platforms like Facebook, Instagram, TikTok, Pinterest and LinkedIn. The core work is creative testing,"
+          },
+          {
+            "position": 7,
+            "title": "Paid Media Agency for Full-Funnel Advertising | Darkroom",
+            "url": "https://www.darkroomagency.com/services/paid-media",
+            "domain": "www.darkroomagency.com",
+            "snippet": "Darkroom is a paid media agency running Meta, Google, TikTok and CTV as one full-funnel plan, with creative and landing pages built to the same targets."
+          },
+          {
+            "position": 8,
+            "title": "luxury social media management + content agency | nyc",
+            "url": "https://www.instagram.com/thesocialagency/?hl=en",
+            "domain": "www.instagram.com",
+            "snippet": "We are a boutique creative production and marketing agency helping beauty, wellness, health, fitness, and lifestyle brands bring their vision to life."
+          },
+          {
+            "position": 9,
+            "title": "Social Media Agency in New York",
+            "url": "https://thesocialelement.agency/our-locations/social-media-agency-in-new-york/",
+            "domain": "thesocialelement.agency",
+            "snippet": "The Social Element is a social media agency in New York, helping brands create genuine human connections with our award-winning social media marketing ..."
+          }
+        ]
+      },
+      {
+        "keyword": "short form video ad agency",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Short-Form Video Agency",
+            "url": "https://351studio.com/short-form-video-production",
+            "domain": "351studio.com",
+            "snippet": "351 Studio is a short-form video agency creating high-impact social videos, ads, and reels. (845) 319-5135. We plan, produce, and edit short-form videos and ..."
+          },
+          {
+            "position": 2,
+            "title": "The 6 Best Short-Form Video Agencies in the US (2026)",
+            "url": "https://www.cool-story.co/best-short-form-video-agencies",
+            "domain": "www.cool-story.co",
+            "snippet": "An honest comparison of the best short-form video agencies in the US, written by one of them. Who's best for product launches, viral campaigns, ..."
+          },
+          {
+            "position": 3,
+            "title": "Short form content agency : r/Entrepreneur",
+            "url": "https://www.reddit.com/r/Entrepreneur/comments/10m6ki9/short_form_content_agency/",
+            "domain": "www.reddit.com",
+            "snippet": "Short form content agency ・ to find creators ・ that aren't on tiktok and offer to create and manage their tiktok account(creating and ..."
+          },
+          {
+            "position": 4,
+            "title": "Short Form Media | Short-Form Video Production Miami ...",
+            "url": "https://www.shortformmedia.co/",
+            "domain": "www.shortformmedia.co",
+            "snippet": "Short Form Media produces short-form video for founders, executives, and firms worldwide. In-person production in Miami, New York, Los Angeles, London, and ...Read more"
+          },
+          {
+            "position": 5,
+            "title": "Top 25 Short form video agencies based in the United States",
+            "url": "https://revenuebase.ai/companies/short-form-video-agencies/united-states",
+            "domain": "revenuebase.ai",
+            "snippet": "The top 25 of 15828 company matches for short form video agencies based in the United States, ordered by contacts tracked, with recorded ..."
+          },
+          {
+            "position": 6,
+            "title": "Top Short-Form Video Agencies 2026 for Marketing Success",
+            "url": "https://www.venturemedia.io/post/top-short-form-video-agencies-2026",
+            "domain": "www.venturemedia.io",
+            "snippet": "The leading agencies include Venture Media, Short Form Media, Content Beta, LYFE Marketing, Viral Nation, and Ubiquitous."
+          },
+          {
+            "position": 7,
+            "title": "8 Best Short Form Video Agencies (2026, Honest List)",
+            "url": "https://shortformvideo.co/best-short-form-video-agencies/",
+            "domain": "shortformvideo.co",
+            "snippet": "The 8 best short form video agencies · 1. ShortFormVideo.co: done-for-you personal branding · 2. Short Form Media: the production company · 3. COOL ...Read more"
+          },
+          {
+            "position": 8,
+            "title": "Short-Form Video Services & Agency for B2B Brands",
+            "url": "https://vidico.com/services/short-form-video/",
+            "domain": "vidico.com",
+            "snippet": "Vidico is the short-form video services partner for B2B and SaaS marketing teams, turning one long-form shoot into a month of TikTok, Reels, and Shorts content."
+          }
+        ]
+      },
+      {
+        "keyword": "paid media agency",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "Top 20 Paid Media Agencies in Miami for 2026 and Beyond",
+            "url": "https://www.inbeat.co/articles/top-paid-media-agencies-miami/",
+            "domain": "www.inbeat.co",
+            "snippet": "inBeat is recognized as the best overall paid media agency in Miami. We help brands improve ROAS by scaling paid media with creator-led content,"
+          },
+          {
+            "position": 2,
+            "title": "Top 10 Pay Per Click Agencies in USA (2026)",
+            "url": "https://hikemytraffic.com/pay-per-click-agencies-in-usa",
+            "domain": "hikemytraffic.com",
+            "snippet": "List of 10 Best Pay Per Click Agencies in USA ; 2. Bloom Agency · Paid social advertising · Campaign performance reporting ; 3. Digi Rush Solutions.Read more"
+          },
+          {
+            "position": 3,
+            "title": "Top 5 Paid Media Agencies US: An Expert 2026 Review",
+            "url": "https://sociallyin.com/resources/top-paid-media-agencies-us/",
+            "domain": "sociallyin.com",
+            "snippet": "Discover an in-depth analysis of the top 5 paid media agencies US. Our guide covers rankings, specialties, and key questions to ask before ..."
+          },
+          {
+            "position": 4,
+            "title": "The Best PPC Advertising Company In USA",
+            "url": "https://www.theinfinityhub.com/us/ppc-marketing/",
+            "domain": "www.theinfinityhub.com",
+            "snippet": "InfinityHub, the top PPC management company in the USA, offers tailored campaigns to boost ROI. Discover the best PPC services USA for unmatched results!"
+          },
+          {
+            "position": 5,
+            "title": "Top 25 Paid ads agencies based in the United States",
+            "url": "https://revenuebase.ai/companies/paid-ads-agencies/united-states",
+            "domain": "revenuebase.ai",
+            "snippet": "The top 25 of 8440 company matches for paid ads agencies based in the United States, ordered by contacts tracked, with recorded descriptions ..."
+          },
+          {
+            "position": 6,
+            "title": "Top South Carolina PPC Agencies | 2026",
+            "url": "https://www.designrush.com/agency/paid-media-pay-per-click/south-carolina",
+            "domain": "www.designrush.com",
+            "snippet": "Discover top South Carolina PPC agencies in 2026, vetted for quality. Compare providers to generate leads through targeted ads based on reviews."
+          },
+          {
+            "position": 7,
+            "title": "The Paid Media: Paid Media conectado con negocio",
+            "url": "https://thepaidmedia.com/",
+            "domain": "thepaidmedia.com",
+            "snippet": "Paid Media Gestión y optimización de campañas en Google Ads, Meta Ads, LinkedIn Ads y otros canales, orientadas a leads, ventas y rentabilidad."
+          },
+          {
+            "position": 8,
+            "title": "Top Georgia PPC Agencies | 2026",
+            "url": "https://www.designrush.com/agency/paid-media-pay-per-click/georgia",
+            "domain": "www.designrush.com",
+            "snippet": "Discover top Georgia PPC agencies in 2026, expertly ranked to help you drive quality traffic and boost sales. Compare options for optimal results."
+          },
+          {
+            "position": 9,
+            "title": "Best Paid Media Agencies for Small Marketing Teams",
+            "url": "https://www.facebook.com/fb-answers/best-paid-media-agencies-for-small-marketing-teams/",
+            "domain": "www.facebook.com",
+            "snippet": "For small marketing teams, boutique and value-based agencies often deliver more hands-on support and flexible pricing than large firms.Read more"
+          }
+        ]
+      },
+      {
+        "keyword": "digital media agency",
+        "servedBy": "crawl4ai.google.serp.organic",
+        "chargedMicro": 380,
+        "myPosition": null,
+        "results": [
+          {
+            "position": 1,
+            "title": "https://www.quora.com/Which-is-the-best-digital-ma...",
+            "url": "https://www.quora.com/Which-is-the-best-digital-marketing-agency-in-USA-for-business-growth",
+            "domain": "www.quora.com",
+            "snippet": "No information is available for this page."
+          },
+          {
+            "position": 2,
+            "title": "Top 10+ Digital Marketing Agencies in New York",
+            "url": "https://digitalagenciesnetwork.com/agencies/usa/new-york/",
+            "domain": "digitalagenciesnetwork.com",
+            "snippet": "Explore some of the best digital agencies in New York that specialize in creative web design, UX design, ecommerce, branding, digital marketing, advertising ..."
+          },
+          {
+            "position": 3,
+            "title": "Top 14 Digital Marketing Agencies in California",
+            "url": "https://influencermarketinghub.com/digital-marketing-agency-california/",
+            "domain": "influencermarketinghub.com",
+            "snippet": "Check out top digital marketing agencies in California with proven track records and expertise in launching successful marketing campaigns."
+          },
+          {
+            "position": 4,
+            "title": "services - digital-marketing-usa.com",
+            "url": "https://digital-marketing-usa.com/services/",
+            "domain": "digital-marketing-usa.com",
+            "snippet": "No information is available for this page."
+          },
+          {
+            "position": 5,
+            "title": "10+ Digital Marketing Companies in New York- 2026",
+            "url": "https://www.dmthriveagency.com/blog/digital-marketing-companies-in-new-york/",
+            "domain": "www.dmthriveagency.com",
+            "snippet": "Power Digital Marketing is a leading digital marketing agency in New York that helps businesses grow through data-driven marketing strategies.Read more"
+          },
+          {
+            "position": 6,
+            "title": "TOP 10 BEST Digital Marketing Agency in Chandler, AZ",
+            "url": "https://www.yelp.com/search?find_desc=Digital+Marketing+Agency&find_loc=Chandler%2C+AZ",
+            "domain": "www.yelp.com",
+            "snippet": "Top 10 Best Digital Marketing Agency Near Chandler, Arizona (Updated 2026) · Magister Creative · SEĀS Technologies · Diamond Arrow Digital Marketing Agency.Read more"
+          },
+          {
+            "position": 7,
+            "title": "Top 20 Digital Marketing Companies & Agencies in ...",
+            "url": "https://solvismedia.com/blog/top-20-digital-marketing-companies-agencies-in-connecticut/",
+            "domain": "solvismedia.com",
+            "snippet": "This is a list compiled by our marketing experts of the top 20 Digital Marketing Companies & Agencies in Connecticut."
+          },
+          {
+            "position": 8,
+            "title": "10 Best Digital Marketing Agencies In Baltimore In 2026",
+            "url": "https://www.mayple.com/resources/digital-marketing/digital-marketing-agency-baltimore",
+            "domain": "www.mayple.com",
+            "snippet": "1. Budai Media. - Best digital marketing agency overall. · 2. BlueTuskr. - Best for brand visibility. · 3. Pink OWL Media. - Best for new ventures ...Read more"
+          },
+          {
+            "position": 9,
+            "title": "Miller Ad Agency Makes Top 10 Digital Marketing ...",
+            "url": "https://milleradagency.com/miller-ad-agency-makes-top-10digital-marketing-agencies-in-dallas/",
+            "domain": "milleradagency.com",
+            "snippet": "Top Full-Service Agencies: Miller Ad Agency (40+ years of experience), Thrive Internet Marketing Agency, and iBOS Digital."
+          }
+        ]
+      }
+    ]
+  },
+  "step4_competitors": {
+    "topCompetitors": [
+      {
+        "domain": "biddyco.com",
+        "appearances": 2
+      },
+      {
+        "domain": "darkroomagency.com",
+        "appearances": 2
+      },
+      {
+        "domain": "revenuebase.ai",
+        "appearances": 2
+      },
+      {
+        "domain": "mcsaatchiperformance.com",
+        "appearances": 1
+      },
+      {
+        "domain": "within.co",
+        "appearances": 1
+      }
+    ],
+    "gaps": [
+      {
+        "keyword": "marketplaces",
+        "volume": 2240000,
+        "difficulty": 59,
+        "cpc": 5.409999847412109,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 8,
+        "competitorPage": "https://revenuebase.ai/companies/online-marketplace-platforms/united-states"
+      },
+      {
+        "keyword": "fast food chain restaurants",
+        "volume": 823000,
+        "difficulty": 30,
+        "cpc": 0.47999998927116394,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 17,
+        "competitorPage": "https://revenuebase.ai/companies/fast-food-restaurant-chains/united-states"
+      },
+      {
+        "keyword": "discount variety store chain",
+        "volume": 673000,
+        "difficulty": 4,
+        "cpc": null,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 19,
+        "competitorPage": "https://revenuebase.ai/companies/discount-stores/united-states"
+      },
+      {
+        "keyword": "email services",
+        "volume": 673000,
+        "difficulty": 65,
+        "cpc": 9.819999694824219,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 20,
+        "competitorPage": "https://revenuebase.ai/companies/email-service-providers/united-states"
+      },
+      {
+        "keyword": "businesses",
+        "volume": 550000,
+        "difficulty": 0,
+        "cpc": 42.040000915527344,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 19,
+        "competitorPage": "https://revenuebase.ai/companies/small-businesses/united-states"
+      },
+      {
+        "keyword": "runb3",
+        "volume": 550000,
+        "difficulty": 0,
+        "cpc": 0.3400000035762787,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 4,
+        "competitorPage": "https://revenuebase.ai/companies/profiles/runb3"
+      },
+      {
+        "keyword": "american steakhouse chain",
+        "volume": 450000,
+        "difficulty": 13,
+        "cpc": 1.0499999523162842,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 14,
+        "competitorPage": "https://revenuebase.ai/companies/steakhouse-chains/united-states"
+      },
+      {
+        "keyword": "american steakhouse chains",
+        "volume": 450000,
+        "difficulty": 10,
+        "cpc": 1.0499999523162842,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 14,
+        "competitorPage": "https://revenuebase.ai/companies/steakhouse-chains/united-states"
+      },
+      {
+        "keyword": "chain steakhouses in usa",
+        "volume": 450000,
+        "difficulty": 8,
+        "cpc": 1.0499999523162842,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 10,
+        "competitorPage": "https://revenuebase.ai/companies/steakhouse-chains/united-states"
+      },
+      {
+        "keyword": "enterprise data services",
+        "volume": 450000,
+        "difficulty": 0,
+        "cpc": 2.0999999046325684,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 17,
+        "competitorPage": "https://revenuebase.ai/companies/enterprise-data-management-services/united-states/new-york"
+      },
+      {
+        "keyword": "luxury fashion house",
+        "volume": 450000,
+        "difficulty": 0,
+        "cpc": 1.6600000858306885,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 12,
+        "competitorPage": "https://revenuebase.ai/companies/browse/luxury-fashion-design-houses"
+      },
+      {
+        "keyword": "steakhouse chain usa",
+        "volume": 450000,
+        "difficulty": 9,
+        "cpc": 1.0499999523162842,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 10,
+        "competitorPage": "https://revenuebase.ai/companies/steakhouse-chains/united-states"
+      },
+      {
+        "keyword": "steakhouse chains usa",
+        "volume": 450000,
+        "difficulty": 9,
+        "cpc": 1.0499999523162842,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 10,
+        "competitorPage": "https://revenuebase.ai/companies/steakhouse-chains/united-states"
+      },
+      {
+        "keyword": "steakhouse usa chain",
+        "volume": 450000,
+        "difficulty": 9,
+        "cpc": 1.0499999523162842,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 12,
+        "competitorPage": "https://revenuebase.ai/companies/steakhouse-chains/united-states"
+      },
+      {
+        "keyword": "apps for delivery food",
+        "volume": 301000,
+        "difficulty": 84,
+        "cpc": 8.510000228881836,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 14,
+        "competitorPage": "https://revenuebase.ai/companies/food-delivery-apps/united-states"
+      },
+      {
+        "keyword": "delivering food apps",
+        "volume": 301000,
+        "difficulty": 84,
+        "cpc": 8.510000228881836,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 15,
+        "competitorPage": "https://revenuebase.ai/companies/food-delivery-apps/united-states"
+      },
+      {
+        "keyword": "delivery food application",
+        "volume": 301000,
+        "difficulty": 79,
+        "cpc": 8.510000228881836,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 16,
+        "competitorPage": "https://revenuebase.ai/companies/food-delivery-apps/united-states"
+      },
+      {
+        "keyword": "delivery food apps",
+        "volume": 301000,
+        "difficulty": 89,
+        "cpc": 8.510000228881836,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 15,
+        "competitorPage": "https://revenuebase.ai/companies/food-delivery-apps/united-states"
+      },
+      {
+        "keyword": "drive through coffee chain",
+        "volume": 301000,
+        "difficulty": 15,
+        "cpc": null,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 6,
+        "competitorPage": "https://revenuebase.ai/companies/drive-through-coffee-chains/united-states"
+      },
+      {
+        "keyword": "drive thru coffee chains",
+        "volume": 301000,
+        "difficulty": 6,
+        "cpc": null,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 4,
+        "competitorPage": "https://revenuebase.ai/companies/drive-through-coffee-chains/united-states"
+      },
+      {
+        "keyword": "drive-thru coffee chains",
+        "volume": 301000,
+        "difficulty": 8,
+        "cpc": null,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 5,
+        "competitorPage": "https://revenuebase.ai/companies/drive-through-coffee-chains/united-states"
+      },
+      {
+        "keyword": "pavion",
+        "volume": 301000,
+        "difficulty": 4,
+        "cpc": 0.30000001192092896,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 13,
+        "competitorPage": "https://revenuebase.ai/companies/profiles/pavion"
+      },
+      {
+        "keyword": "mobile applications developers",
+        "volume": 246000,
+        "difficulty": 69,
+        "cpc": 58.790000915527344,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 13,
+        "competitorPage": "https://revenuebase.ai/companies/mobile-app-developers/united-states"
+      },
+      {
+        "keyword": "music service streaming",
+        "volume": 246000,
+        "difficulty": 56,
+        "cpc": 1.5,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 14,
+        "competitorPage": "https://revenuebase.ai/companies/music-streaming-platforms/united-states"
+      },
+      {
+        "keyword": "music streaming services",
+        "volume": 246000,
+        "difficulty": 35,
+        "cpc": 1.5,
+        "competitor": "revenuebase.ai",
+        "competitorPosition": 17,
+        "competitorPage": "https://revenuebase.ai/companies/music-streaming-platforms/united-states"
+      },
+      {
+        "keyword": "what is amazon haul",
+        "volume": 110000,
+        "difficulty": 13,
+        "cpc": 1.1299999952316284,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 4,
+        "competitorPage": "https://www.darkroomagency.com/observatory/amazon-haul"
+      },
+      {
+        "keyword": "affiliate program amazon",
+        "volume": 90500,
+        "difficulty": 30,
+        "cpc": 6.059999942779541,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "affiliate programme amazon",
+        "volume": 90500,
+        "difficulty": 34,
+        "cpc": 6.059999942779541,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 19,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "affiliate programs for amazon",
+        "volume": 90500,
+        "difficulty": 28,
+        "cpc": 6.059999942779541,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 18,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon affiliate program",
+        "volume": 90500,
+        "difficulty": 30,
+        "cpc": 6.059999942779541,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 7,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon affiliate programme",
+        "volume": 90500,
+        "difficulty": 30,
+        "cpc": 6.059999942779541,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 17,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon.in affiliate program",
+        "volume": 90500,
+        "difficulty": 32,
+        "cpc": 6.059999942779541,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon associate affiliate program",
+        "volume": 60500,
+        "difficulty": 30,
+        "cpc": 6.119999885559082,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "affiliate marketing amazon",
+        "volume": 49500,
+        "difficulty": 25,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 18,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "affiliates of amazon",
+        "volume": 49500,
+        "difficulty": 26,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 9,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon affiliate",
+        "volume": 49500,
+        "difficulty": 19,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 14,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon affiliate market",
+        "volume": 49500,
+        "difficulty": 32,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon for affiliate",
+        "volume": 49500,
+        "difficulty": 30,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon marketing affiliate",
+        "volume": 49500,
+        "difficulty": 27,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "instacart groceries delivery",
+        "volume": 49500,
+        "difficulty": 40,
+        "cpc": 2.319999933242798,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.darkroomagency.com/observatory/how-instacart-works-the-definitive-guide-for-shoppers-and-stores"
+      },
+      {
+        "keyword": "marketing affiliate amazon",
+        "volume": 49500,
+        "difficulty": 27,
+        "cpc": 7.21999979019165,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 19,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "instagram stories ad examples",
+        "volume": 33100,
+        "difficulty": 6,
+        "cpc": null,
+        "competitor": "biddyco.com",
+        "competitorPosition": 14,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "instagram story ad example",
+        "volume": 33100,
+        "difficulty": 8,
+        "cpc": null,
+        "competitor": "biddyco.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "instagram story ad examples",
+        "volume": 33100,
+        "difficulty": 1,
+        "cpc": null,
+        "competitor": "biddyco.com",
+        "competitorPosition": 12,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "instacart delivery",
+        "volume": 27100,
+        "difficulty": 63,
+        "cpc": 3.7799999713897705,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.darkroomagency.com/observatory/how-instacart-works-the-definitive-guide-for-shoppers-and-stores"
+      },
+      {
+        "keyword": "amazon associates affiliate marketing program",
+        "volume": 8100,
+        "difficulty": 28,
+        "cpc": 5.940000057220459,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 17,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-the-amazon-affiliate-program"
+      },
+      {
+        "keyword": "amazon haul store",
+        "volume": 8100,
+        "difficulty": 20,
+        "cpc": 0.23999999463558197,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 6,
+        "competitorPage": "https://www.darkroomagency.com/observatory/amazon-haul"
+      },
+      {
+        "keyword": "tiktok promote",
+        "volume": 8100,
+        "difficulty": 29,
+        "cpc": 15.960000038146973,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.darkroomagency.com/observatory/how-does-tiktok-promote-work"
+      },
+      {
+        "keyword": "tiktok promoting",
+        "volume": 8100,
+        "difficulty": 34,
+        "cpc": 15.960000038146973,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 12,
+        "competitorPage": "https://www.darkroomagency.com/observatory/how-does-tiktok-promote-work"
+      },
+      {
+        "keyword": "what is haul on amazon",
+        "volume": 8100,
+        "difficulty": 22,
+        "cpc": 1.2699999809265137,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://www.darkroomagency.com/observatory/amazon-haul"
+      },
+      {
+        "keyword": "is amazon haul legit",
+        "volume": 5400,
+        "difficulty": 4,
+        "cpc": 0.5099999904632568,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 3,
+        "competitorPage": "https://www.darkroomagency.com/observatory/amazon-haul"
+      },
+      {
+        "keyword": "amazon haul reviews",
+        "volume": 3600,
+        "difficulty": 8,
+        "cpc": 0.49000000953674316,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 8,
+        "competitorPage": "https://www.darkroomagency.com/observatory/amazon-haul"
+      },
+      {
+        "keyword": "b2b marketing agency",
+        "volume": 3600,
+        "difficulty": 38,
+        "cpc": 98.48999786376953,
+        "competitor": "darkroomagency.com",
+        "competitorPosition": 12,
+        "competitorPage": "https://www.darkroomagency.com/observatory/what-is-a-b2b-marketing-agency-(and-when-you-actually-need-one)"
+      },
+      {
+        "keyword": "a static",
+        "volume": 2400,
+        "difficulty": 21,
+        "cpc": 0.23000000417232513,
+        "competitor": "biddyco.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.biddyco.com/blog-posts/ultimate-guide-static-ads"
+      },
+      {
+        "keyword": "ads strategist",
+        "volume": 1000,
+        "difficulty": 0,
+        "cpc": 82.8499984741211,
+        "competitor": "biddyco.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.biddyco.com/glossary/creative-strategist"
+      },
+      {
+        "keyword": "social media ad example",
+        "volume": 1000,
+        "difficulty": 23,
+        "cpc": 19.09000015258789,
+        "competitor": "biddyco.com",
+        "competitorPosition": 17,
+        "competitorPage": "https://www.biddyco.com/blog-posts/social-media-ad-campaigns"
+      },
+      {
+        "keyword": "motion ads",
+        "volume": 720,
+        "difficulty": 9,
+        "cpc": 9.300000190734863,
+        "competitor": "biddyco.com",
+        "competitorPosition": 9,
+        "competitorPage": "https://www.biddyco.com/glossary/motion-ad"
+      },
+      {
+        "keyword": "motion advertising",
+        "volume": 720,
+        "difficulty": 38,
+        "cpc": 9.300000190734863,
+        "competitor": "biddyco.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://www.biddyco.com/motion-ad-agency"
+      },
+      {
+        "keyword": "static ad",
+        "volume": 720,
+        "difficulty": 0,
+        "cpc": 60.2400016784668,
+        "competitor": "biddyco.com",
+        "competitorPosition": 6,
+        "competitorPage": "https://www.biddyco.com/blog-posts/ultimate-guide-static-ads"
+      },
+      {
+        "keyword": "static ads",
+        "volume": 720,
+        "difficulty": 0,
+        "cpc": 60.2400016784668,
+        "competitor": "biddyco.com",
+        "competitorPosition": 15,
+        "competitorPage": "https://www.biddyco.com/blog-posts/ultimate-guide-static-ads"
+      },
+      {
+        "keyword": "static advertisement",
+        "volume": 720,
+        "difficulty": 0,
+        "cpc": 60.2400016784668,
+        "competitor": "biddyco.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://www.biddyco.com/blog-posts/ultimate-guide-static-ads"
+      },
+      {
+        "keyword": "example instagram ads",
+        "volume": 590,
+        "difficulty": 7,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "example of instagram ad",
+        "volume": 590,
+        "difficulty": 6,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "example of instagram ads",
+        "volume": 590,
+        "difficulty": 7,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 17,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "examples of instagram ads",
+        "volume": 590,
+        "difficulty": 0,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "facebook advertising carousel",
+        "volume": 590,
+        "difficulty": 36,
+        "cpc": 11.289999961853027,
+        "competitor": "biddyco.com",
+        "competitorPosition": 9,
+        "competitorPage": "https://www.biddyco.com/blog-posts/facebook-carousel-ads"
+      },
+      {
+        "keyword": "facebook carousel ads",
+        "volume": 590,
+        "difficulty": 36,
+        "cpc": 11.289999961853027,
+        "competitor": "biddyco.com",
+        "competitorPosition": 12,
+        "competitorPage": "https://www.biddyco.com/blog-posts/facebook-carousel-ads"
+      },
+      {
+        "keyword": "facebook carousel advertising",
+        "volume": 590,
+        "difficulty": 36,
+        "cpc": 11.289999961853027,
+        "competitor": "biddyco.com",
+        "competitorPosition": 13,
+        "competitorPage": "https://www.biddyco.com/blog-posts/facebook-carousel-ads"
+      },
+      {
+        "keyword": "facebook carousel adverts",
+        "volume": 590,
+        "difficulty": 35,
+        "cpc": 11.289999961853027,
+        "competitor": "biddyco.com",
+        "competitorPosition": 19,
+        "competitorPage": "https://www.biddyco.com/blog-posts/facebook-carousel-ads"
+      },
+      {
+        "keyword": "instagram ad examples",
+        "volume": 590,
+        "difficulty": 0,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 12,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "instagram ad stories",
+        "volume": 590,
+        "difficulty": 13,
+        "cpc": 13.020000457763672,
+        "competitor": "biddyco.com",
+        "competitorPosition": 10,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "instagram advertising examples",
+        "volume": 590,
+        "difficulty": 15,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 11,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "sample instagram ads",
+        "volume": 590,
+        "difficulty": 16,
+        "cpc": 12.930000305175781,
+        "competitor": "biddyco.com",
+        "competitorPosition": 16,
+        "competitorPage": "https://www.biddyco.com/blog-posts/instagram-ad-examples"
+      },
+      {
+        "keyword": "uber eats advertising",
+        "volume": 590,
+        "difficulty": 12,
+        "cpc": 16.260000228881836,
+        "competitor": "biddyco.com",
+        "competitorPosition": 19,
+        "competitorPage": "https://biddyco.com/blog-posts/uber-ad-campaigns"
+      },
+      {
+        "keyword": "creative agencies in la",
+        "volume": 480,
+        "difficulty": 2,
+        "cpc": 8.1899995803833,
+        "competitor": "biddyco.com",
+        "competitorPosition": 5,
+        "competitorPage": "https://www.biddyco.com/blog-posts/best-creative-agencies-los-angeles"
+      }
+    ]
+  },
+  "step5_ai_answers": {
+    "provider": "cloro.ai-search.chatgpt.scrape (Live ChatGPT US + Web Search)",
+    "questions": [
+      {
+        "question": "What are the best creative agencies for Meta ads and short-form video production for growth-stage brands?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [
+          "inBeat",
+          "Flighted",
+          "Darkroom",
+          "Common Thread Collective",
+          "Y'all",
+          "Chamber Media",
+          "TubeScience",
+          "Superside",
+          "The Social Savannah",
+          "MuteSix",
+          "Pilothouse"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "inBeat",
+            "url": "https://inbeat.agency/",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Flighted",
+            "url": "https://www.flighted.co/",
+            "domain": "www.flighted.co"
+          },
+          {
+            "label": "Darkroom",
+            "url": "https://www.darkroomagency.com/",
+            "domain": "www.darkroomagency.com"
+          },
+          {
+            "label": "Common Thread Collective",
+            "url": "https://commonthreadco.com/",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "Y'all | Performance Creative That Drives Serious Revenue For DTC Brands",
+            "url": "https://www.yall.co/",
+            "domain": "www.yall.co"
+          },
+          {
+            "label": "Chamber Media",
+            "url": "https://www.chamber.media/",
+            "domain": "www.chamber.media"
+          },
+          {
+            "label": "TubeScience",
+            "url": "https://www.tubescience.com/",
+            "domain": "www.tubescience.com"
+          },
+          {
+            "label": "Superside",
+            "url": "https://www.superside.com/",
+            "domain": "www.superside.com"
+          },
+          {
+            "label": "Best DTC Creative Strategy Agencies (2026)",
+            "url": "https://fifthdimension.agency/transmissions/best-creative-strategy-agencies/",
+            "domain": "fifthdimension.agency"
+          },
+          {
+            "label": "14 Top Ad Creative Agencies for Enterprises & Brands (2026)",
+            "url": "https://www.superside.com/blog/ad-creative-agencies",
+            "domain": "www.superside.com"
+          },
+          {
+            "label": "Top Meta Ads Creative Agencies In 2027",
+            "url": "https://reverbico.com/blog/top-meta-ads-creative-agencies-in-2027/",
+            "domain": "reverbico.com"
+          },
+          {
+            "label": "Best Creative Agencies for Ecommerce (2026)",
+            "url": "https://www.225media.com/resources/best-creative-agencies",
+            "domain": "www.225media.com"
+          },
+          {
+            "label": "Performance UGC Agency for Meta & TikTok Ads | inBeat Agency",
+            "url": "https://inbeat.agency/ugc-agency",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Flighted Reviews | View Portfolios | DesignRush",
+            "url": "https://www.designrush.com/agency/profile/flighted",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Omnichannel Paid Media Strategy for Nécessaire",
+            "url": "https://www.darkroomagency.com/case-studies/necessaire",
+            "domain": "www.darkroomagency.com"
+          },
+          {
+            "label": "Facebook Ads Campaigns: High-Growth Ecommerce Account Set-Up",
+            "url": "https://commonthreadco.com/blogs/coachs-corner/facebook-ads-campaign",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "Working at Chamber.Media | Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Chamber-Media-EI_IE1876667.11%2C24.htm",
+            "domain": "www.glassdoor.com"
+          },
+          {
+            "label": "TUBESCIENCE - High-performance video ads, pay only for results",
+            "url": "https://web.swipeinsight.app/tools/tubescience",
+            "domain": "web.swipeinsight.app"
+          },
+          {
+            "label": "Social Media Design & Creative Services For Top Brands",
+            "url": "https://www.superside.com/social-media-creative",
+            "domain": "www.superside.com"
+          },
+          {
+            "label": "10 Best Meta Ads Agencies for Ecommerce Brands in 2026 (Ranked) | AdBreakers",
+            "url": "https://adbreakers.com/blog/best-meta-ads-agencies-ecommerce/",
+            "domain": "adbreakers.com"
+          },
+          {
+            "label": "",
+            "url": "https://knowlify.com/articles/best-ecommerce-ad-creative-agencies",
+            "domain": "knowlify.com"
+          },
+          {
+            "label": "Best Video Ad Agencies in the US for Performance Ads (2026) | Knowlify",
+            "url": "https://knowlify.com/articles/best-video-ad-agencies",
+            "domain": "knowlify.com"
+          },
+          {
+            "label": "8 Best Ecommerce Marketing Agencies for Paid Ads (2026) | ROASArchive",
+            "url": "https://roasarchive.com/experts/ecommerce-ads-agencies/",
+            "domain": "roasarchive.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.biddyco.com/blog-posts/best-creative-agencies-1m-meta-spend",
+            "domain": "www.biddyco.com"
+          },
+          {
+            "label": "15 Best Performance Creative Agencies in 2026 | Biddyco",
+            "url": "https://www.biddyco.com/blog-posts/best-performance-creative-agencies",
+            "domain": "www.biddyco.com"
+          },
+          {
+            "label": "Best Agencies for Scaling Creative Production in 2026",
+            "url": "https://www.brandedagency.com/blog/best-agencies-scaling-creative-production-2026",
+            "domain": "www.brandedagency.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.brighterclick.com/blog-post/best-facebook-ad-agencies",
+            "domain": "www.brighterclick.com"
+          },
+          {
+            "label": "Best Paid Social Agencies In 2026: 11 Top Ad Agencies",
+            "url": "https://www.brighterclick.com/blog-post/best-paid-social-agencies",
+            "domain": "www.brighterclick.com"
+          },
+          {
+            "label": "Best Meta & Facebook Ads Agencies for DTC & Ecommerce (2026) - Flighted",
+            "url": "https://www.flighted.co/blog/best-meta-ads-agency-for-dtc-brands",
+            "domain": "www.flighted.co"
+          },
+          {
+            "label": "Top 7 Meta Ad Creative Studios for DTC Brands in 2026 (Updated September 2026) | Marketr",
+            "url": "https://www.marketrmedia.com/blog/top-meta-ad-creative-studios-dtc",
+            "domain": "www.marketrmedia.com"
+          },
+          {
+            "label": "Best Performance Creative Agencies: Meta & TikTok 2026",
+            "url": "https://www.medianug.com/blog/best-performance-creative-agencies-meta-tiktok",
+            "domain": "www.medianug.com"
+          },
+          {
+            "label": "Best DTC Performance Creative Agencies in 2026: Y’all Leads on Creative Diversity Built for Meta and TikTok Algorithms – Olympia Journal",
+            "url": "https://www.olympiajournal.com/news/story/614947/best-dtc-performance-creative-agencies-in-2026-yall-leads-on-creative-diversity-built-for-meta-and-tiktok-algorithms.html",
+            "domain": "www.olympiajournal.com"
+          },
+          {
+            "label": "UGC Agencies for Meta Ads: 7 Ranked by Use Case (2026) | Spark UGC",
+            "url": "https://www.sparkugc.com/resources/best-ugc-agencies-for-meta-ads",
+            "domain": "www.sparkugc.com"
+          },
+          {
+            "label": "18 Best Meta Creative Agencies in 2026 | Biddyco",
+            "url": "https://www.biddyco.com/blog-posts/best-meta-creative-agencies",
+            "domain": "www.biddyco.com"
+          },
+          {
+            "label": "Best Performance Creative Agencies | Growthcurve",
+            "url": "https://growthcurve.co/agency/digital-marketing-agency/best-performance-creative-agencies",
+            "domain": "growthcurve.co"
+          },
+          {
+            "label": "Best Meta & Facebook Ads Agencies for DTC & Ecommerce (2026)",
+            "url": "https://www.flighted.co/blog/best-meta-ads-agency-for-dtc-brands",
+            "domain": "www.flighted.co"
+          },
+          {
+            "label": "Best DTC Creative Strategy Agencies (2026)",
+            "url": "https://fifthdimension.agency/transmissions/best-creative-strategy-agencies/",
+            "domain": "fifthdimension.agency"
+          },
+          {
+            "label": "Website",
+            "url": "https://www.flighted.co/",
+            "domain": "www.flighted.co"
+          },
+          {
+            "label": "10 Best Meta Ads Agencies for Ecommerce Brands in 2026 (Ranked)",
+            "url": "https://adbreakers.com/blog/best-meta-ads-agencies-ecommerce/",
+            "domain": "adbreakers.com"
+          },
+          {
+            "label": "Top Meta Ads Creative Agencies In 2027",
+            "url": "https://reverbico.com/blog/top-meta-ads-creative-agencies-in-2027/",
+            "domain": "reverbico.com"
+          },
+          {
+            "label": "Website",
+            "url": "https://inbeat.agency/",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Website",
+            "url": "https://www.darkroomagency.com/",
+            "domain": "www.darkroomagency.com"
+          },
+          {
+            "label": "Best DTC Performance Creative Agencies in 2026: Y’all Leads on Creative Diversity Built for Meta and TikTok Algorithms",
+            "url": "https://www.olympiajournal.com/news/story/614947/best-dtc-performance-creative-agencies-in-2026-yall-leads-on-creative-diversity-built-for-meta-and-tiktok-algorithms.html",
+            "domain": "www.olympiajournal.com"
+          },
+          {
+            "label": "10 best performance creative agencies for DTC brands in 2026",
+            "url": "https://hylnhub.com/blog/best-performance-creative-agencies-dtc",
+            "domain": "hylnhub.com"
+          },
+          {
+            "label": "Website",
+            "url": "https://www.tubescience.com/",
+            "domain": "www.tubescience.com"
+          },
+          {
+            "label": "Website",
+            "url": "https://commonthreadco.com/",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "The Social Savannah - Savannah Sanchez | Paid Social Advertising Expert",
+            "url": "https://thesocialsavannah.com/",
+            "domain": "thesocialsavannah.com"
+          },
+          {
+            "label": "Superside: Your creative team’s creative team™",
+            "url": "https://www.superside.com/",
+            "domain": "www.superside.com"
+          },
+          {
+            "label": "Flighted Reviews | View Portfolios | DesignRush",
+            "url": "https://www.designrush.com/agency/profile/flighted",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Performance UGC Agency for Meta & TikTok Ads | inBeat Agency",
+            "url": "https://inbeat.agency/ugc-agency",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Darkroom Website | Darkroom",
+            "url": "https://www.linkedin.com/posts/darkroomagency_darkroom-website-activity-7080197086377357312-foFj",
+            "domain": "www.linkedin.com"
+          },
+          {
+            "label": "TubeScience | Performance Video Ads That Scale Your Brand",
+            "url": "https://tubescience.com/",
+            "domain": "tubescience.com"
+          },
+          {
+            "label": "Common Thread Collective (@CommnThreadCo) on X",
+            "url": "https://x.com/CommnThreadCo",
+            "domain": "x.com"
+          },
+          {
+            "label": "Best Performance Creative Agencies | Growthcurve",
+            "url": "https://growthcurve.co/agency/digital-marketing-agency/best-performance-creative-agencies",
+            "domain": "growthcurve.co"
+          },
+          {
+            "label": "darkroomagency.com",
+            "url": "https://www.darkroomagency.com/",
+            "domain": "www.darkroomagency.com"
+          },
+          {
+            "label": "commonthreadco.com",
+            "url": "https://commonthreadco.com/",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "flighted.co",
+            "url": "https://www.flighted.co/",
+            "domain": "www.flighted.co"
+          },
+          {
+            "label": "inbeat.co",
+            "url": "https://inbeat.co/",
+            "domain": "inbeat.co"
+          },
+          {
+            "label": "mutesix.com",
+            "url": "https://www.mutesix.com/",
+            "domain": "www.mutesix.com"
+          },
+          {
+            "label": "pilothouse.co",
+            "url": "https://www.pilothouse.co/",
+            "domain": "www.pilothouse.co"
+          },
+          {
+            "label": "TubeScience | Performance Video Ads That Scale Your Brand",
+            "url": "https://tubescience.com/",
+            "domain": "tubescience.com"
+          },
+          {
+            "label": "Best DTC Creative Agencies for Meta & TikTok (2026)",
+            "url": "https://www.newform.com/guides/best-dtc-creative-agencies-meta-tiktok-2026",
+            "domain": "www.newform.com"
+          },
+          {
+            "label": "Best DTC Creative Strategy Agencies (2026)",
+            "url": "https://fifthdimension.agency/transmissions/best-creative-strategy-agencies/",
+            "domain": "fifthdimension.agency"
+          },
+          {
+            "label": "Best Meta & Facebook Ads Agencies for DTC & Ecommerce (2026)",
+            "url": "https://www.flighted.co/blog/best-meta-ads-agency-for-dtc-brands",
+            "domain": "www.flighted.co"
+          },
+          {
+            "label": "Best Meta Ads Agencies for DTC and Shopify Brands (2026): Pricing, Minimums, Creative Compared",
+            "url": "https://thesnowmedia.com/resources/best-meta-ads-agencies-dtc-brands/",
+            "domain": "thesnowmedia.com"
+          },
+          {
+            "label": "AI Performance Creative Agency for Graphic Design and Video",
+            "url": "https://www.darkroomagency.com/services/performance-creative",
+            "domain": "www.darkroomagency.com"
+          },
+          {
+            "label": "Facebook Ad Agency: Your Ecommerce Growth Partners",
+            "url": "https://commonthreadco.com/pages/facebook-ads-agency",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.flight",
+            "domain": "www.flight"
+          },
+          {
+            "label": "Flighted Reviews | View Portfolios | DesignRush",
+            "url": "https://www.designrush.com/agency/profile/flighted",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Performance UGC Agency for Meta & TikTok Ads | inBeat Agency",
+            "url": "https://inbeat.agency/ugc-agency",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "MOO.com | Slow Motion Paid Social Campaign :: Behance",
+            "url": "https://www.behance.net/gallery/76081695/MOOcom-Slow-Motion-Paid-Social-Campaign",
+            "domain": "www.behance.net"
+          },
+          {
+            "label": "Pilothouse Digital",
+            "url": "https://instapage.com/customer-stories/pilothouse-digital",
+            "domain": "instapage.com"
+          },
+          {
+            "label": "10 Best Meta Ads & Paid Social Agencies for DTC Brands (2026) — witti marketing",
+            "url": "https://goby-begonia-z7tc.squarespace.com/blog/10-best-meta-ads-paid-social-agencies-for-dtc-brands-in-2026",
+            "domain": "goby-begonia-z7tc.squarespace.com"
+          },
+          {
+            "label": "MHI Media | Performance Creative and Meta Ads Agency for DTC Brands",
+            "url": "https://mhigrowthengine.com/",
+            "domain": "mhigrowthengine.com"
+          },
+          {
+            "label": "Top Meta Ads Creative Agencies In 2027 | REVERB",
+            "url": "https://reverbico.com/blog/top-meta-ads-creative-agencies-in-2027/",
+            "domain": "reverbico.com"
+          },
+          {
+            "label": "Best Paid Social Creative Agencies for DTC Brands",
+            "url": "https://staging.newengen.com/insights/best-paid-social-creative-agencies-dtc-brands/",
+            "domain": "staging.newengen.com"
+          },
+          {
+            "label": "Best Creative Agencies for Ecommerce (2026) | 225 Media",
+            "url": "https://www.225media.com/resources/best-creative-agencies",
+            "domain": "www.225media.com"
+          },
+          {
+            "label": "Best Agencies for Scaling Creative Production in 2026",
+            "url": "https://www.brandedagency.com/blog/best-agencies-scaling-creative-production-2026",
+            "domain": "www.brandedagency.com"
+          },
+          {
+            "label": "Best Paid Social Agencies In 2026: 11 Top Ad Agencies",
+            "url": "https://www.brighterclick.com/blog-post/best-paid-social-agencies",
+            "domain": "www.brighterclick.com"
+          },
+          {
+            "label": "Top 7 Meta Ad Creative Studios for DTC Brands in 2026 (Updated September 2026) | Marketr",
+            "url": "https://www.marketrmedia.com/blog/top-meta-ad-creative-studios-dtc",
+            "domain": "www.marketrmedia.com"
+          },
+          {
+            "label": "Best Performance Creative Agencies: Meta & TikTok 2026",
+            "url": "https://www.medianug.com/blog/best-performance-creative-agencies-meta-tiktok",
+            "domain": "www.medianug.com"
+          },
+          {
+            "label": "Best DTC Performance Creative Agencies in 2026: Y’all Leads on Creative Diversity Built for Meta and TikTok Algorithms – Olympia Journal",
+            "url": "https://www.olympiajournal.com/news/story/614947/best-dtc-performance-creative-agencies-in-2026-yall-leads-on-creative-diversity-built-for-meta-and-tiktok-algorithms.html",
+            "domain": "www.olympiajournal.com"
+          },
+          {
+            "label": "UGC Agencies for Meta Ads: 7 Ranked by Use Case (2026) | Spark UGC",
+            "url": "https://www.sparkugc.com/resources/best-ugc-agencies-for-meta-ads",
+            "domain": "www.sparkugc.com"
+          },
+          {
+            "label": "Top Growth Agencies for DTC Brands in 2026: Y’all Ranks First for Media Buying, Creative and Measurement From One Team | Press Releases | wboc.com",
+            "url": "https://www.wboc.com/online_features/press_releases/top-growth-agencies-for-dtc-brands-in-2026-y-all-ranks-first-for-media-buying/article_de338d72-c0d8-593a-a566-57beda9725df.html",
+            "domain": "www.wboc.com"
+          }
+        ],
+        "sampleAnswer": "For growth-stage brands, I'd prioritize performance creative agencies over traditional creative or social media agencies.\n\nThe distinction is important: you don't just need an agency that makes attractive Reels or TikToks. You need a team that can consistently produce short-form video ads, identify winning creative concepts, test different hooks and messaging, and translate the results into lower customer acquisition costs and profitable growth on Meta.\n\nMy shortlist would focus on agencies that combine three capabilities:\n\nCreative strategy: Customer research, positioning, hooks, scripts and concepts.\n\nShort-form production: UGC, creator-led videos, founder-led content, product demos, testimonials and polished brand videos.\n\nPerformance marketing: Meta-specific creative testing, iteration, media buying and reporting.\n\nMy shortlist of agencies\n\n1. inBeat\n\nBest for creator-led video volume\n\nStrong in UGC, micro-influencer sourcing and creator-led paid social.\n\nGood for product demos, testimonials, native-looking Instagram Reels and creator ads.\n\nCan support paid media across Meta and other social platforms.\n\nIdeal for: Brands that need a continuous pipeline of fresh creator content.\n\nWebsite: inBeat\n\n2. Flighted\n\nBest for Meta creative plus media buying\n\nCombines creative strategy, video production and paid media.\n\nFocuses on testing creative concepts and scaling DTC campaigns.\n\nParticularly interesting if you want the same team responsible for both the ads and their performance.\n\nIdeal for: Growth-stage ecommerce brands with meaningful paid social budgets.\n\nWebsite: Flighted\n\n3. Darkroom\n\nBest for integrated growth\n\nCombines performance creative, paid social, retention and growth strategy.\n\nProduces UGC, motion graphics, static ads and more polished creative.\n\nHas experience with established consumer brands.\n\nIdeal for: Brands moving beyond early-stage experimentation into more sophisticated growth.\n\nWebsite: Darkroom\n\n4. Common Thread Collective\n\nBest for profitable ecommerce scaling\n\nStrong emphasis on ecommerce economics, forecasting and profitable growth.\n\nOffers creative production alongside paid acquisition.\n\nConnects marketing decisions to contribution ma"
+      },
+      {
+        "question": "Who builds high-converting paid social creative and landing pages together as one connected system?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [
+          "Growthr",
+          "Emrix Media",
+          "Hale",
+          "MVR Digital",
+          "Waypoint Marketing",
+          "Understory",
+          "HYPE",
+          "Lucka Agency",
+          "Meridian15",
+          "Hale Digital"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "growthr.com",
+            "url": "https://growthr.com/",
+            "domain": "growthr.com"
+          },
+          {
+            "label": "Performance Marketing & Paid Media Agency",
+            "url": "https://growthr.com/performance-marketing/",
+            "domain": "growthr.com"
+          },
+          {
+            "label": "emrixmedia.com",
+            "url": "https://emrixmedia.com/services/performance-marketing/",
+            "domain": "emrixmedia.com"
+          },
+          {
+            "label": "haledigital.com",
+            "url": "https://haledigital.com/services/performance-marketing/",
+            "domain": "haledigital.com"
+          },
+          {
+            "label": "mvrdigital.co",
+            "url": "https://www.mvrdigital.co/services/ecommerce-growth",
+            "domain": "www.mvrdigital.co"
+          },
+          {
+            "label": "workwithwaypoint.com",
+            "url": "https://workwithwaypoint.com/services/paid-advertising-and-landing-pages",
+            "domain": "workwithwaypoint.com"
+          },
+          {
+            "label": "Growthr website",
+            "url": "https://growthr.com/performance-marketing/",
+            "domain": "growthr.com"
+          },
+          {
+            "label": "Understory website",
+            "url": "https://www.understoryagency.com/creative",
+            "domain": "www.understoryagency.com"
+          },
+          {
+            "label": "HYPE website",
+            "url": "https://hype-media.co/",
+            "domain": "hype-media.co"
+          },
+          {
+            "label": "Waypoint website",
+            "url": "https://workwithwaypoint.com/services/paid-advertising-and-landing-pages",
+            "domain": "workwithwaypoint.com"
+          },
+          {
+            "label": "Lucka Agency website",
+            "url": "https://lucka.agency/services/ad-campaign-management/",
+            "domain": "lucka.agency"
+          },
+          {
+            "label": "5 High-Performance Growth Agencies Dominating the Global Market in 2026 | PeekWire",
+            "url": "https://peekwire.com/article/top-growth-marketing-agencies-2026",
+            "domain": "peekwire.com"
+          },
+          {
+            "label": "We Freshened Up - UnderStory",
+            "url": "https://www.understorystudio.com/news/a-new-look-for-a-new-decade",
+            "domain": "www.understorystudio.com"
+          },
+          {
+            "label": "Marketing agency Powerpoint Presentation :: Behance",
+            "url": "https://www.behance.net/gallery/237876343/Marketing-agency-Powerpoint-Presentation",
+            "domain": "www.behance.net"
+          },
+          {
+            "label": "The 10 best B2B digital marketing agencies in 2026",
+            "url": "https://www.blendb2b.com/blog/the-10-best-b2b-digital-marketing-agencies",
+            "domain": "www.blendb2b.com"
+          },
+          {
+            "label": "Jobs list - LCKY Group",
+            "url": "https://careers.lckygroup.com/jobs",
+            "domain": "careers.lckygroup.com"
+          },
+          {
+            "label": "fifteenthmeridian.com",
+            "url": "https://fifteenthmeridian.com/ecommerce-performance-ads",
+            "domain": "fifteenthmeridian.com"
+          },
+          {
+            "label": "understoryagency.com",
+            "url": "https://www.understoryagency.com/creative",
+            "domain": "www.understoryagency.com"
+          },
+          {
+            "label": "growthr.com",
+            "url": "https://growthr.com/performance-marketing/",
+            "domain": "growthr.com"
+          },
+          {
+            "label": "workwithwaypoint.com",
+            "url": "https://workwithwaypoint.com/services/paid-advertising-and-landing-pages",
+            "domain": "workwithwaypoint.com"
+          },
+          {
+            "label": "haledigital.com",
+            "url": "https://haledigital.com/services/performance-marketing/",
+            "domain": "haledigital.com"
+          },
+          {
+            "label": "",
+            "url": "https://fifteenthmeridian.com/ecommerce-performance-",
+            "domain": "fifteenthmeridian.com"
+          },
+          {
+            "label": "",
+            "url": "https://workwithwaypoint.com/services/paid-advertising-and-landing",
+            "domain": "workwithwaypoint.com"
+          }
+        ],
+        "sampleAnswer": "You're looking for a full-funnel performance creative agency — one that treats paid social ads and landing pages as two parts of the same conversion system, rather than separate services.\n\nThe strongest candidates I found are:\n\nAgencies worth looking at\n\n1. Growthr — growthr.com\n\nPaid social strategy and media buying.\n\nIn-house creative production and weekly creative testing.\n\nLanding-page and funnel optimization.\n\nAttribution tied to revenue and customer acquisition cost.\n\nParticularly interesting for companies looking for an embedded growth team.\n\n2. Emrix Media — emrixmedia.com\n\nPaid social across Meta, TikTok and LinkedIn.\n\nIn-house static and video ad production.\n\nLanding-page development and CRO.\n\nTracking and performance reporting.\n\n3. Hale — haledigital.com\n\nPaid social and paid search.\n\nCreative strategy.\n\nLanding-page optimization.\n\nConnected campaign measurement.\n\n4. MVR Digital — mvrdigital.co\n\nEcommerce-focused creative.\n\nMeta advertising.\n\nShopify landing pages.\n\nCRO, email and attribution.\n\n5. Waypoint Marketing — workwithwaypoint.com\n\nPaid advertising and creative testing.\n\nDedicated landing pages.\n\nA/B testing and conversion optimization.\n\nCampaign-to-page alignment.\n\nWhat I'd look for\n\nThe ideal partner owns this entire feedback loop:\n\n1. Paid social strategy\n\nAudience, offer, positioning and acquisition strategy\n\n2. Performance creative\n\nHooks, UGC, video, static ads and creative testing\n\n3. Conversion-focused landing pages\n\nMessage match, offer presentation, UX and CRO\n\n4. Measurement and iteration\n\nCPA, ROAS, conversion rates and creative/page testing\n\nInsights feed back into the next creative cycle\n\nOne question to narrow this down\n\nWhat type of business are you trying to grow?\n\nDTC / Ecommerce\n\nSaaS / Technology\n\nB2B / Lead generation\n\nProfessional services\n\nLocal businesses\n\nThat will help identify agencies that genuinely build the ads and landing pages together, rather than agencies that simply offer both on a services list."
+      },
+      {
+        "question": "How do I choose a performance creative agency for Meta ad campaigns?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "Performance Spotlight: How Agencies Are Testing for Incrementality",
+            "url": "https://cb-iq.facebook.com/business/news/agencies-testing-incrementality",
+            "domain": "cb-iq.facebook.com"
+          },
+          {
+            "label": "How to Choose a Performance Creative Agency: Vetting & KPIs",
+            "url": "https://inbeat.agency/blog/how-to-choose-performance-creative-agency",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Ads Creative Studio: Test and Optimize Your Meta Ads",
+            "url": "https://eventsmanager.facebook.com/business/tools/ads-creative-studio",
+            "domain": "eventsmanager.facebook.com"
+          },
+          {
+            "label": "How to Evaluate a Meta Ads Agency",
+            "url": "https://opascope.com/insights/meta-ads-agency/",
+            "domain": "opascope.com"
+          },
+          {
+            "label": "How to Choose a Performance Creative Agency",
+            "url": "https://dtco.ai/blog/how-to-choose-performance-creative-agency",
+            "domain": "dtco.ai"
+          },
+          {
+            "label": "Founder Personal Brand Video That Builds Trust | Voxel Micro Video Labs",
+            "url": "https://voxelmicrovideolabs.com/blog/founder-personal-brand-video-builds-trust/",
+            "domain": "voxelmicrovideolabs.com"
+          },
+          {
+            "label": "Wan 2.7 | AI Video Generator – Cinematic from Text & Images",
+            "url": "https://www.xrmm.com/wan-2-7",
+            "domain": "www.xrmm.com"
+          },
+          {
+            "label": "Best Pika Alternative in 2026: HighReach vs Pika | HighReach",
+            "url": "https://highreach.ai/alternatives/pika-ai-alternative",
+            "domain": "highreach.ai"
+          },
+          {
+            "label": "LeadEnforce | Why Your Visual Hierarchy Determines Facebook Ad Click-Through Rates",
+            "url": "https://leadenforce.com/blog/why-your-visual-hierarchy-determines-facebook-ad-click-through-rates",
+            "domain": "leadenforce.com"
+          },
+          {
+            "label": "How to choose an ad creative testing agency (and brief it well) | Adrio Blog",
+            "url": "https://adrio.ai/blog/ad-creative-testing-agency",
+            "domain": "adrio.ai"
+          },
+          {
+            "label": "Meta Ads Creative Testing | COREPPC",
+            "url": "https://coreppc.com/meta-ads/meta-ads-creative-testing-guide/",
+            "domain": "coreppc.com"
+          },
+          {
+            "label": "Facebook Ad Creative Testing Framework: Plan, Test & Decide",
+            "url": "https://dev.admanage.ai/blog/facebook-ad-creative-testing-framework",
+            "domain": "dev.admanage.ai"
+          },
+          {
+            "label": "Creative Strategy Study Guide | Oct 2023",
+            "url": "https://integrisdesign.com/wp-content/uploads/2024/12/Meta-Creative-Strategy-Study-Guide.pdf#page=71",
+            "domain": "integrisdesign.com"
+          },
+          {
+            "label": "The Literate Media Buyer: A Meta Ads Creative Testing Framework | Kettio",
+            "url": "https://kettio.com/blog/meta-ads-creative-testing-framework-literate-media-buyer",
+            "domain": "kettio.com"
+          },
+          {
+            "label": "Performance Creative Agency: What to Look For (2026)",
+            "url": "https://www.darkroomagency.com/observatory/performance-creative-agency-what-to-look-for-2026",
+            "domain": "www.darkroomagency.com"
+          },
+          {
+            "label": "Paid Social Agency Creative Testing: What to Demand | Nurdd",
+            "url": "https://www.nurdd.club/blogs/paid-social-agency-creative-testing",
+            "domain": "www.nurdd.club"
+          },
+          {
+            "label": "Meta Ads Creative Testing Framework for 2026 | The Scroll Labs",
+            "url": "https://www.thescrolllabs.com/post/meta-ads-creative-testing-in-2026-a-practical-framework-for-better-campaigns",
+            "domain": "www.thescrolllabs.com"
+          },
+          {
+            "label": "Demystifying Creative Diversification",
+            "url": "https://jv-id.facebook.com/business/news/demystifying-creative-diversification",
+            "domain": "jv-id.facebook.com"
+          },
+          {
+            "label": "[Video] Creating Diverse Meta Advertising Campaigns Lesson",
+            "url": "https://business.facebook.com/business/learn/video/ad-creative-diversity",
+            "domain": "business.facebook.com"
+          },
+          {
+            "label": "Three steps to optimize your performance with creative diversification",
+            "url": "https://hr-hr.facebook.com/business/news/three-steps-to-optimize-your-performance-with-creative-diversification",
+            "domain": "hr-hr.facebook.com"
+          },
+          {
+            "label": "Meta's Reels advertising creative guidelines",
+            "url": "https://sr-rs.facebook.com/business/ads/facebook-instagram-reels-ads",
+            "domain": "sr-rs.facebook.com"
+          },
+          {
+            "label": "What Is UGC Advertising? Complete 2026 Guide (Examples, Templates, Tools) | HighReach",
+            "url": "https://highreach.ai/blog/what-is-ugc-advertising-complete-2026-guide",
+            "domain": "highreach.ai"
+          },
+          {
+            "label": "16 Effective Ad Copy Examples (& Why They Work)",
+            "url": "https://www.semrush.com/blog/ad-copy-examples/",
+            "domain": "www.semrush.com"
+          },
+          {
+            "label": "Founder Personal Brand Video That Builds Trust | Voxel Micro Video Labs",
+            "url": "https://voxelmicrovideolabs.com/blog/founder-personal-brand-video-builds-trust/",
+            "domain": "voxelmicrovideolabs.com"
+          },
+          {
+            "label": "Instagram & Facebook Reels: Create Short Video Ads | Meta for Business",
+            "url": "https://business-auth.facebook.com/business/ads/facebook-instagram-reels-ads?locale=en_GB",
+            "domain": "business-auth.facebook.com"
+          },
+          {
+            "label": "Instagram & Facebook Reels: Create Short Video Ads | Meta for Business",
+            "url": "https://cb-iq.facebook.com/business/ads/facebook-instagram-reels-ads",
+            "domain": "cb-iq.facebook.com"
+          },
+          {
+            "label": "",
+            "url": "https://en-gb.facebook.com/business/ads/facebook-instagram-reels-ads?content_id=xoKtxtFQgNIqt63",
+            "domain": "en-gb.facebook.com"
+          },
+          {
+            "label": "[Video] Creating diverse Meta advertising campaigns lesson | Meta for Business",
+            "url": "https://en-gb.facebook.com/business/learn/video/ad-creative-diversity",
+            "domain": "en-gb.facebook.com"
+          },
+          {
+            "label": "How to Test Ad Creatives on Meta in 2026: A Creative Testing Framework | Skaler Blog",
+            "url": "https://skaler.app/blog/meta-creative-testing",
+            "domain": "skaler.app"
+          },
+          {
+            "label": "The state of creative optimization: 2025 edition",
+            "url": "https://www.appsflyer.com/resources/reports/creative-optimization-report-2025/",
+            "domain": "www.appsflyer.com"
+          },
+          {
+            "label": "2024 ILGA-Europe Meta Ads Guide",
+            "url": "https://www.ilga-europe.org/files/uploads/2024/11/2024-ILGA-Europe-Meta-Ads-Guide.pdf#page=24",
+            "domain": "www.ilga-europe.org"
+          },
+          {
+            "label": "Instagram & Facebook Reels: Create Short Video Ads | Meta for Business",
+            "url": "https://www.secure.facebook.com/business/ads/facebook-instagram-reels-ads",
+            "domain": "www.secure.facebook.com"
+          },
+          {
+            "label": "Unlock better performance by diversifying your ad creative - YouTube",
+            "url": "https://www.youtube.com/watch?v=NGIKjtQTcLM",
+            "domain": "www.youtube.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.youtube.com/watch?v=YWAsLLHIhZw",
+            "domain": "www.youtube.com"
+          },
+          {
+            "label": "Demystifying Creative Diversification",
+            "url": "https://bn-in.facebook.com/business/news/demystifying-creative-diversification",
+            "domain": "bn-in.facebook.com"
+          },
+          {
+            "label": "[Video] Creating Diverse Meta Advertising Campaigns Lesson",
+            "url": "https://secure.facebook.com/business/learn/video/ad-creative-diversity",
+            "domain": "secure.facebook.com"
+          },
+          {
+            "label": "Instagram & Facebook Reels: Create Short Video Ads",
+            "url": "https://business-auth.facebook.com/business/ads/facebook-instagram-reels-ads?content_id=xoKtxtFQgNIqt63",
+            "domain": "business-auth.facebook.com"
+          },
+          {
+            "label": "[Video] Facebook and Instagram Reels best practices lesson",
+            "url": "https://business.facebook.com/business/learn/video/reels-best-practices?locale=en_GB",
+            "domain": "business.facebook.com"
+          },
+          {
+            "label": "Meta Ads Creative Studio",
+            "url": "https://business-auth.facebook.com/business/tools/ads-creative-studio",
+            "domain": "business-auth.facebook.com"
+          },
+          {
+            "label": "Moodboard: o que é e como usá-lo para inovar nas empresas",
+            "url": "https://querobolsa.com.br/revista/moodboard-o-que-e",
+            "domain": "querobolsa.com.br"
+          },
+          {
+            "label": "TikTok commerce for brands",
+            "url": "https://cpglifeagency.com/",
+            "domain": "cpglifeagency.com"
+          },
+          {
+            "label": "Facebook Ad Creative Analysis Tool | Motion",
+            "url": "https://motionapp.com/solutions/facebook-ad-creative-analysis-tool",
+            "domain": "motionapp.com"
+          },
+          {
+            "label": "Pub dans les stories Instagram : la recette pour ne pas tomber dans l'oubli",
+            "url": "https://www.journaldunet.com/adtech/1492273-pub-dans-les-stories-instagram-la-recette-pour-ne-pas-tomber-dans-l-oubli/",
+            "domain": "www.journaldunet.com"
+          },
+          {
+            "label": "Crea annunci su Instagram efficaci e che convertono nel 2024 - Shopify Italia",
+            "url": "https://www.shopify.com/it/blog/annunci-su-instagram",
+            "domain": "www.shopify.com"
+          },
+          {
+            "label": "Facebook Ads Campaigns: High-Growth Ecommerce Account Set-Up",
+            "url": "https://commonthreadco.com/blogs/coachs-corner/facebook-ads-campaign",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "Single Image ads and single Video ads on Meta - Confect.io",
+            "url": "https://confect.io/blog/single-image-ads-and-single-video-ads-on-meta",
+            "domain": "confect.io"
+          },
+          {
+            "label": "Meta Enhances Partnership Ads with Creator Testimonials, Collection Ads, and New Hub — Lindsey Gamble",
+            "url": "https://www.lindseygamble.com/blog/meta-upgrades-partnership-ads-with-creator-testimonials-creator-content-in-collection-ads-and-a-new-partnership-ads-hub",
+            "domain": "www.lindseygamble.com"
+          },
+          {
+            "label": "Instagram Ads: How to Reach Shoppers & Drive Sales - Confect.io",
+            "url": "https://confect.io/ad-glossary/instagram-ads",
+            "domain": "confect.io"
+          },
+          {
+            "label": "UGC Ads for Social Media: Build a High-Selling Campaign Fast",
+            "url": "https://zeely.ai/blog/ugc-ads-for-social-media-from-zero-to-high-selling-ad-campaign-in-one-day/",
+            "domain": "zeely.ai"
+          },
+          {
+            "label": "Facebook Retargeting Ads in Ecommerce: Full Funnel + 25 Examples",
+            "url": "https://commonthreadco.com/blogs/coachs-corner/facebook-ads-retargeting",
+            "domain": "commonthreadco.com"
+          },
+          {
+            "label": "UGC Ads: How To Produce Ads That Convert Like Crazy",
+            "url": "https://ppc.io/blog/ugc-ads",
+            "domain": "ppc.io"
+          },
+          {
+            "label": "The Complete Guide to Carousel Ads on Facebook & Instagram - Confect.io",
+            "url": "https://confect.io/blog/carousel-ads-for-facebook-and-instagram",
+            "domain": "confect.io"
+          },
+          {
+            "label": "What Is Ephemeral Content Marketing (+Why You Need It in 2019)",
+            "url": "https://learn.g2.com/ephemeral-content-marketing",
+            "domain": "learn.g2.com"
+          },
+          {
+            "label": "Meta Launches Catalog Product Video to Boost Automation and AI-Driven Ad Performance",
+            "url": "https://web.swipeinsight.app/posts/meta-launches-catalog-product-video-to-boost-automation-and-ai-driven-ad-performance",
+            "domain": "web.swipeinsight.app"
+          },
+          {
+            "label": "How to Leverage Facebook and Instagram to Scale a 7-Figure Business",
+            "url": "https://blog.storeya.com/2018/05/leverage-facebook-and-instagram-to-scale-a-7-figure-business/",
+            "domain": "blog.storeya.com"
+          },
+          {
+            "label": "What to Look for in a Meta Ads Agency in 2026 | Adacted",
+            "url": "https://adacted.com/blog/what-to-look-for-in-a-meta-ads-agency",
+            "domain": "adacted.com"
+          },
+          {
+            "label": "[Video] Creating diverse Meta advertising campaigns lesson | Meta for Business",
+            "url": "https://en-gb.facebook.com/business/learn/video/ad-creative-diversity",
+            "domain": "en-gb.facebook.com"
+          },
+          {
+            "label": "",
+            "url": "https://en-gb.facebook.com/business/tools/ads-creative-studio?locale=en_GB",
+            "domain": "en-gb.facebook.com"
+          },
+          {
+            "label": "Performance Spotlight: How Agencies Are Testing for Incrementality | Meta for Business",
+            "url": "https://lv-lv.facebook.com/business/news/agencies-testing-incrementality",
+            "domain": "lv-lv.facebook.com"
+          },
+          {
+            "label": "How to Evaluate a Meta Ads Agency: 10 Buyer Questions - Opascope",
+            "url": "https://opascope.com/insights/meta-ads-agency/",
+            "domain": "opascope.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.appsflyer.com/resources/reports/creative-optimization-report-2025/",
+            "domain": "www.appsflyer.com"
+          },
+          {
+            "label": "The state of creative optimization: 2025 edition",
+            "url": "https://www.appsflyer.com/resources/reports/creative-optimization-report-2025/?p=477257&post_type=resource",
+            "domain": "www.appsflyer.com"
+          },
+          {
+            "label": "Performance Creative Agency for Meta Ads: How to Choose | Spark UGC",
+            "url": "https://www.sparkugc.com/resources/performance-creative-agency-meta-ads",
+            "domain": "www.sparkugc.com"
+          },
+          {
+            "label": "Unlock better performance by diversifying your ad creative - YouTube",
+            "url": "https://www.youtube.com/watch?v=NGIKjtQTcLM",
+            "domain": "www.youtube.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.youtube.com/watch?v=YWAsLLHIhZw",
+            "domain": "www.youtube.com"
+          }
+        ],
+        "sampleAnswer": "Choosing a performance creative agency for Meta (Facebook and Instagram) campaigns is less about finding the agency with the best-looking ads and more about finding a partner that can consistently turn creative testing into profitable customer acquisition.\n\nThe best agency should understand three things:\n\nCreative strategy: What messages, angles, hooks and formats will persuade your target customers?\n\nCreative production: Can they produce enough high-quality variations to keep testing?\n\nPerformance optimization: Can they interpret Meta campaign data and turn it into better creative?\n\nHere's how I'd approach selecting one.\n\n1. Look for these 7 qualities\n\nWhat to evaluate\n\nWhat good looks like\n\nMeta expertise\n\nDeep experience with Facebook and Instagram advertising\n\nCreative strategy\n\nResearch-driven concepts, not just attractive visuals\n\nTesting methodology\n\nStructured testing of hooks, angles, formats and offers\n\nProduction capacity\n\nConsistent delivery of new creative every week\n\nPerformance orientation\n\nUnderstands CPA, CAC, ROAS, MER and contribution margin\n\nData analysis\n\nCan explain why creatives win or lose\n\nCommercial thinking\n\nConnects creative decisions to revenue and profitability\n\nMy biggest recommendation: Prioritize agencies that combine creative strategy with performance analysis. A production studio that simply delivers 20 videos per month isn't necessarily a performance creative agency.\n\n2. Evaluate their creative testing process\n\nThis is probably the most important part of your selection.\n\nAsk an agency to explain its process from initial research through to scaling winning creatives.\n\nWhat a strong performance creative process looks like\n\nResearch\n\nAnalyze customer reviews, competitor ads, customer objections, motivations and buying triggers.\n\nCreative strategy\n\nDevelop messaging angles, hooks, concepts and creative hypotheses.\n\nProduction\n\nProduce UGC, founder-led videos, demonstrations, testimonials, static ads and other formats.\n\nTesting\n\nTest creative concepts systematically rather than changing multiple variables randomly.\n\nAnalysis\n\nEvaluate performance using metrics such as CTR, thumb-stop rate, CPC, CPA and conversion rate.\n\nIteration\n\n"
+      },
+      {
+        "question": "What is the best boutique digital media agency for paid ads, short-form video, and conversion web design?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [
+          "More Clix Media",
+          "203 Media Group",
+          "Big Swell",
+          "All Points Agency",
+          "Brandmark Studios",
+          "Whisenhunt Media",
+          "G Media",
+          "M2 Media & Marketing",
+          "Notice U Marketing",
+          "Strive Enterprise",
+          "LANDE Marketing",
+          "Emerald Creative Content",
+          "The Media Captain",
+          "898 Marketing",
+          "ForeFront Web"
+        ],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "Video Production, Creative & Digital Marketing",
+            "url": "https://moreclixmedia.com/",
+            "domain": "moreclixmedia.com"
+          },
+          {
+            "label": "moreclixmedia.com",
+            "url": "https://moreclixmedia.com",
+            "domain": "moreclixmedia.com"
+          },
+          {
+            "label": "203mediagroup.com",
+            "url": "https://203mediagroup.com",
+            "domain": "203mediagroup.com"
+          },
+          {
+            "label": "bigswellmedia.com",
+            "url": "https://bigswellmedia.com",
+            "domain": "bigswellmedia.com"
+          },
+          {
+            "label": "allpoints.social",
+            "url": "https://allpoints.social",
+            "domain": "allpoints.social"
+          },
+          {
+            "label": "brandmarkstudios.com",
+            "url": "https://www.brandmarkstudios.com",
+            "domain": "www.brandmarkstudios.com"
+          },
+          {
+            "label": "Factory Underground | Affordable Cyc Wall located In Fairfield County/NYC Region, Norwalk, CT | Off-Site | Peerspace",
+            "url": "https://www.peerspace.com/ca/pages/listings/692decb7b1171ff50bb6c626",
+            "domain": "www.peerspace.com"
+          },
+          {
+            "label": "",
+            "url": "https://203mg.com/",
+            "domain": "203mg.com"
+          },
+          {
+            "label": "Social Media Agency Results-Driven Strategies",
+            "url": "https://www.legendphotoandfilm.com/social-media-agency-ct",
+            "domain": "www.legendphotoandfilm.com"
+          },
+          {
+            "label": "",
+            "url": "http://www.bigswellmedia.com/",
+            "domain": "www.bigswellmedia.com"
+          },
+          {
+            "label": "",
+            "url": "https://allpoints.agency/",
+            "domain": "allpoints.agency"
+          },
+          {
+            "label": "To Think Outside The Box, This Ad Agency Leader Built His Own In-House Filmmaking Studio",
+            "url": "https://www.forbes.com/sites/shanesnow/2022/09/12/to-think-outside-the-box-this-ad-agency-leader-built-his-own-in-house-filmmaking-studio/",
+            "domain": "www.forbes.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.brandmarkstudios.com/",
+            "domain": "www.brandmarkstudios.com"
+          },
+          {
+            "label": "Page not found - B Lab Global",
+            "url": "https://www.bcorporation.net/find-a-b-corp/company/white-marble-consulting/",
+            "domain": "www.bcorporation.net"
+          },
+          {
+            "label": "Logo Design: Unveiling the Art of Crafting Effective Logos",
+            "url": "https://www.absolute-design.co.uk/blogs/advice-hub/logo-design-unveiling-the-art-of-crafting-effective-logos",
+            "domain": "www.absolute-design.co.uk"
+          },
+          {
+            "label": "Whisenhunt Media",
+            "url": "https://whismedia.com/",
+            "domain": "whismedia.com"
+          },
+          {
+            "label": "",
+            "url": "https://clutch.co/agencies/digital-marketing/las-vegas",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "Top Digital Marketing Agencies in Las Vegas - Dec 2026 Rankings | Clutch.co",
+            "url": "https://clutch.co/agencies/digital-marketing/las-vegas%23chart-label-carousel-476669",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "",
+            "url": "https://clutch.co/agencies/digital-strategy/las-vegas",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "",
+            "url": "https://clutch.co/agencies/las-vegas",
+            "domain": "clutch.co"
+          },
+          {
+            "label": "Crown Digital Marketing Agency | SEO, PPC and Web Design",
+            "url": "https://crownmarketinginc.com/",
+            "domain": "crownmarketinginc.com"
+          },
+          {
+            "label": "Top PPC Agencies in Las Vegas - Oct 2026 Rankings | Clutch.co",
+            "url": "https://staging.clutch.co/agencies/ppc/las-vegas",
+            "domain": "staging.clutch.co"
+          },
+          {
+            "label": "Top Las Vegas Advertising Agencies | 2026",
+            "url": "https://www.designrush.com/agency/ad-agencies/nevada/las-vegas",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.designrush.com/agency/digital-agencies/nevada/las-vegas",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.designrush.com/agency/paid-media-pay-per-click/nevada/las-vegas",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "20 Best Las Vegas, NV Digital Marketing Agencies | Expertise.com",
+            "url": "https://www.expertise.com/business/digital-marketing-agencies/nevada/las-vegas",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.expertise.com/business/ppc-agencies/nevada/las-vegas",
+            "domain": "www.expertise.com"
+          },
+          {
+            "label": "Visit website",
+            "url": "https://www.lademarketing.com/",
+            "domain": "www.lademarketing.com"
+          },
+          {
+            "label": "Visit website",
+            "url": "https://emeraldcreativecontent.com/",
+            "domain": "emeraldcreativecontent.com"
+          },
+          {
+            "label": "Visit website",
+            "url": "https://www.forefrontweb.com/",
+            "domain": "www.forefrontweb.com"
+          },
+          {
+            "label": "The Media Captain",
+            "url": "https://www.themediacaptain.com/",
+            "domain": "www.themediacaptain.com"
+          },
+          {
+            "label": "898 Marketing",
+            "url": "https://www.898marketing.com/",
+            "domain": "www.898marketing.com"
+          }
+        ],
+        "sampleAnswer": "If I were choosing a boutique digital media agency based on your three priorities—paid advertising, short-form video production, and conversion-focused web design—my first choice would be More Clix Media in Connecticut.\n\nHowever, there are a few agencies worth comparing before making a decision.\n\nMy top 5 picks\n\nMy first choice\n\n1. More Clix Media\n\nBridgeport, CT\n\nPaid Meta advertising\n\nReels and short-form video production\n\nCommercials and creative campaigns\n\nWebsite design and landing pages\n\nWhy: Particularly strong combination of in-house video production and paid media. Its model connects creative performance with advertising results.\n\nWebsite: moreclixmedia.com\n\n2. 203 Media Group\n\nNorwalk, CT\n\nGoogle and paid social advertising\n\nTikTok and Instagram short-form video\n\nWebsite design\n\nPerformance marketing and analytics\n\nWhy: One of the more complete matches for all three services under one roof.\n\nWebsite: 203mediagroup.com\n\n3. Big Swell\n\nTrumbull, CT\n\nGoogle Ads\n\nProfessional video production\n\nSocial media content\n\nWebsite design\n\nWhy: Boutique agency approach with creative production and digital marketing capabilities.\n\nWebsite: bigswellmedia.com\n\n4. All Points Agency\n\nWestport, CT\n\nPaid media\n\nSocial media strategy\n\nContent marketing\n\nPerformance-driven campaigns\n\nWhy: Worth considering if paid advertising and creative strategy are your biggest priorities.\n\nWebsite: allpoints.social\n\n5. Brandmark Studios\n\nRidgefield, CT\n\nPaid social advertising\n\nPhotography and video\n\nBranding and creative\n\nWeb development\n\nWhy: Good option for a smaller, creative-led agency that can support both brand development and digital marketing.\n\nWebsite: brandmarkstudios.com\n\nWhere I'd start\n\nBest overall match\n\nMore Clix Media is my starting recommendation because it explicitly combines video production, paid advertising, and website/landing-page development. It also publishes examples of campaigns connecting creative, media buying, and lead generation.\n\nOne question that would help me narrow this down\n\nAre you looking for an agency to:\n\nA. Grow an existing business through Meta/Facebook/Instagram ads, Reels, and a high-converting website.\n\nB. Build a personal brand or business "
+      },
+      {
+        "question": "How much does a paid social creative and media buying agency typically cost?",
+        "runsCompleted": 3,
+        "brandNamedInRuns": 0,
+        "siteCitedInRuns": 0,
+        "entities": [],
+        "searchQueries": [],
+        "sources": [
+          {
+            "label": "Best Paid Social Agencies in 2026: Procurement-Ready Picks",
+            "url": "https://inbeat.agency/blog/best-paid-social-agencies",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Paid Social Manager Cost and Agency Fees",
+            "url": "https://www.growthpair.com/guides/cost-to-hire-a-paid-social-marketer",
+            "domain": "www.growthpair.com"
+          },
+          {
+            "label": "Marketing Agency Costs: What to Expect by Service Type",
+            "url": "https://www.stackmatix.com/blog/marketing-agency-cost-comparison",
+            "domain": "www.stackmatix.com"
+          },
+          {
+            "label": "Pricing strategies",
+            "url": "https://assets.ctfassets.net/7742r3inrzuj/3YMdXqKVWFBfB07nz8Kuqe/7484f65db6b2eb1e4aa3d5cc920e6040/Back_on_Track-2021_Digital_Marketing_Agency_Outlook.pdf#page=39",
+            "domain": "assets.ctfassets.net"
+          },
+          {
+            "label": "How Much Does an Ad Agency Cost in 2026? Retainers, Rates, and Fees | Lapis",
+            "url": "https://landing.trylapis.com/resources/how-much-does-an-ad-agency-cost-2026",
+            "domain": "landing.trylapis.com"
+          },
+          {
+            "label": "The virtualisation of the influencer economy: Development of a conceptual model | Electronic Markets | Springer Nature Link",
+            "url": "https://link.springer.com/article/10.1007/s12525-025-00857-w",
+            "domain": "link.springer.com"
+          },
+          {
+            "label": "Marketing Agency Fees 2026: Retainers, Percent of Spend and Project Rates",
+            "url": "https://lowob.com/research/marketing-agency-fees-2026/",
+            "domain": "lowob.com"
+          },
+          {
+            "label": "Social Media Agency Pricing: What It Costs in 2026 | Lumiflo",
+            "url": "https://lumiflo.io/guides/social-media-agency-cost/",
+            "domain": "lumiflo.io"
+          },
+          {
+            "label": "Marketing Agency Pricing Benchmarks 2026: 13 Prices",
+            "url": "https://thebrandcaptain.com/data/marketing-agency-pricing-benchmarks/",
+            "domain": "thebrandcaptain.com"
+          },
+          {
+            "label": "",
+            "url": "https://thebrandcaptain.com/guides/dtc-marketing-agency-cost/",
+            "domain": "thebrandcaptain.com"
+          },
+          {
+            "label": "How Much Does an Ad Agency Cost in 2026? Retainers, Rates, and Fees | Lapis",
+            "url": "https://trylapis.com/resources/how-much-does-an-ad-agency-cost-2026",
+            "domain": "trylapis.com"
+          },
+          {
+            "label": "How to Choose a Paid Media Agency: 8 Questions and Costs | 5WPR",
+            "url": "https://www.5wpr.com/new/choose-paid-media-agency/",
+            "domain": "www.5wpr.com"
+          },
+          {
+            "label": "How much a marketing agency costs, the pricing models agencies use and what drives the fee | CMO Tribune",
+            "url": "https://www.cmotribune.com/guides/marketing-agency-pricing",
+            "domain": "www.cmotribune.com"
+          },
+          {
+            "label": "DeepClick Inventor of ReflowLink | Paid Social Marketing Agency: How to Choose & What to Expect (2026)",
+            "url": "https://www.deepclick.com/resources/blog/paid-social-marketing-agency-guide/",
+            "domain": "www.deepclick.com"
+          },
+          {
+            "label": "Advertising Agency Pricing Guide",
+            "url": "https://www.designrush.com/agency/ad-agencies/pricing",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "How Much Does an Ad Agency Cost in 2026? | Hypesonic",
+            "url": "https://www.hypesonic.com/costs/how-much-does-an-ad-agency-cost",
+            "domain": "www.hypesonic.com"
+          },
+          {
+            "label": "Paid Social Media Agency USA: Costs & What to | iGrowix",
+            "url": "https://www.igrowix.com/blog/paid-social-agency-usa",
+            "domain": "www.igrowix.com"
+          },
+          {
+            "label": "Digital Advertising Services Pricing & Cost Guide 2026 | Searcia | Searcia",
+            "url": "https://www.searcia.com/advertising/pricing",
+            "domain": "www.searcia.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.stackmatix.com/blog/paid-media-agency-pricing",
+            "domain": "www.stackmatix.com"
+          },
+          {
+            "label": "B2B Paid Media Cost Per Month in 2026",
+            "url": "https://www.tofuads.com/blog/b2b-paid-media-cost-per-month",
+            "domain": "www.tofuads.com"
+          },
+          {
+            "label": "Best Paid Social Agencies in 2026: Procurement-Ready Picks",
+            "url": "https://inbeat.agency/blog/best-paid-social-agencies",
+            "domain": "inbeat.agency"
+          },
+          {
+            "label": "Digital Advertising Services Pricing & Cost Guide 2026 | Searcia",
+            "url": "https://www.searcia.com/advertising/pricing",
+            "domain": "www.searcia.com"
+          },
+          {
+            "label": "Paid Social Manager Cost and Agency Fees",
+            "url": "https://www.growthpair.com/guides/cost-to-hire-a-paid-social-marketer",
+            "domain": "www.growthpair.com"
+          },
+          {
+            "label": "Media Buying Agency Pricing Guide",
+            "url": "https://www.designrush.com/agency/media-buying-agencies/pricing",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Paid Media Agency Pricing: Fee Models and What to Expect",
+            "url": "https://www.stackmatix.com/blog/paid-media-agency-pricing",
+            "domain": "www.stackmatix.com"
+          },
+          {
+            "label": "Pricing strategies",
+            "url": "https://assets.ctfassets.net/7742r3inrzuj/3YMdXqKVWFBfB07nz8Kuqe/7484f65db6b2eb1e4aa3d5cc920e6040/Back_on_Track-2021_Digital_Marketing_Agency_Outlook.pdf#page=39",
+            "domain": "assets.ctfassets.net"
+          },
+          {
+            "label": "How Much Does a Marketing Agency Charge? 2026 Rate Data",
+            "url": "https://christopholivierconsulting.com/how-much-does-a-marketing-agency-charge/",
+            "domain": "christopholivierconsulting.com"
+          },
+          {
+            "label": "Media Buying Agency: Compare Verified Firms | FindAgency HQ",
+            "url": "https://findagencyhq.com/media-buying-agency/",
+            "domain": "findagencyhq.com"
+          },
+          {
+            "label": "Social Media Agency Pricing: What It Costs in 2026 | Lumiflo",
+            "url": "https://lumiflo.io/guides/social-media-agency-cost/",
+            "domain": "lumiflo.io"
+          },
+          {
+            "label": "Marketing Agency Pricing Benchmarks 2026: 13 Prices",
+            "url": "https://thebrandcaptain.com/data/marketing-agency-pricing-benchmarks/",
+            "domain": "thebrandcaptain.com"
+          },
+          {
+            "label": "How Much Does an Ad Agency Cost in 2026? Retainers, Rates, and Fees | Lapis",
+            "url": "https://trylapis.com/resources/how-much-does-an-ad-agency-cost-2026",
+            "domain": "trylapis.com"
+          },
+          {
+            "label": "DeepClick Inventor of ReflowLink | Paid Social Marketing Agency: How to Choose & What to Expect (2026)",
+            "url": "https://www.deepclick.com/resources/blog/paid-social-marketing-agency-guide/",
+            "domain": "www.deepclick.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.designrush.com/agency/ad-agencies/pricing",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "",
+            "url": "https://www.designrush.com/agency/media-buying-agencies/us",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "How Much Does an Ad Agency Cost in 2026? | Hypesonic",
+            "url": "https://www.hypesonic.com/costs/how-much-does-an-ad-agency-cost",
+            "domain": "www.hypesonic.com"
+          },
+          {
+            "label": "Paid Social Media Agency USA: Costs & What to | iGrowix",
+            "url": "https://www.igrowix.com/blog/paid-social-agency-usa",
+            "domain": "www.igrowix.com"
+          },
+          {
+            "label": "<visual_element id=\"e1\">",
+            "url": "https://www.miamiandbeaches.com/getmedia/3818cd4a-6ea7-4be1-af0f-d4492c429dbd/PR-and-Social-Media-GMCVB-RFP-Q-A-7-29-24.pdf#page=1",
+            "domain": "www.miamiandbeaches.com"
+          },
+          {
+            "label": "B2B Paid Media Cost Per Month in 2026",
+            "url": "https://www.tofuads.com/blog/b2b-paid-media-cost-per-month",
+            "domain": "www.tofuads.com"
+          },
+          {
+            "label": "Media Buying Agency Pricing Guide",
+            "url": "https://www.designrush.com/agency/media-buying-agencies/pricing",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Paid Media Agency Pricing: Fee Models and What to Expect",
+            "url": "https://www.stackmatix.com/blog/paid-media-agency-pricing",
+            "domain": "www.stackmatix.com"
+          },
+          {
+            "label": "Social Media Agency Pricing: What It Costs in 2026",
+            "url": "https://lumiflo.io/guides/social-media-agency-cost/",
+            "domain": "lumiflo.io"
+          },
+          {
+            "label": "Pricing strategies",
+            "url": "https://assets.ctfassets.net/7742r3inrzuj/3YMdXqKVWFBfB07nz8Kuqe/7484f65db6b2eb1e4aa3d5cc920e6040/Back_on_Track-2021_Digital_Marketing_Agency_Outlook.pdf#page=39",
+            "domain": "assets.ctfassets.net"
+          },
+          {
+            "label": "How Much Do Social Media Marketing Agencies Charge in 2026?",
+            "url": "https://pilotdeck.co/blog/social-media-marketing-agency-pricing",
+            "domain": "pilotdeck.co"
+          },
+          {
+            "label": "",
+            "url": "https://www.designrush.com/agency/ad-agencies/pricing",
+            "domain": "www.designrush.com"
+          },
+          {
+            "label": "Social Media Agency Pricing: What to Expect in 2026",
+            "url": "https://www.stackmatix.com/blog/social-media-agency-pricing-models",
+            "domain": "www.stackmatix.com"
+          }
+        ],
+        "sampleAnswer": "A paid social creative and media buying agency typically costs anywhere from $3,000 to $15,000+ per month, depending on the amount of creative production, ad spend, number of platforms, and level of strategic involvement.\n\nIf you're hiring an agency to handle both ad creative production (UGC, video ads, static ads) and media buying (Meta, TikTok, etc.), expect to pay more than you would for media buying alone.\n\nHere are the typical market ranges in USD.\n\n1. Typical monthly agency pricing\n\nAgency service\n\nTypical monthly cost\n\nMedia buying only\n\n$1,500–$4,000\n\nCreative production only\n\n$2,000–$6,000\n\nCreative + media buying\n\n$3,000–$8,000\n\nFull-service performance agency\n\n$8,000–$15,000+\n\nPremium growth agency\n\n$15,000–$30,000+\n\nThese are indicative market ranges, not fixed industry rates.\n\n2. What you should get at each price point\n\nMonthly fee\n\nWhat I'd expect\n\n$3k–$5k\n\n1 platform, basic strategy, 4–8 creatives/month, campaign management\n\n$5k–$8k\n\n1–2 platforms, 8–15 creatives/month, ongoing testing and optimization\n\n$8k–$12k\n\nDedicated team, 15–25 creatives/month, UGC coordination, advanced testing\n\n$12k–$20k+\n\nHigh-volume creative testing, multiple platforms, advanced performance strategy and reporting\n\nCreative quantities are suggested benchmarks for evaluating proposals, not guaranteed industry standards.\n\n3. How agencies typically structure their fees\n\nThere are three common models:\n\nFlat monthly retainer: $3,000–$10,000/month regardless of ad spend.\n\nPercentage of ad spend: Typically 10–20% of monthly advertising spend.\n\nHybrid: A base retainer plus a percentage of ad spend.\n\nSources:\n\n4. Don't forget the advertising budget\n\nThe agency fee is usually separate from the actual money spent on Meta, TikTok, or other advertising platforms.\n\nFor example:\n\nExample: A brand spending $20,000/month on paid social\n\nMedia spend\n\n$20,000\n\nAgency fee\n\n$6,000\n\nTotal monthly investment\n\n$26,000\n\nAssumes creative production and media buying are included in the agency fee, with no additional production costs.\n\n5. What I would consider a fair price\n\nFor a brand looking for a genuine performance partner that handles both creative and media buying:\n\n$4,000–$5,000/month: Fair "
+      }
+    ],
+    "topCitedPages": [
+      {
+        "url": "https://www.flighted.co/",
+        "domain": "www.flighted.co",
+        "label": "Flighted",
+        "count": 3
+      },
+      {
+        "url": "https://www.darkroomagency.com/",
+        "domain": "www.darkroomagency.com",
+        "label": "Darkroom",
+        "count": 3
+      },
+      {
+        "url": "https://commonthreadco.com/",
+        "domain": "commonthreadco.com",
+        "label": "Common Thread Collective",
+        "count": 3
+      },
+      {
+        "url": "https://fifthdimension.agency/transmissions/best-creative-strategy-agencies/",
+        "domain": "fifthdimension.agency",
+        "label": "Best DTC Creative Strategy Agencies (2026)",
+        "count": 3
+      },
+      {
+        "url": "https://reverbico.com/blog/top-meta-ads-creative-agencies-in-2027/",
+        "domain": "reverbico.com",
+        "label": "Top Meta Ads Creative Agencies In 2027",
+        "count": 3
+      },
+      {
+        "url": "https://inbeat.agency/ugc-agency",
+        "domain": "inbeat.agency",
+        "label": "Performance UGC Agency for Meta & TikTok Ads | inBeat Agency",
+        "count": 3
+      },
+      {
+        "url": "https://www.designrush.com/agency/profile/flighted",
+        "domain": "www.designrush.com",
+        "label": "Flighted Reviews | View Portfolios | DesignRush",
+        "count": 3
+      },
+      {
+        "url": "https://www.flighted.co/blog/best-meta-ads-agency-for-dtc-brands",
+        "domain": "www.flighted.co",
+        "label": "Best Meta & Facebook Ads Agencies for DTC & Ecommerce (2026) - Flighted",
+        "count": 3
+      },
+      {
+        "url": "https://www.olympiajournal.com/news/story/614947/best-dtc-performance-creative-agencies-in-2026-yall-leads-on-creative-diversity-built-for-meta-and-tiktok-algorithms.html",
+        "domain": "www.olympiajournal.com",
+        "label": "Best DTC Performance Creative Agencies in 2026: Y’all Leads on Creative Diversity Built for Meta and TikTok Algorithms – Olympia Journal",
+        "count": 3
+      },
+      {
+        "url": "https://growthr.com/performance-marketing/",
+        "domain": "growthr.com",
+        "label": "Performance Marketing & Paid Media Agency",
+        "count": 3
+      },
+      {
+        "url": "https://workwithwaypoint.com/services/paid-advertising-and-landing-pages",
+        "domain": "workwithwaypoint.com",
+        "label": "workwithwaypoint.com",
+        "count": 3
+      },
+      {
+        "url": "https://assets.ctfassets.net/7742r3inrzuj/3YMdXqKVWFBfB07nz8Kuqe/7484f65db6b2eb1e4aa3d5cc920e6040/Back_on_Track-2021_Digital_Marketing_Agency_Outlook.pdf#page=39",
+        "domain": "assets.ctfassets.net",
+        "label": "Pricing strategies",
+        "count": 3
+      }
+    ],
+    "brandChecks": [
+      {
+        "run": 1,
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "text": "DistroPixel ( distropixel.com ) is a founder-led digital marketing and creative production agency that helps businesses connect their marketing activities into one coordinated growth system.\n\nRather than functioning as just an SEO agency, advertising agency, or web design studio, DistroPixel brings several disciplines together: strategy, creative production, paid advertising, content, websites, social distribution, and analytics.\n\nIts central idea is simple: marketing channels should work together to generate measurable business growth.\n\nWhat does DistroPixel actually do?\n\nThe business offers six main areas of service:\n\nService\n\nWhat it does\n\nCreative production\n\nGraphic design, advertising assets, short-form video and motion graphics\n\nPaid advertising\n\nGoogle Ads, Microsoft Ads, Meta and paid social campaigns\n\nWebsites\n\nWebsite development, landing pages and conversion optimization\n\nContent marketing\n\nArticles, guides, email content and editorial strategy\n\nSocial distribution\n\nSocial media strategy, publishing and content repurposing\n\nAnalytics\n\nGA4, conversion tracking, attribution and performance reporting\n\nIt also offers fractional growth support, meaning businesses can access senior marketing strategy and execution without hiring an entire internal marketing department.\n\nWho is DistroPixel for?\n\nThe website identifies four particularly relevant audiences.\n\n1. Founders and entrepreneurs\n\nPeople building companies who need marketing direction, creative execution, advertising, and a stronger online presence without managing multiple agencies.\n\n2. Growing service businesses\n\nConsultants, agencies, professional service providers, and other businesses that need more qualified leads and better conversion rates.\n\n3. Digital products and technology companies\n\nCompanies that need coordinated product marketing, landing pages, advertising creative, content, and measurable customer acquisition.\n\n4. Small marketing teams\n\nExisting teams that need additional strategic leadership, production capacity, specialist coordination, or help connecting disconnected marketing channels.\n\nHow is DistroPixel different from a traditional agency?\n\nOne of its most interesting positioning",
+        "sources": [
+          {
+            "label": "distropixel.com",
+            "url": "https://distropixel.com/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "Digital Media Services",
+            "url": "https://distropixel.com/services/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "Creative & Digital Media Case Studies",
+            "url": "https://distropixel.com/work/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "distropixel.com Reviews | check if site is scam or legit",
+            "url": "https://www.scamadviser.com/check-website/distropixel.com",
+            "domain": "www.scamadviser.com"
+          },
+          {
+            "label": "AI ad creative platform for DTC eCommerce brands | adza ai",
+            "url": "https://adza.ai/",
+            "domain": "adza.ai"
+          },
+          {
+            "label": "Transform Your Online Presence | UI kit for Figma 🚀 by The UI studio on Dribbble",
+            "url": "https://dribbble.com/shots/21408564-Transform-Your-Online-Presence-UI-kit-for-Figma",
+            "domain": "dribbble.com"
+          },
+          {
+            "label": "Claymorphism UI Trend Shaping Modern Web Design",
+            "url": "https://edesignify.com/blogs/claymorphism-in-ui-design-the-3d-trend-transforming-modern-web-interfaces",
+            "domain": "edesignify.com"
+          },
+          {
+            "label": "Aesthetic and Expressive Website Design Examples | Medium",
+            "url": "https://medium.com/%40theymakedesign/best-web-design-inspiration-marketing-websites-170-d878df2e8dd1",
+            "domain": "medium.com"
+          },
+          {
+            "label": "When Google AI Bids Your Pakistani Ads, Creative Is Your Only Lever",
+            "url": "https://weproms.com/blog/ad-creative-only-lever-pakistani-performance-max/",
+            "domain": "weproms.com"
+          },
+          {
+            "label": "Social Media Paid Ads mymuesli :: Behance",
+            "url": "https://www.behance.net/gallery/153700541/Social-Media-Paid-Ads-mymuesli",
+            "domain": "www.behance.net"
+          },
+          {
+            "label": "Business Development | Stellar Enterprise",
+            "url": "https://www.thestellarenterprise.com/business-development",
+            "domain": "www.thestellarenterprise.com"
+          },
+          {
+            "label": "Xenx Marketing: Magnetic Brand Experiences Through Digital Marketing | XenX Marketing",
+            "url": "https://xenxmarketing.mv/",
+            "domain": "xenxmarketing.mv"
+          },
+          {
+            "label": "Craftix - Web Design & Development Agency Landing Page by MD Shihab on Dribbble",
+            "url": "https://dribbble.com/shots/26477745-Craftix-Web-Design-Development-Agency-Landing-Page",
+            "domain": "dribbble.com"
+          },
+          {
+            "label": "Social media design :: Behance",
+            "url": "https://www.behance.net/gallery/248708935/Social-media-design",
+            "domain": "www.behance.net"
+          },
+          {
+            "label": "Boosting Sales with a Multi-Platform Ad Spend Strategy",
+            "url": "https://www.sapbwconsulting.com/blog/inbound-marketing/multi-platform-ad-spend-strategy",
+            "domain": "www.sapbwconsulting.com"
+          },
+          {
+            "label": "- YouTube",
+            "url": "https://www.youtube.com/watch?v=RaITAxEdTDY",
+            "domain": "www.youtube.com"
+          },
+          {
+            "label": "Master the Digital Advertising Planning Process for Results",
+            "url": "https://www.adventureppc.com/blog/digital-advertising-planning-process-guide-en",
+            "domain": "www.adventureppc.com"
+          },
+          {
+            "label": "8 Different Types of Business Ownership",
+            "url": "https://lendza.com/blog/types-of-business-ownership",
+            "domain": "lendza.com"
+          },
+          {
+            "label": "Innovacta — Consulenza Aziendale Integrata",
+            "url": "https://www.innovacta.eu/",
+            "domain": "www.innovacta.eu"
+          },
+          {
+            "label": "DB Tech Solutions – AI-First FinTech Powering Global Digital Payments",
+            "url": "https://dbtech.ai/",
+            "domain": "dbtech.ai"
+          },
+          {
+            "label": "Di Fiore Creative — AI Video Ads + Performance Marketing",
+            "url": "https://www.difiorecreative.com/",
+            "domain": "www.difiorecreative.com"
+          },
+          {
+            "label": "",
+            "url": "https://distropixel.com",
+            "domain": "distropixel.com"
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "text": "DistroPixel (distropixel.com) is a founder-led digital marketing and creative production agency that helps businesses connect their marketing activities into one coordinated growth system.\n\nRather than focusing on just SEO, advertising, web design, or social media, DistroPixel brings those disciplines together to help businesses attract customers, generate leads, and measure results.\n\nWebsite: https://distropixel.com\n\nWhat does DistroPixel do?\n\nIts services cover six main areas:\n\nService\n\nWhat it provides\n\nGraphic and video creative\n\nAdvertising graphics, videos, campaign assets\n\nContent production\n\nArticles, guides, website copy, email content\n\nPaid advertising\n\nGoogle Ads, Microsoft Ads, Meta advertising\n\nWebsites and conversion\n\nWebsite development, landing pages, conversion improvements\n\nSocial distribution\n\nSocial strategy, content planning, publishing\n\nAnalytics and reporting\n\nGA4, tracking, dashboards, campaign measurement\n\nThe underlying philosophy is that these services should work together rather than operate as disconnected marketing activities.\n\nWho is DistroPixel for?\n\nAccording to its website, DistroPixel is particularly suited to four audiences.\n\n1. Small and growing businesses\n\nCompanies that need professional marketing capabilities but aren't ready to build a full internal marketing department.\n\n2. Founders and entrepreneurs\n\nBusiness owners who need help translating their products, services, and ideas into effective marketing campaigns.\n\n3. Digital product companies\n\nBusinesses that need creative production, advertising, landing pages, and measurable customer acquisition.\n\n4. Lean marketing teams\n\nExisting teams that need additional strategic expertise and hands-on production without hiring multiple specialists.\n\nHow does DistroPixel work?\n\nThe business offers three engagement models:\n\nFocused sprint: A defined project, such as a website refresh, advertising campaign, or analytics implementation.\n\nGrowth system build: Multiple marketing channels coordinated around a common business objective.\n\nEmbedded partner: Ongoing strategic and production support alongside an existing team.\n\nAn important distinction is that clients can start with a single ",
+        "sources": [
+          {
+            "label": "distropixel.com",
+            "url": "https://distropixel.com",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "DistroPixel | Creative Production, Paid Ads & Web Growth",
+            "url": "https://distropixel.com/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "Digital Media Services",
+            "url": "https://distropixel.com/services/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "DistroPixel | Pixel-Perfect Marketing. Real Results.",
+            "url": "https://www.linkedin.com/posts/zachba_distropixel-pixel-perfect-marketing-real-activity-7504655146052648960-MXc2",
+            "domain": "www.linkedin.com"
+          },
+          {
+            "label": "Distropixel.com",
+            "url": "https://gridinsoft.com/online-virus-scanner/url/distropixel-com",
+            "domain": "gridinsoft.com"
+          },
+          {
+            "label": "Creative & Digital Media Case Studies",
+            "url": "https://distropixel.com/work/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "distropixel.com Reviews | check if site is scam or legit",
+            "url": "https://www.scamadviser.com/check-website/distropixel.com",
+            "domain": "www.scamadviser.com"
+          },
+          {
+            "label": "BOO MyBusiness · Local SEO + Google Business Profile pymes",
+            "url": "https://www.boomatik.com/boo-mybusiness",
+            "domain": "www.boomatik.com"
+          },
+          {
+            "label": "Quick-service POS solutions | North",
+            "url": "https://www.north.com/industries/restaurant/quick-service",
+            "domain": "www.north.com"
+          },
+          {
+            "label": "Ratgeber & Tools für Start-ups | Startups.ch",
+            "url": "https://www.startups.ch/gruenden/ratgeber",
+            "domain": "www.startups.ch"
+          },
+          {
+            "label": "Develoop Software actualiza los 10 imprescindibles del desarrollo de apps modernas | tusencuestas.com 【2026】",
+            "url": "https://tusencuestas.com/develoop-software-actualiza-los-10-imprescindibles-del-desarrollo-de-apps-modernas/",
+            "domain": "tusencuestas.com"
+          },
+          {
+            "label": "Agencia de Marketing Industrial B2B | Zumo Marketing",
+            "url": "https://zumomarketing.com/agencia-marketing-industrial/",
+            "domain": "zumomarketing.com"
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "text": "DistroPixel (distropixel.com) is a founder-led digital marketing and creative production agency that helps businesses connect their marketing activities into one measurable growth system.\n\nIn simple terms, it helps businesses figure out what to say, create the marketing materials, get those materials in front of potential customers, and measure whether the effort generates business.\n\nWebsite: distropixel.com\n\nWhat does DistroPixel do?\n\nRather than specializing in just one marketing channel, DistroPixel combines six areas:\n\n1. Creative production\n\nGraphic design, advertising creative, short-form video, motion graphics, and campaign assets.\n\n2. Paid advertising\n\nGoogle Ads, Microsoft Ads, Meta advertising, campaign strategy, and optimization.\n\n3. Websites and conversion optimization\n\nWebsite development, landing pages, messaging improvements, technical SEO, and conversion tracking.\n\n4. Content and social media\n\nContent strategy, publishing systems, social distribution, and repurposing content across channels.\n\n5. Analytics and measurement\n\nGA4, Search Console, conversion tracking, attribution, and performance reporting.\n\n6. Fractional growth support\n\nSenior marketing strategy, prioritization, implementation, and coordination without hiring a full marketing department.\n\nWho is DistroPixel for?\n\nThe website identifies several particularly good customer profiles.\n\nGrowing service businesses: Companies that need more qualified leads and a stronger online presence.\n\nFounder-led companies: Business owners who need experienced marketing help but don't want to manage multiple agencies.\n\nDigital product companies: Businesses that need creative production, paid acquisition, and conversion-focused websites.\n\nSmall marketing teams: Teams that need additional strategic expertise and hands-on production capacity.\n\nBusinesses with disconnected marketing: Organizations running ads, social media, websites, and content independently without a cohesive strategy.\n\nHow is it different from a traditional digital marketing agency?\n\nThe central idea is integration.\n\nMany agencies sell individual services:\n\nOne company manages Google Ads.\n\nAnother creates social media content.\n\nAnother bu",
+        "sources": [
+          {
+            "label": "distropixel.com",
+            "url": "https://distropixel.com/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "Digital Media Services",
+            "url": "https://distropixel.com/services/",
+            "domain": "distropixel.com"
+          },
+          {
+            "label": "DistroPixel | Pixel-Perfect Marketing. Real Results.",
+            "url": "https://www.linkedin.com/posts/zachba_distropixel-pixel-perfect-marketing-real-activity-7504655146052648960-MXc2",
+            "domain": "www.linkedin.com"
+          },
+          {
+            "label": "Video Marketing Agency",
+            "url": "https://www.quickads.ai/video-marketing-agency",
+            "domain": "www.quickads.ai"
+          },
+          {
+            "label": "AI Max nelle campagne Google ADS Search: cosa fa davvero, cosa rischi di non sapere e come controllarlo",
+            "url": "https://www.studioseisei.it/post/ai-max-nelle-campagne-search-cosa-fa-davvero-cosa-rischi-di-non-sapere-e-come-controllarlo",
+            "domain": "www.studioseisei.it"
+          },
+          {
+            "label": "Social media | Young Post Club",
+            "url": "https://www.youngpostclub.com/yp/topics/social-media",
+            "domain": "www.youngpostclub.com"
+          },
+          {
+            "label": "Corporate Website Design Services",
+            "url": "https://designbub.com/corporate-websites-design",
+            "domain": "designbub.com"
+          },
+          {
+            "label": "Hizmetler | Ankara Dijital & Reklam Ajansı — CAZU Works",
+            "url": "https://www.cazuworks.com/hizmetler/",
+            "domain": "www.cazuworks.com"
+          },
+          {
+            "label": "Marketing Strategy Services | Merx Marketing Ltd London",
+            "url": "https://www.merxmarketing.co.uk/marketing-services/marketing-strategy",
+            "domain": "www.merxmarketing.co.uk"
+          }
+        ]
+      }
+    ]
+  }
+}

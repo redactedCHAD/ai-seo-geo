@@ -1,0 +1,984 @@
+{
+  "domain": "seolittleton.com",
+  "collectedAt": "2026-12-12T21:24:50.950Z",
+  "mozMetrics": [
+    {
+      "domain": "seolittleton.com",
+      "isSelf": true,
+      "da": 6,
+      "pa": 20,
+      "spamScore": -1,
+      "linkingRootDomains": 19,
+      "externalLinks": 176,
+      "nofollowLinks": 5,
+      "lastCrawled": "2026-11-18"
+    },
+    {
+      "domain": "eyetoad.com",
+      "isSelf": false,
+      "da": 18,
+      "pa": 47,
+      "spamScore": 7,
+      "linkingRootDomains": 1200,
+      "externalLinks": 12900,
+      "nofollowLinks": 8017,
+      "lastCrawled": "2026-12-03"
+    },
+    {
+      "domain": "befoundseo.com",
+      "isSelf": false,
+      "da": 11,
+      "pa": 47,
+      "spamScore": -1,
+      "linkingRootDomains": 1157,
+      "externalLinks": 2344,
+      "nofollowLinks": 46,
+      "lastCrawled": "2026-10-06"
+    },
+    {
+      "domain": "caseysseo.com",
+      "isSelf": false,
+      "da": 17,
+      "pa": 47,
+      "spamScore": 4,
+      "linkingRootDomains": 2186,
+      "externalLinks": 18846,
+      "nofollowLinks": 5185,
+      "lastCrawled": "2026-11-23"
+    },
+    {
+      "domain": "elevationmarketing.com",
+      "isSelf": false,
+      "da": 7,
+      "pa": 47,
+      "spamScore": 63,
+      "linkingRootDomains": 1110,
+      "externalLinks": 1185,
+      "nofollowLinks": 20,
+      "lastCrawled": "2026-10-08"
+    }
+  ],
+  "domainOverview": [
+    {
+      "domain": "seolittleton.com",
+      "isSelf": true,
+      "visibility": "N/A",
+      "estTraffic": 0,
+      "organicKeywords": 0,
+      "paidKeywords": 0,
+      "ads": "N/A"
+    },
+    {
+      "domain": "eyetoad.com",
+      "isSelf": false,
+      "visibility": 0.0027,
+      "estTraffic": 418,
+      "organicKeywords": 31,
+      "paidKeywords": 0,
+      "ads": 0
+    },
+    {
+      "domain": "befoundseo.com",
+      "isSelf": false,
+      "visibility": "N/A",
+      "estTraffic": 0,
+      "organicKeywords": 2,
+      "paidKeywords": 0,
+      "ads": "N/A"
+    },
+    {
+      "domain": "caseysseo.com",
+      "isSelf": false,
+      "visibility": 0.0081,
+      "estTraffic": 638,
+      "organicKeywords": 21,
+      "paidKeywords": 0,
+      "ads": 0
+    },
+    {
+      "domain": "elevationmarketing.com",
+      "isSelf": false,
+      "visibility": "N/A",
+      "estTraffic": 0,
+      "organicKeywords": 0,
+      "paidKeywords": 0,
+      "ads": "N/A"
+    }
+  ],
+  "backlinkSummary": [
+    {
+      "domain": "seolittleton.com",
+      "isSelf": true,
+      "srank": null,
+      "referringDomains": 3,
+      "totalBacklinks": 407,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 1
+    },
+    {
+      "domain": "eyetoad.com",
+      "isSelf": false,
+      "srank": null,
+      "referringDomains": 147,
+      "totalBacklinks": 3115,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 21
+    },
+    {
+      "domain": "befoundseo.com",
+      "isSelf": false,
+      "srank": null,
+      "referringDomains": 9,
+      "totalBacklinks": 60,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 8
+    },
+    {
+      "domain": "caseysseo.com",
+      "isSelf": false,
+      "srank": null,
+      "referringDomains": 12,
+      "totalBacklinks": 0,
+      "followLinks": null,
+      "nofollowLinks": null,
+      "subnets": 9
+    }
+  ],
+  "lighthouse": [
+    {
+      "device": "mobile",
+      "lighthouseVersion": "13.4.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "cwv": {
+        "lcp": {
+          "displayValue": "1.8 s",
+          "numericValue": 1757.7069999999999,
+          "score": 0.99
+        },
+        "cls": {
+          "displayValue": "0.008",
+          "numericValue": 0.007907645575345087,
+          "score": 1
+        },
+        "fcp": {
+          "displayValue": "1.2 s",
+          "numericValue": 1241.7069999999999,
+          "score": 0.99
+        },
+        "tbt": {
+          "displayValue": "90 ms",
+          "numericValue": 88.5,
+          "score": 0.99
+        },
+        "si": {
+          "displayValue": "1.6 s",
+          "numericValue": 1604.2522788075607,
+          "score": 1
+        },
+        "ttfb": {
+          "displayValue": "Root document took 160 ms",
+          "numericValue": 155,
+          "score": 1
+        }
+      },
+      "opportunities": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "displayValue": "",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "displayValue": "",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 57 KiB",
+          "score": 0
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 12 KiB",
+          "score": 50
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 2 KiB",
+          "score": 50
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "",
+          "score": 50
+        }
+      ]
+    },
+    {
+      "device": "desktop",
+      "lighthouseVersion": "13.4.0",
+      "scores": {
+        "performance": 91,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "cwv": {
+        "lcp": {
+          "displayValue": "0.5 s",
+          "numericValue": 474.9415,
+          "score": 1
+        },
+        "cls": {
+          "displayValue": "0.192",
+          "numericValue": 0.1923339205557015,
+          "score": 0.64
+        },
+        "fcp": {
+          "displayValue": "0.4 s",
+          "numericValue": 376.4415,
+          "score": 1
+        },
+        "tbt": {
+          "displayValue": "0 ms",
+          "numericValue": 4,
+          "score": 1
+        },
+        "si": {
+          "displayValue": "0.6 s",
+          "numericValue": 589.7082404414914,
+          "score": 1
+        },
+        "ttfb": {
+          "displayValue": "Root document took 120 ms",
+          "numericValue": 124,
+          "score": 1
+        }
+      },
+      "opportunities": [
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "displayValue": "2 layout shifts found",
+          "score": 0
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "displayValue": "",
+          "score": 0
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "displayValue": "",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 50 KiB",
+          "score": 0
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 13 KiB",
+          "score": 50
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 2 KiB",
+          "score": 50
+        }
+      ]
+    }
+  ],
+  "multiEngineAi": {
+    "gemini": [
+      {
+        "engine": "Google Gemini",
+        "prompt": "Who are the best local SEO companies in Littleton, Colorado for home service businesses?",
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": false,
+        "topDomains": [
+          "seolittletonco.com",
+          "www.firestarterseo.com",
+          "builtrightdigital.com"
+        ],
+        "excerpt": "The strongest local SEO agencies serving Littleton, Colorado home service businesses (HVAC, plumbing, roofing, remodeling, and landscaping) are Eye To Ad Media (SEO Littleton CO), Dominant Digital Agency, Firestarter SEO, and Built-Right Digital. Because Littleton spans multiple counties (Arapahoe, Jefferson, and Douglas) and distinct corridors like Downtown, Ken Caryl, and Columbine, the right choice depends on whether you need hyper-local neighborhood targeting, month-to-month flexibility, or full-scale multi-channel marketing.\n\nAgency\nLocation\nBest For\nKey Home Service Strengths\nEye To Ad Media (SEO Littleton CO)\nDenver / Littleton corridor\nHyper-local Littleton & South Metro targeting\nSpecializes in Littleton neighborhoods (Ken Caryl, Columbine, Roxborough), seasonal storm/hail pages, Google Business Profile optimization, and AI search visibility.\nDominant Digital Agency\nCentennial, "
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "How much does local SEO cost in Littleton and Denver, Colorado?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": true,
+        "topDomains": [
+          "kreaktive.design",
+          "seolittleton.com",
+          "codesynap.com",
+          "coloradowebimpressions.com",
+          "mountainairmarketing.com"
+        ],
+        "excerpt": "Local SEO in Littleton and the broader Denver metro area typically costs $500 to $3,500 per month for ongoing campaigns, with most small businesses paying between $1,000 and $2,500 per month.\n\nAgencies in the area generally do not charge a different base rate strictly for a \"Denver\" versus \"Littleton\" address. Instead, pricing scales based on how many suburbs or corridors you target and how competitive your industry is in the Front Range.\n\nMonthly Local SEO Pricing Tiers\n\nTier\nTypical Monthly Cost\nBest Fit\nWhat Is Usually Included\nStarter / Maintenance\n$400 – $950\nSingle storefront in Littleton or a low-competition niche\nGoogle Business Profile (GBP) optimization, local citation cleanup, basic on-page fixes, and monthly reporting.\nStandard Local Growth\n$950 – $2,000\nModerate competition (home services, auto repair, salons, clinics)\nEverything above, plus recurring blog/service content, t"
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "Which agency should I hire for Google Business Profile optimization in Littleton, CO?",
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": false,
+        "topDomains": [
+          "seolittletonco.com"
+        ],
+        "excerpt": "The best agency for your business depends on whether you want a one-time setup, an ongoing boutique specialist, or a full-service firm.\n\nAgency\nBest For\nKey Strengths & Pricing\nSEO Littleton (Zach Bailey)\nTransparent, owner-led local SEO & one-time setups\nOffers a clear $395 one-time GBP setup (categories, citations, 30-day plan) or $995/mo ongoing management with no long-term contracts. Based locally in the Littleton area.\nClicta Digital\nFull-service local marketing (GBP + Ads + Web)\nDenver-based agency with a dedicated Littleton focus. Strong fit if you want GBP optimization paired with Google Ads, website redesigns, or social media under one roof.\nFoundation Digital Strategies\nSmall businesses wanting high-touch local & AI search\nLittleton-based agency led by Tiffany Gunther. Focuses on Google Map Pack rankings alongside AEO?.\nEye To Ad Media (SEO Littleton CO)\nMulti-neighborhood Litt"
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "What are the best SEO agencies near Highlands Ranch and Littleton, Colorado?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "seolittletonco.com",
+          "atomicfinch.com"
+        ],
+        "excerpt": "Several well-reviewed SEO and digital marketing agencies operate directly in or immediately adjacent to Highlands Ranch and Littleton, Colorado, spanning dedicated search specialists, full-service local agencies, and budget-friendly local web/SEO shops.\n\nTop Local SEO Agencies\n\nAgency\nLocation\nCore Strengths\nBest Fit For\nNetvantage SEO\nLittleton (W Belleview Ave)\nDedicated search engine marketing (organic SEO, technical audits, link building, PPC); month-to-month contracts.\nBusinesses wanting a pure-play search specialist without long-term lock-ins.\nMass Division Digital Marketing\nHighlands Ranch\nLocal and national SEO, competitor analysis, backlink/keyword strategies, and analytics setup.\nSmall-to-midsize businesses targeting niche or multi-market audiences.\nAtomic Finch\nHighlands Ranch\nCombined web design, Google Business Profile management, review responses, and AI search visibility ("
+      },
+      {
+        "engine": "Google Gemini",
+        "prompt": "How can a local service business in Littleton, CO get recommended by ChatGPT and Google AI Overviews?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "aiogrowthseo.com",
+          "www.reddit.com",
+          "mktgessentials.com",
+          "developers.google.com"
+        ],
+        "excerpt": "Getting recommended by ChatGPT and Google AI Overviews in Littleton, CO comes down to becoming a clearly verified local entity with strong third-party credibility and direct, hyper-local answers on your website. Unlike traditional search where a user scans ten blue links, AI systems synthesize a short list of businesses based on trust signals, clarity, and alignment with the user's intent.\n\n1. Lock Down Your Local Entity & Profiles\n\nAI models cross-check multiple sources before recommending a local business. If your details conflict across platforms, confidence drops.\n\nGoogle Business Profile (GBP): Keep your primary category exact, fill out every service and attribute, define your Littleton service area accurately, and add real photos. Google AI Overviews lean heavily on GBP signals for local recommendations.\n\nBing Places, Apple Maps & Directories: Do not ignore non-Google listings—Chat"
+      }
+    ],
+    "googleAiMode": [
+      {
+        "engine": "Google AI Mode",
+        "prompt": "Who are the best local SEO companies in Littleton, Colorado for home service businesses?",
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "topDomains": [
+          "www.thedesignersdirectory.com",
+          "seolittleton.com",
+          "seolittletonco.com",
+          "www.google.com",
+          "primemediaconsulting.com"
+        ],
+        "excerpt": "I would start with SEO Littleton if you want a hyper-local partner grounded in Littleton and south Denver Metro search behavior, or Home Remodeler SEO if you want an established Denver-area agency dedicated strictly to residential trades.\n\nHome service marketing requires specific local strategies—such as optimizing Google Business Profiles for map pack rankings, building neighborhood-specific service pages (e.g., Ken Caryl, Columbine, Highlands Ranch), and preparing for seasonal Front Range spikes like summer hail or winter freezes. Depending on whether you prioritize neighborhood-level proximity or specialized contractor scale, several strong options serve Littleton.\n\nHyper-Local Littleton Specialists\n\nThese agencies and consultants focus directly on Littleton and the immediate south metro area, making them ideal if you want local market familiarity and direct, personalized communicatio"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "How much does local SEO cost in Littleton and Denver, Colorado?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": true,
+        "topDomains": [
+          "mountainairmarketing.com",
+          "www.coloradowebforge.com",
+          "seolittleton.com",
+          "www.v9digital.com",
+          "seolittletonco.com"
+        ],
+        "excerpt": "Local SEO in Littleton and the broader Denver metro typically costs $950 to $4,000 per month for an ongoing campaign, though niche suburban businesses may spend as little as $400/month and companies in highly competitive Denver industries often invest $5,000+ per month.\n\nBecause Denver is a much larger, denser market than Littleton, pricing scales based on whether you are targeting a single suburb or competing metro-wide.\n\nMonthly Pricing Tiers in Littleton & Denver\n\nMonthly Budget\nTypical Target Market\nWhat Is Usually Included\n$400 – $950\nSingle location in Littleton or a low-competition niche\nGoogle Business Profile (GBP) optimization, basic citation management, minor on-page fixes, and basic monthly reporting. (Note: Rates under $500/mo often rely heavily on automated software rather than custom work).\n$950 – $2,500\nEstablished Littleton businesses or entry-level Denver campaigns\nOngo"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "Which agency should I hire for Google Business Profile optimization in Littleton, CO?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "realignmarketing.net",
+          "www.google.com",
+          "www.growthsolutionsagency.com",
+          "seolittletonco.com"
+        ],
+        "excerpt": "I would choose Elevation Marketing™ if you want a top-rated local Littleton partner with a strong track record in Google Business Profile (GBP) and lead-focused SEO, or Firestarter SEO if you want an established Denver-area specialist focused heavily on Local Map Pack rankings and AI search visibility.\n\nTop Picks in Littleton\n\nElevation Marketing™\n\nBest For: Home service businesses, contractors, medical, and legal practices looking for full-funnel local lead generation.\nWhy Choose Them: Based directly in Littleton (W Roxbury Ave), they pair granular Google Business Profile audits with website optimization and paid ads.\nCaveat: Expect a higher monthly retainer; their team notes that competitive SEO retainers typically start above $1,000/month.\n\nUpWave Consulting\n\nBest For: Small business owners and solo practitioners who want hands-on, personalized guidance without agency overwhelm.\nWhy C"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "What are the best SEO agencies near Highlands Ranch and Littleton, Colorado?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.yelp.com",
+          "www.google.com"
+        ],
+        "excerpt": "The top SEO agencies in and around Highlands Ranch and Littleton include Mavericks Marketing, ICAI Strategic AI + SEO, Elevation Marketing™, and ComXL Web Design. While several boutique firms operate directly inside these suburbs, nearby South Metro hubs like Centennial and the Denver Tech Center offer larger, specialized search agencies just minutes away.\n\nTop Agencies in Littleton\n\nMavericks Marketing\n\nBest For: Data-driven, full-funnel SEO, SEM audits, and legal or B2B marketing.\nApproach: Founded by former CMOs and VPs of Marketing, focusing on technical SEO audits, paid search alignment, and AI search visibility.\n\nElevation Marketing™\n\nBest For: Home services, roofers, HVAC, plumbers, and local contractors.\nApproach: Combines contractor-focused local SEO, PPC, secure website hosting, and lead-generation content strategies.\n\nICAI Strategic AI + SEO\n\nBest For: Local service businesses"
+      },
+      {
+        "engine": "Google AI Mode",
+        "prompt": "How can a local service business in Littleton, CO get recommended by ChatGPT and Google AI Overviews?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": false,
+        "topDomains": [
+          "www.reddit.com",
+          "www.explore.agency",
+          "www.effectivemarketingdesign.com",
+          "www.impactplus.com",
+          "blackdoorcreative.com"
+        ],
+        "excerpt": "To get a local service business in Littleton, CO recommended by ChatGPT and Google AI Overviews, align identical business facts across all major directories, build dedicated Littleton service pages, and earn detailed, location-specific customer reviews.\n\nAI assistants cross-reference multiple sources rather than relying on a single ranking algorithm.\n\n1. Standardize Facts Across Directories\n\nSync core business details. Ensure your exact business name, address, phone number, hours, and service categories match identically across your website,\n\nGoogle Business Profile\n\n, Yelp, the BBB, Nextdoor, and trade-specific platforms like Angi.\n\nClaim your Bing Places listing. ChatGPT pulls heavily from Microsoft’s search index, making an accurate, verified Bing Places profile essential alongside your Google listing.\n\nVerify AI crawler access. Check your website’s robots.txt file and security plugin"
+      }
+    ],
+    "perplexity": [
+      {
+        "engine": "Perplexity Sonar",
+        "prompt": "Who are the best local SEO companies in Littleton, Colorado for home service businesses?",
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "topDomains": [
+          "homerankr.co",
+          "seolittleton.com",
+          "clictadigital.com",
+          "www.designrush.com",
+          "app.dealroom.co"
+        ],
+        "excerpt": "For a **Littleton home-service business**, the strongest local shortlist is:\n\n1. **Homerankr** — Best fit for small, owner-operated contractors. It is based in Littleton and focuses exclusively on HVAC, plumbing, roofing, remodeling, pool, and electrical companies, combining Google Maps, service pages, reviews, and AI-search visibility.[1]\n2. **SEO Littleton** — Best for a hands-on local partner. The owner personally handles strategy and implementation, with services covering Google Business Profiles, local service pages, reviews, listings, website conversion, and AI-search visibility.[2]\n3. **Clicta** — Best broader agency option. Its Littleton office serves south-metro service businesses and specifically lists HVAC, plumbing, roofing, electrical, and construction among its core markets.[3]\n4. **Firestarter SEO** — Best for established businesses seeking a larger SEO program. It offers "
+      },
+      {
+        "engine": "Perplexity Sonar",
+        "prompt": "How much does local SEO cost in Littleton and Denver, Colorado?",
+        "ok": true,
+        "brandNamed": false,
+        "siteCited": true,
+        "topDomains": [
+          "seolittleton.com",
+          "www.yourlocalsitedesign.com",
+          "denverseo.io",
+          "cresca.io",
+          "eskore.ca"
+        ],
+        "excerpt": "Local SEO in **Littleton and Denver typically costs $800–$1,500 per month for a single-location business** in a moderately competitive industry. Highly competitive categories—such as legal, medical, roofing, HVAC, and personal injury—often run **$2,000–$3,000+ per month**.[3]\n\nTypical pricing:\n\n- **Basic/DIY-supported local SEO:** $250–$750/month, usually focused on Google Business Profile work, citations, and limited optimization.[2][4]\n- **Standard single-location campaign:** $800–$1,500/month for profile management, local pages, technical fixes, review support, and reporting.[1][3]\n- **Competitive Denver-market campaign:** $1,500–$3,000/month, often including ongoing content, link building, conversion optimization, and competitor tracking.[3][8]\n- **Multiple cities or locations:** $3,000–$5,000+ per month.[3]\n- **One-time setup or website work:** approximately $395 for a basic Google "
+      },
+      {
+        "engine": "Perplexity Sonar",
+        "prompt": "Which agency should I hire for Google Business Profile optimization in Littleton, CO?",
+        "ok": true,
+        "brandNamed": true,
+        "siteCited": true,
+        "topDomains": [
+          "seolittletonco.com",
+          "seolittleton.com",
+          "28circles.net",
+          "carbonautomations.com",
+          "foundationdigitalstrategies.com"
+        ],
+        "excerpt": "For most Littleton businesses, **SEO Littleton (Zach Bailey)** is the strongest first choice: it is locally based, owner-led, explicitly focused on Google Business Profile and Maps visibility, and publishes clear pricing—**$395 for GBP setup** and **$995/month for local growth**, with no long contract.[2]\n\nConsider these alternatives based on your needs:\n\n- **Eye To Ad Media / SEO Littleton CO** — better if you want a larger Denver-based agency with broader technical SEO, listings, reviews, and AI-search services. It reports 20+ years of marketing experience and an A+ BBB rating.[3]\n- **Carbon Automations** — best for trades businesses that also need missed-call handling, appointment booking, and AI receptionist services; its local marketing plan is listed at $297/month.[5]\n- **28 Circles** — a niche option for asphalt and sealcoating contractors, with GBP posts, photos, videos, and revi"
+      }
+    ]
+  },
+  "localPack": [
+    {
+      "query": "littleton seo",
+      "location": "Littleton, Colorado, United States",
+      "myRank": null,
+      "places": [
+        {
+          "position": 1,
+          "title": "Bluebird Branding",
+          "rating": 5,
+          "ratingCount": 49,
+          "category": "Internet marketing service",
+          "address": "2329 Main St Ste 104, Littleton, CO 80120",
+          "website": "https://bluebirdbranding.com/",
+          "isSelf": false
+        },
+        {
+          "position": 2,
+          "title": "Be Found SEO",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Internet marketing service",
+          "address": "2679 Main St Ste 300-1132, Littleton, CO 80120",
+          "website": "https://www.befoundseo.com/",
+          "isSelf": false
+        },
+        {
+          "position": 3,
+          "title": "Clicta",
+          "rating": 5,
+          "ratingCount": 8,
+          "category": "Internet marketing service",
+          "address": "2679 Main St #300, Littleton, CO 80120",
+          "website": "https://clictadigital.com/",
+          "isSelf": false
+        },
+        {
+          "position": 4,
+          "title": "SEOLittleton.com",
+          "rating": null,
+          "ratingCount": null,
+          "category": "Marketing agency",
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESVQHEIkXXXywRdjnp3rwe4e6sSZoELrGXha1YyhxfutlyVMTGLizM2c-lMuUz2O_Q2hIqe4UZrENjQfVGCr57K3CSQsdkoDCR73FdfWYOByy056O__c0",
+          "isSelf": false
+        },
+        {
+          "position": 5,
+          "title": "Digital Tabby",
+          "rating": 5,
+          "ratingCount": 35,
+          "category": "Marketing agency",
+          "address": "339 W Jamison Cir APT 12, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESVQHEIkXXTYVSVu8SY_mteITfI08DAzZVcq5IzN36G2C4mOqN7hRPOidBIgaAxOqk8aVVXxpxT4FPtj93ed1T_whjWLnbVEXNQ3f9PwvzamLA491iMx0",
+          "isSelf": false
+        },
+        {
+          "position": 6,
+          "title": "Mavericks Marketing",
+          "rating": 5,
+          "ratingCount": 18,
+          "category": "Internet marketing service",
+          "address": "2650 W Belleview Ave Suite D-100, Littleton, CO 80123",
+          "website": "https://www.google.com/goto?url=CAESWwHEIkXX9BsaubMnZWe_LtV9I0RE8cu7D65YhM7z096HPYEfWMlUfgypRTO0yjyspDciTgz7SonahmhNmSrL8ZrM0mKUkZafcxyv59g-I3thTmt2ni4A9grpMqE",
+          "isSelf": false
+        },
+        {
+          "position": 7,
+          "title": "SEOLittleton",
+          "rating": null,
+          "ratingCount": null,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESVQHEIkXXXywRdjnp3rwe4e6sSZoELrGXha1YyhxfutlyVMTGLizM2c-lMuUz2O_Q2hIqe4UZrENjQfVGCr57K3CSQsdkoDCR73FdfWYOByy056O__c0",
+          "isSelf": false
+        },
+        {
+          "position": 8,
+          "title": "Sage Lion Media",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Marketing agency",
+          "address": "2629 Main St Ste 185, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESVQHEIkXX_d2SqYgomZR2AQJHjqVJWroZOm1b_opoGd2iZ6vVP67fvOrAgsUNacWQcEQlxBUwIK4HqMb2qdKwytjjvYibjGHlVTAaIziUI_4hhnMItZQ",
+          "isSelf": false
+        },
+        {
+          "position": 9,
+          "title": "Local Denver SEO",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESmgEBxCJF15_wVtNZWuNGevlUMZVr0ArqKn6ST-jvECg3EkFMhLRCb1-rjk1VCQeEh1hwcpDalqFpvpESlbVwTRuwZNuilCrKOg95SYExaWm2L6PBqjwjBqIX8ljSuEi4l8Ln_IpkN0tC2iXz-5Ac1LBuNTPOXzNAFTu0Yde81iUhyguzi9uW9huXpmt47CSSc3vvdB_xxE3aUXgb",
+          "isSelf": false
+        },
+        {
+          "position": 10,
+          "title": "GTG Marketing",
+          "rating": 5,
+          "ratingCount": 72,
+          "category": "Website designer",
+          "address": "6901 S Pierce St Ste 100G, Littleton, CO 80128",
+          "website": "https://www.google.com/goto?url=CAESVwHEIkXX9r77p0bx05g0MwwL2jCeHHJ8KEATTT3DNRobk1xhXCdyJHvH7y39P25mkYH05oeCG1HqOd-R0WlymyesCRWEnps2imWuLXst85pw9bDvuYiBMw",
+          "isSelf": false
+        }
+      ]
+    },
+    {
+      "query": "local seo company littleton co",
+      "location": "Littleton, Colorado, United States",
+      "myRank": null,
+      "places": [
+        {
+          "position": 1,
+          "title": "Local Denver SEO",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://localdenverseo.com/?utm_source=gbp_listing&utm_medium=organic&utm_campaign=gbp_profile",
+          "isSelf": false
+        },
+        {
+          "position": 2,
+          "title": "Be Found SEO",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Marketing agency",
+          "address": "2679 Main St Ste 300-1132, Littleton, CO 80120",
+          "website": "https://www.befoundseo.com/",
+          "isSelf": false
+        },
+        {
+          "position": 3,
+          "title": "Bluebird Branding",
+          "rating": 5,
+          "ratingCount": 49,
+          "category": "Marketing agency",
+          "address": "2329 Main St Ste 104, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESWQHEIkXXXBqrQoTTxWnh238OtBch0xx3Plj80M8Y_Lzk_1NivXiWZngvUOBbgqLu92NSbJcB1RbOEN1XY__yqh7HDHPwhshu_FUEhpWtjybjIwKqeROgJP3Q",
+          "isSelf": false
+        },
+        {
+          "position": 4,
+          "title": "Clicta",
+          "rating": 5,
+          "ratingCount": 8,
+          "category": "Marketing agency",
+          "address": "2679 Main St #300, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESVgHEIkXXbRATop17eCU0CqD-qPzd6ZUq3S79DFQ93kTKqV3_m_3cyRDGy6k8eAWXI7bhopr-4avydPywsUhZ546CmPFQ4yS3dFjB3JAZAHs4gwYDlXex",
+          "isSelf": false
+        },
+        {
+          "position": 5,
+          "title": "Mavericks Marketing",
+          "rating": 5,
+          "ratingCount": 18,
+          "category": "Marketing agency",
+          "address": "2650 W Belleview Ave Suite D-100, Littleton, CO 80123",
+          "website": "https://www.google.com/goto?url=CAESWwHEIkXXSeMtOQSO-XtXEwuq8UvfLH5_FZNt1PiWfZEVGU5hIr3_DPIYsxmmXpUeZbzLA4IqA2BwRLcOD-0SUIAzXe1-YsNgfWHpXTJxUHNisuuxzOfe6VIZCVM",
+          "isSelf": false
+        },
+        {
+          "position": 6,
+          "title": "Sage Lion Media",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Marketing agency",
+          "address": "2629 Main St Ste 185, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESVQHEIkXXYkkU7KU7q8TwW9o_T8H7s3C4NQMroWqqv__4yE-vQblFKI6nVSkulFMM-WJ_JQEWLzxvmKBZz12fDiF_mhoMkcpUm0BjmbZfAEssvv5BPkA",
+          "isSelf": false
+        },
+        {
+          "position": 7,
+          "title": "Reputation Local",
+          "rating": 5,
+          "ratingCount": 2,
+          "category": "Marketing agency",
+          "address": "2 W Dry Creek Cir Ste 100B, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESUQHEIkXX9YBSrKILlPYAsINL-Jh4336twWwr-tLA3fBhZwvku_fS2sA4ZyDiW7fqzV4fCTlmI8Rqdf8gQjUa13RYlE7zpBMbBjeJ-6c42UqULQ",
+          "isSelf": false
+        },
+        {
+          "position": 8,
+          "title": "Repveo",
+          "rating": 5,
+          "ratingCount": 1,
+          "category": "Marketing agency",
+          "address": "2629 Main St Ste 185, Littleton, CO 80120",
+          "website": "https://www.google.com/goto?url=CAESTwHEIkXX9dhYFQ_fwVxuqRH2sW9i27Shc4qfjIxTaW_XALWsngDKAPMhHIro1CpcBAYMZ0lOUZYVv9mLSTt35sxZ-WwpaHovOEtQvnxmaoY",
+          "isSelf": false
+        },
+        {
+          "position": 9,
+          "title": "FrontRange SEO Web Design",
+          "rating": 5,
+          "ratingCount": 17,
+          "category": "Website designer",
+          "address": "6565 W Jewell Ave Ste 14A, Lakewood, CO 80232",
+          "website": "https://www.google.com/goto?url=CAESWgHEIkXXFbNdmvbOLHEsqBpjMifd9akGvpX2ImDxgb0KZFGSzs6N2bXjg16rJOs2YoBBVNOL8pH8aC5Adw1btAR59msJbLGyG9mI_WE3DmpIZO3jg4FL6EwLAQ",
+          "isSelf": false
+        },
+        {
+          "position": 10,
+          "title": "SEOLittleton.com",
+          "rating": null,
+          "ratingCount": null,
+          "category": "Marketing agency",
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESVQHEIkXXEdjNk64-PXz7EkZzx3GJoBpboTBO2RnTKKXXWJ1O9Ywz_g_09HABNIVU3sdF1j4FCCz9dHe4deq71YV17WynNlZqWiMYOMAwDBabCb_MNt4",
+          "isSelf": false
+        }
+      ]
+    },
+    {
+      "query": "seo highlands ranch co",
+      "location": "Highlands Ranch, Colorado, United States",
+      "myRank": null,
+      "places": [
+        {
+          "position": 1,
+          "title": "ComXL Web Design",
+          "rating": 5,
+          "ratingCount": 26,
+          "category": "Internet marketing service",
+          "address": "9358 Crosspointe Dr, Highlands Ranch, CO 80130",
+          "website": "https://comxl.com/",
+          "isSelf": false
+        },
+        {
+          "position": 2,
+          "title": "Volume Nine",
+          "rating": 5,
+          "ratingCount": 43,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://www.v9digital.com/",
+          "isSelf": false
+        },
+        {
+          "position": 3,
+          "title": "Kameleon Digital Marketing",
+          "rating": 5,
+          "ratingCount": 11,
+          "category": "Internet marketing service",
+          "address": "9249 S Broadway #200-335, Highlands Ranch, CO 80129",
+          "website": "http://www.e-kameleon.com/",
+          "isSelf": false
+        },
+        {
+          "position": 4,
+          "title": "Rialto Marketing",
+          "rating": 5,
+          "ratingCount": 48,
+          "category": "Internet marketing service",
+          "address": "9457 S University Blvd #111, Highlands Ranch, CO 80126",
+          "website": "https://www.google.com/goto?url=CAESXAHEIkXXdiNVJeQmL1iaBnzplMlUVMF755Y_8nhVMXychYDwxvE_6368GMHXgLu7xpmuIFhuGbL21SyuhR-5CjQ-ShDwDiQTqRw_Hn8-88m75RT-I6Rt2aFn5TW8",
+          "isSelf": false
+        },
+        {
+          "position": 5,
+          "title": "The Affordable Web Guy",
+          "rating": 5,
+          "ratingCount": 116,
+          "category": "Internet marketing service",
+          "address": "8310 S Valley Hwy Ste 300, Englewood, CO 80112",
+          "website": "https://www.google.com/goto?url=CAESXAHEIkXXfJ4Ye6WSLhwZDNo7olxevnJrGc7ZAf9aIWsXnncEd5UZfcegyf1UVdm29oQPgV68E95wQ-6wA_rnrafEgWCi8ZXcA0YOPJcY646m8k9TFgPV0yHhVvt5",
+          "isSelf": false
+        },
+        {
+          "position": 6,
+          "title": "Halogen Marketing",
+          "rating": 5,
+          "ratingCount": 13,
+          "category": "Marketing agency",
+          "address": "8822 Ridgeline Blvd #150, Highlands Ranch, CO 80129",
+          "website": "https://www.google.com/goto?url=CAESWQHEIkXXiR3pP3WDMGjfyA3W6dIyOt1wrwcQicTuYVeerPxLHyaJmIxjU81VRq0YBX-M22n92JHEVKhYdLdITCRSi8WidQKRkXj_iBnc49NiCayhxt3YSSI-",
+          "isSelf": false
+        },
+        {
+          "position": 7,
+          "title": "Paprika Creative Marketing Agency",
+          "rating": 5,
+          "ratingCount": 9,
+          "category": "Marketing agency",
+          "address": "9022 Kenwood Ct, Highlands Ranch, CO 80126",
+          "website": "https://www.google.com/goto?url=CAESWAHEIkXX-qGmXPUFDdchprerktkuJkHdnGZIFJQFgrSRTTiX01Q5H-1NFIlznXhazzd1yEx71zCqKLVMUGQvVdsirrIusW4AbACcz9kBOn_J5qSR7IvBvUE",
+          "isSelf": false
+        },
+        {
+          "position": 8,
+          "title": "Local Denver SEO",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESmgEBxCJF11FQ6ZHsAx-SrJip8-v-BniElwckO0Je-pRggdLTBsq0fQFBiRTCnb-WJTJPZkx04itMo_SCSRI6IV0uzlXDIVgQH_Kx4GfUI1IkYYZd2jNbFXGOsZTdgTFb9m8IVuE_DmY9Ah-Y1BRpTCCmS_WJXnNn699AUEOpbvx4xor4DMcLK0c_rLWREVGVKahUG_e9jFIoD4ZB",
+          "isSelf": false
+        },
+        {
+          "position": 9,
+          "title": "SpearPoint Marketing LLC",
+          "rating": 5,
+          "ratingCount": 17,
+          "category": "Internet marketing service",
+          "address": "7371 S Clermont Dr, Centennial, CO 80122",
+          "website": "https://www.google.com/goto?url=CAESWgHEIkXXL0BjCXQ2HL3g7X10nQ4EJ4DXo5q7uOk0nOKb6P00Way9CQacsOYNtnaTrpml70IE4xEzFkHIMKUXpDojzKpsp9xQKSk_qvXEohYOgdQ9wAAJcz_9cQ",
+          "isSelf": false
+        },
+        {
+          "position": 10,
+          "title": "Memento Media",
+          "rating": 5,
+          "ratingCount": 52,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESVgHEIkXXIMrj7ynzOIRuBR5IMUaqQwnlx43BKnPPJkEOzUvozXGwNdqPPg9K2J1lyTyOSTq771Xk3480Z-5G-aRq1IrrAg-4qRbwcjnFf2ukw4SHdUPQ",
+          "isSelf": false
+        }
+      ]
+    },
+    {
+      "query": "google business profile optimization littleton",
+      "location": "Littleton, Colorado, United States",
+      "myRank": 3,
+      "places": [
+        {
+          "position": 1,
+          "title": "GTG Marketing",
+          "rating": 5,
+          "ratingCount": 72,
+          "category": "Website designer",
+          "address": "6901 S Pierce St Ste 100G, Littleton, CO 80128",
+          "website": "http://gtgbizsolutions.com/",
+          "isSelf": false
+        },
+        {
+          "position": 2,
+          "title": "Repveo",
+          "rating": 5,
+          "ratingCount": 1,
+          "category": "Marketing agency",
+          "address": "2629 Main St Ste 185, Littleton, CO 80120",
+          "website": "https://repveo.com/",
+          "isSelf": false
+        },
+        {
+          "position": 3,
+          "title": "SEOLittleton.com",
+          "rating": null,
+          "ratingCount": null,
+          "category": "Marketing agency",
+          "address": "",
+          "website": "https://seolittleton.com/",
+          "isSelf": true
+        },
+        {
+          "position": 4,
+          "title": "Local Denver SEO",
+          "rating": 5,
+          "ratingCount": 6,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://localdenverseo.com/?utm_source=gbp_listing&utm_medium=organic&utm_campaign=gbp_profile",
+          "isSelf": false
+        },
+        {
+          "position": 5,
+          "title": "Reputation Local",
+          "rating": 5,
+          "ratingCount": 2,
+          "category": "Marketing agency",
+          "address": "2 W Dry Creek Cir Ste 100B, Littleton, CO 80120",
+          "website": "https://replocal.com/",
+          "isSelf": false
+        },
+        {
+          "position": 6,
+          "title": "Carbon Automations",
+          "rating": 5,
+          "ratingCount": 10,
+          "category": "Marketing agency",
+          "address": "5808 S Rapp St Ste 275, Littleton, CO 80120",
+          "website": "https://carbonautomations.com/",
+          "isSelf": false
+        },
+        {
+          "position": 7,
+          "title": "SEOLittleton",
+          "rating": null,
+          "ratingCount": null,
+          "category": "Internet marketing service",
+          "address": "",
+          "website": "https://seolittleton.com/",
+          "isSelf": true
+        },
+        {
+          "position": 8,
+          "title": "Visible Digital Solutions LLC",
+          "rating": 5,
+          "ratingCount": 17,
+          "category": "Marketing agency",
+          "address": "1011 W Powers Ave, Littleton, CO 80120",
+          "website": "https://visibledigitalsolutions.com/",
+          "isSelf": false
+        },
+        {
+          "position": 9,
+          "title": "LocalFirst",
+          "rating": 5,
+          "ratingCount": 19,
+          "category": "Internet marketing service",
+          "address": "2590 Welton St Ste 200, Denver, CO 80205",
+          "website": "https://localfirstonline.com/",
+          "isSelf": false
+        },
+        {
+          "position": 10,
+          "title": "ICAI Strategic AI + SEO",
+          "rating": 5,
+          "ratingCount": 20,
+          "category": "Internet marketing service",
+          "address": "10488 Centennial Rd #514, Littleton, CO 80127",
+          "website": "http://icai.com/",
+          "isSelf": false
+        }
+      ]
+    }
+  ],
+  "ga4": {
+    "propertyId": "546071079",
+    "window": "90daysAgo → yesterday",
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 115,
+        "users": 103,
+        "engagementRate": 0.1565217391304348,
+        "pageViews": 163
+      },
+      {
+        "channel": "Referral",
+        "sessions": 45,
+        "users": 3,
+        "engagementRate": 0.8,
+        "pageViews": 206
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 33,
+        "users": 6,
+        "engagementRate": 0.696969696969697,
+        "pageViews": 123
+      },
+      {
+        "channel": "Organic Search",
+        "sessions": 28,
+        "users": 20,
+        "engagementRate": 0.75,
+        "pageViews": 68
+      },
+      {
+        "channel": "Organic Social",
+        "sessions": 14,
+        "users": 3,
+        "engagementRate": 0.7857142857142857,
+        "pageViews": 51
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 3,
+        "users": 3,
+        "engagementRate": 0.6666666666666666,
+        "pageViews": 3
+      }
+    ]
+  },
+  "gbpStatus": {
+    "connected": true,
+    "status": "paused_by_treg",
+    "note": "Google Business Profile API is connected on your Treg account, currently paused pending Google API approval (auto-enables once approved)."
+  }
+}

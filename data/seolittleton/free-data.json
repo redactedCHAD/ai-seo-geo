@@ -1,0 +1,2072 @@
+{
+  "site": {
+    "key": "seolittleton",
+    "domain": "seolittleton.com",
+    "origin": "https://seolittleton.com",
+    "gscProperty": "sc-domain:seolittleton.com",
+    "brandTerms": [
+      "seolittleton",
+      "seo littleton"
+    ]
+  },
+  "collectedAt": "2026-12-12T21:08:15.746Z",
+  "windows": {
+    "recent": {
+      "start": "2026-09-12",
+      "end": "2026-12-10"
+    },
+    "prior": {
+      "start": "2026-06-12",
+      "end": "2026-09-11"
+    }
+  },
+  "step1_baseline": {
+    "totals": {
+      "clicks": 20,
+      "impressions": 10521,
+      "ctr": 0.0019009599847923202,
+      "position": 48.65687672274499
+    },
+    "priorTotals": {
+      "clicks": 16,
+      "impressions": 5904,
+      "ctr": 0.0027100271002710027,
+      "position": 64.07198509485096
+    },
+    "daily": [
+      {
+        "date": "2026-09-12",
+        "clicks": 1,
+        "impressions": 125,
+        "ctr": 0.008,
+        "position": 43.448
+      },
+      {
+        "date": "2026-09-13",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 57.532710280373834
+      },
+      {
+        "date": "2026-09-14",
+        "clicks": 5,
+        "impressions": 130,
+        "ctr": 0.038461538461538464,
+        "position": 56.57692307692308
+      },
+      {
+        "date": "2026-09-15",
+        "clicks": 1,
+        "impressions": 87,
+        "ctr": 0.011494252873563218,
+        "position": 39.264367816091955
+      },
+      {
+        "date": "2026-09-16",
+        "clicks": 0,
+        "impressions": 84,
+        "ctr": 0,
+        "position": 42.55952380952381
+      },
+      {
+        "date": "2026-09-17",
+        "clicks": 0,
+        "impressions": 72,
+        "ctr": 0,
+        "position": 28.791666666666668
+      },
+      {
+        "date": "2026-09-18",
+        "clicks": 0,
+        "impressions": 66,
+        "ctr": 0,
+        "position": 32.56060606060606
+      },
+      {
+        "date": "2026-09-19",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 43.5607476635514
+      },
+      {
+        "date": "2026-09-20",
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 35.01136363636363
+      },
+      {
+        "date": "2026-09-21",
+        "clicks": 0,
+        "impressions": 94,
+        "ctr": 0,
+        "position": 46.54255319148936
+      },
+      {
+        "date": "2026-09-22",
+        "clicks": 0,
+        "impressions": 58,
+        "ctr": 0,
+        "position": 33.36206896551724
+      },
+      {
+        "date": "2026-09-23",
+        "clicks": 1,
+        "impressions": 70,
+        "ctr": 0.014285714285714285,
+        "position": 30.84285714285714
+      },
+      {
+        "date": "2026-09-24",
+        "clicks": 0,
+        "impressions": 71,
+        "ctr": 0,
+        "position": 37.352112676056336
+      },
+      {
+        "date": "2026-09-25",
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 53.94117647058823
+      },
+      {
+        "date": "2026-09-26",
+        "clicks": 0,
+        "impressions": 55,
+        "ctr": 0,
+        "position": 63.38181818181818
+      },
+      {
+        "date": "2026-09-27",
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 50.46153846153846
+      },
+      {
+        "date": "2026-09-28",
+        "clicks": 1,
+        "impressions": 51,
+        "ctr": 0.0196078431372549,
+        "position": 36.27450980392157
+      },
+      {
+        "date": "2026-09-29",
+        "clicks": 1,
+        "impressions": 45,
+        "ctr": 0.022222222222222223,
+        "position": 34.13333333333333
+      },
+      {
+        "date": "2026-09-30",
+        "clicks": 0,
+        "impressions": 50,
+        "ctr": 0,
+        "position": 38.68
+      },
+      {
+        "date": "2026-10-01",
+        "clicks": 1,
+        "impressions": 116,
+        "ctr": 0.008620689655172414,
+        "position": 41.48275862068966
+      },
+      {
+        "date": "2026-10-02",
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 47.79545454545455
+      },
+      {
+        "date": "2026-10-03",
+        "clicks": 0,
+        "impressions": 89,
+        "ctr": 0,
+        "position": 44.50561797752809
+      },
+      {
+        "date": "2026-10-04",
+        "clicks": 0,
+        "impressions": 77,
+        "ctr": 0,
+        "position": 48.76623376623377
+      },
+      {
+        "date": "2026-10-05",
+        "clicks": 0,
+        "impressions": 151,
+        "ctr": 0,
+        "position": 45.34437086092715
+      },
+      {
+        "date": "2026-10-06",
+        "clicks": 0,
+        "impressions": 110,
+        "ctr": 0,
+        "position": 41.60909090909091
+      },
+      {
+        "date": "2026-10-07",
+        "clicks": 2,
+        "impressions": 106,
+        "ctr": 0.018867924528301886,
+        "position": 46.5188679245283
+      },
+      {
+        "date": "2026-10-08",
+        "clicks": 0,
+        "impressions": 78,
+        "ctr": 0,
+        "position": 38.166666666666664
+      },
+      {
+        "date": "2026-10-09",
+        "clicks": 0,
+        "impressions": 216,
+        "ctr": 0,
+        "position": 24.546296296296298
+      },
+      {
+        "date": "2026-10-10",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 38.83177570093458
+      },
+      {
+        "date": "2026-10-11",
+        "clicks": 0,
+        "impressions": 76,
+        "ctr": 0,
+        "position": 44.78947368421053
+      },
+      {
+        "date": "2026-10-12",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 46.10280373831776
+      },
+      {
+        "date": "2026-10-13",
+        "clicks": 0,
+        "impressions": 100,
+        "ctr": 0,
+        "position": 52.56
+      },
+      {
+        "date": "2026-10-14",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 46.11392405063291
+      },
+      {
+        "date": "2026-10-15",
+        "clicks": 0,
+        "impressions": 101,
+        "ctr": 0,
+        "position": 42.148514851485146
+      },
+      {
+        "date": "2026-10-16",
+        "clicks": 0,
+        "impressions": 97,
+        "ctr": 0,
+        "position": 47.36082474226804
+      },
+      {
+        "date": "2026-10-17",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 41.93457943925234
+      },
+      {
+        "date": "2026-10-18",
+        "clicks": 0,
+        "impressions": 113,
+        "ctr": 0,
+        "position": 42.89380530973451
+      },
+      {
+        "date": "2026-10-19",
+        "clicks": 1,
+        "impressions": 132,
+        "ctr": 0.007575757575757576,
+        "position": 45.60606060606061
+      },
+      {
+        "date": "2026-10-20",
+        "clicks": 0,
+        "impressions": 101,
+        "ctr": 0,
+        "position": 45.51485148514851
+      },
+      {
+        "date": "2026-10-21",
+        "clicks": 1,
+        "impressions": 101,
+        "ctr": 0.009900990099009901,
+        "position": 45.396039603960396
+      },
+      {
+        "date": "2026-10-22",
+        "clicks": 1,
+        "impressions": 125,
+        "ctr": 0.008,
+        "position": 44.704
+      },
+      {
+        "date": "2026-10-23",
+        "clicks": 0,
+        "impressions": 138,
+        "ctr": 0,
+        "position": 53.608695652173914
+      },
+      {
+        "date": "2026-10-24",
+        "clicks": 0,
+        "impressions": 127,
+        "ctr": 0,
+        "position": 54.74015748031496
+      },
+      {
+        "date": "2026-10-25",
+        "clicks": 0,
+        "impressions": 121,
+        "ctr": 0,
+        "position": 48.413223140495866
+      },
+      {
+        "date": "2026-10-26",
+        "clicks": 0,
+        "impressions": 102,
+        "ctr": 0,
+        "position": 48.13725490196079
+      },
+      {
+        "date": "2026-10-27",
+        "clicks": 0,
+        "impressions": 58,
+        "ctr": 0,
+        "position": 37.53448275862069
+      },
+      {
+        "date": "2026-10-28",
+        "clicks": 0,
+        "impressions": 62,
+        "ctr": 0,
+        "position": 30.419354838709676
+      },
+      {
+        "date": "2026-10-29",
+        "clicks": 0,
+        "impressions": 69,
+        "ctr": 0,
+        "position": 37.04347826086956
+      },
+      {
+        "date": "2026-10-30",
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 37.372549019607845
+      },
+      {
+        "date": "2026-10-31",
+        "clicks": 0,
+        "impressions": 86,
+        "ctr": 0,
+        "position": 45.54651162790697
+      },
+      {
+        "date": "2026-11-01",
+        "clicks": 0,
+        "impressions": 78,
+        "ctr": 0,
+        "position": 42.08974358974359
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0,
+        "impressions": 95,
+        "ctr": 0,
+        "position": 36.642105263157895
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0,
+        "impressions": 105,
+        "ctr": 0,
+        "position": 50.05714285714286
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 1,
+        "impressions": 79,
+        "ctr": 0.012658227848101266,
+        "position": 43.56962025316456
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 42.08860759493671
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0,
+        "impressions": 80,
+        "ctr": 0,
+        "position": 51.4875
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 0,
+        "impressions": 85,
+        "ctr": 0,
+        "position": 47.22352941176471
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 0,
+        "impressions": 96,
+        "ctr": 0,
+        "position": 46.104166666666664
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0,
+        "impressions": 167,
+        "ctr": 0,
+        "position": 38.31137724550898
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0,
+        "impressions": 69,
+        "ctr": 0,
+        "position": 41.14492753623188
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0,
+        "impressions": 66,
+        "ctr": 0,
+        "position": 41.34848484848485
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 0,
+        "impressions": 99,
+        "ctr": 0,
+        "position": 46.333333333333336
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0,
+        "impressions": 133,
+        "ctr": 0,
+        "position": 37.29323308270677
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0,
+        "impressions": 141,
+        "ctr": 0,
+        "position": 46.843971631205676
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 91,
+        "ctr": 0,
+        "position": 39.0989010989011
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 111,
+        "ctr": 0,
+        "position": 31.576576576576578
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0,
+        "impressions": 111,
+        "ctr": 0,
+        "position": 24.38738738738739
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 36.962025316455694
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 194,
+        "ctr": 0,
+        "position": 51.05670103092783
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 163,
+        "ctr": 0,
+        "position": 61.15337423312884
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0,
+        "impressions": 179,
+        "ctr": 0,
+        "position": 57.94972067039106
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 163,
+        "ctr": 0,
+        "position": 58.22085889570552
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 183,
+        "ctr": 0,
+        "position": 58.53005464480874
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 182,
+        "ctr": 0,
+        "position": 60.85164835164835
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 207,
+        "ctr": 0,
+        "position": 57.270531400966185
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 216,
+        "ctr": 0,
+        "position": 57.782407407407405
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 242,
+        "ctr": 0,
+        "position": 59.247933884297524
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 239,
+        "ctr": 0,
+        "position": 64.00418410041841
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 234,
+        "ctr": 0,
+        "position": 59.743589743589745
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 274,
+        "ctr": 0,
+        "position": 58.2992700729927
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 1,
+        "impressions": 206,
+        "ctr": 0.0048543689320388345,
+        "position": 57.62135922330097
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 1,
+        "impressions": 225,
+        "ctr": 0.0044444444444444444,
+        "position": 56.70666666666666
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 1,
+        "impressions": 232,
+        "ctr": 0.004310344827586207,
+        "position": 60.65948275862069
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 0,
+        "impressions": 199,
+        "ctr": 0,
+        "position": 55.733668341708544
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 0,
+        "impressions": 212,
+        "ctr": 0,
+        "position": 55.632075471698116
+      },
+      {
+        "date": "2026-12-06",
+        "clicks": 0,
+        "impressions": 231,
+        "ctr": 0,
+        "position": 57.59307359307359
+      },
+      {
+        "date": "2026-12-07",
+        "clicks": 0,
+        "impressions": 99,
+        "ctr": 0,
+        "position": 55.717171717171716
+      },
+      {
+        "date": "2026-12-08",
+        "clicks": 0,
+        "impressions": 56,
+        "ctr": 0,
+        "position": 58.785714285714285
+      },
+      {
+        "date": "2026-12-09",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 37.700934579439256
+      },
+      {
+        "date": "2026-12-10",
+        "clicks": 0,
+        "impressions": 73,
+        "ctr": 0,
+        "position": 65.04109589041096
+      }
+    ],
+    "brandSplit": {
+      "brand": {
+        "queries": 4,
+        "clicks": 2,
+        "impressions": 2292
+      },
+      "nonBrand": {
+        "queries": 383,
+        "clicks": 4,
+        "impressions": 7410
+      },
+      "withheld": {
+        "clicks": 14,
+        "impressions": 819
+      }
+    },
+    "topQueries": [
+      {
+        "query": "littleton seo",
+        "clicks": 2,
+        "impressions": 1135,
+        "ctr": 0.001762114537444934,
+        "position": 29.06784140969163,
+        "isBrand": false
+      },
+      {
+        "query": "local seo company in littleton co",
+        "clicks": 2,
+        "impressions": 140,
+        "ctr": 0.014285714285714285,
+        "position": 11.764285714285714,
+        "isBrand": false
+      },
+      {
+        "query": "seo littleton",
+        "clicks": 2,
+        "impressions": 1104,
+        "ctr": 0.0018115942028985507,
+        "position": 25.692028985507246,
+        "isBrand": true
+      },
+      {
+        "query": "aeo search visibility",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 93.67857142857143,
+        "isBrand": false
+      },
+      {
+        "query": "aeo visibility",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 95,
+        "isBrand": false
+      },
+      {
+        "query": "affordable seo service in wellington",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 80,
+        "isBrand": false
+      },
+      {
+        "query": "ai and geo search strategies",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 55,
+        "isBrand": false
+      },
+      {
+        "query": "ai discoverability",
+        "clicks": 0,
+        "impressions": 283,
+        "ctr": 0,
+        "position": 95.34982332155477,
+        "isBrand": false
+      },
+      {
+        "query": "ai discoverability for ai companies",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 82,
+        "isBrand": false
+      },
+      {
+        "query": "ai discoverability tactics",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 76,
+        "isBrand": false
+      },
+      {
+        "query": "ai findability",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 92.8,
+        "isBrand": false
+      },
+      {
+        "query": "ai optimization services colorado",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 86,
+        "isBrand": false
+      },
+      {
+        "query": "ai search checklist",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 76,
+        "isBrand": false
+      },
+      {
+        "query": "ai search discoverability",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 93,
+        "isBrand": false
+      },
+      {
+        "query": "ai search discovery",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 88.5,
+        "isBrand": false
+      },
+      {
+        "query": "ai search optimization denver",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 89,
+        "isBrand": false
+      },
+      {
+        "query": "ai search visibility checklist",
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 42.130434782608695,
+        "isBrand": false
+      },
+      {
+        "query": "ai search visibility data",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 77,
+        "isBrand": false
+      },
+      {
+        "query": "ai search visibility gap",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 87.6,
+        "isBrand": false
+      },
+      {
+        "query": "ai search visibility gap analysis",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 99,
+        "isBrand": false
+      },
+      {
+        "query": "ai search visibility local business",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 87.875,
+        "isBrand": false
+      },
+      {
+        "query": "ai searchability",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 76.33333333333333,
+        "isBrand": false
+      },
+      {
+        "query": "ai seo agency boulder",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 80.66666666666667,
+        "isBrand": false
+      },
+      {
+        "query": "ai seo company denver",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 35,
+        "isBrand": false
+      },
+      {
+        "query": "ai seo denver",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 65.25,
+        "isBrand": false
+      }
+    ],
+    "topPages": [
+      {
+        "page": "https://seolittleton.com/",
+        "clicks": 13,
+        "impressions": 4517,
+        "ctr": 0.002878016382554793,
+        "position": 34.119769758689394
+      },
+      {
+        "page": "https://seolittleton.com/services/google-business-profile.html",
+        "clicks": 2,
+        "impressions": 1359,
+        "ctr": 0.0014716703458425313,
+        "position": 49.33186166298749
+      },
+      {
+        "page": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+        "clicks": 1,
+        "impressions": 318,
+        "ctr": 0.0031446540880503146,
+        "position": 66.50943396226415
+      },
+      {
+        "page": "https://seolittleton.com/highlands-ranch-seo.html",
+        "clicks": 1,
+        "impressions": 1852,
+        "ctr": 0.0005399568034557236,
+        "position": 55.89524838012959
+      },
+      {
+        "page": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+        "clicks": 1,
+        "impressions": 448,
+        "ctr": 0.002232142857142857,
+        "position": 88.79017857142857
+      },
+      {
+        "page": "https://seolittleton.com/learn/",
+        "clicks": 1,
+        "impressions": 1001,
+        "ctr": 0.000999000999000999,
+        "position": 34.45654345654346
+      },
+      {
+        "page": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "clicks": 1,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
+        "position": 34.666666666666664
+      },
+      {
+        "page": "https://seolittleton.com/learn/local-citations-guide.html",
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 59.6
+      },
+      {
+        "page": "https://seolittleton.com/about.html",
+        "clicks": 0,
+        "impressions": 1867,
+        "ctr": 0,
+        "position": 44.562935190144614
+      },
+      {
+        "page": "https://seolittleton.com/centennial-seo.html",
+        "clicks": 0,
+        "impressions": 1034,
+        "ctr": 0,
+        "position": 64.90232108317215
+      },
+      {
+        "page": "https://seolittleton.com/contact.html",
+        "clicks": 0,
+        "impressions": 1196,
+        "ctr": 0,
+        "position": 30.629598662207357
+      },
+      {
+        "page": "https://seolittleton.com/downtown-littleton-seo.html",
+        "clicks": 0,
+        "impressions": 591,
+        "ctr": 0,
+        "position": 64.79695431472081
+      },
+      {
+        "page": "https://seolittleton.com/ken-caryl-seo.html",
+        "clicks": 0,
+        "impressions": 137,
+        "ctr": 0,
+        "position": 56.67153284671533
+      },
+      {
+        "page": "https://seolittleton.com/learn/ai-search-visibility-checklist.html",
+        "clicks": 0,
+        "impressions": 149,
+        "ctr": 0,
+        "position": 61.986577181208055
+      },
+      {
+        "page": "https://seolittleton.com/learn/google-business-profile-checklist.html",
+        "clicks": 0,
+        "impressions": 613,
+        "ctr": 0,
+        "position": 78.13866231647634
+      },
+      {
+        "page": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+        "clicks": 0,
+        "impressions": 1059,
+        "ctr": 0,
+        "position": 31.189801699716714
+      },
+      {
+        "page": "https://seolittleton.com/learn/local-marketing-glossary.html",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.666666666666667
+      },
+      {
+        "page": "https://seolittleton.com/learn/local-seo-audit.html",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://seolittleton.com/learn/real-job-content-workflow.html",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.333333333333332
+      },
+      {
+        "page": "https://seolittleton.com/learn/should-i-rebuild-my-website.html",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "page": "https://seolittleton.com/pricing.html",
+        "clicks": 0,
+        "impressions": 1178,
+        "ctr": 0,
+        "position": 43.38879456706282
+      },
+      {
+        "page": "https://seolittleton.com/services/",
+        "clicks": 0,
+        "impressions": 2775,
+        "ctr": 0,
+        "position": 59.200360360360364
+      },
+      {
+        "page": "https://seolittleton.com/services/contractors-home-services.html",
+        "clicks": 0,
+        "impressions": 137,
+        "ctr": 0,
+        "position": 74.12408759124088
+      },
+      {
+        "page": "https://seolittleton.com/services/local-citations.html",
+        "clicks": 0,
+        "impressions": 65,
+        "ctr": 0,
+        "position": 76.87692307692308
+      },
+      {
+        "page": "https://seolittleton.com/services/local-seo.html",
+        "clicks": 0,
+        "impressions": 1560,
+        "ctr": 0,
+        "position": 62.19935897435897
+      }
+    ],
+    "striking100": [
+      {
+        "query": "seo littleton",
+        "page": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+        "clicks": 0,
+        "impressions": 249,
+        "ctr": 0,
+        "position": 19.31726907630522
+      },
+      {
+        "query": "littleton seo",
+        "page": "https://seolittleton.com/learn/",
+        "clicks": 1,
+        "impressions": 231,
+        "ctr": 0.004329004329004329,
+        "position": 6.437229437229437
+      },
+      {
+        "query": "seo littleton co",
+        "page": "https://seolittleton.com/learn/",
+        "clicks": 0,
+        "impressions": 123,
+        "ctr": 0,
+        "position": 6.967479674796748
+      }
+    ],
+    "strikingAll": [
+      {
+        "query": "seo littleton",
+        "page": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+        "clicks": 0,
+        "impressions": 249,
+        "ctr": 0,
+        "position": 19.31726907630522
+      },
+      {
+        "query": "littleton seo",
+        "page": "https://seolittleton.com/learn/",
+        "clicks": 1,
+        "impressions": 231,
+        "ctr": 0.004329004329004329,
+        "position": 6.437229437229437
+      },
+      {
+        "query": "seo littleton co",
+        "page": "https://seolittleton.com/learn/",
+        "clicks": 0,
+        "impressions": 123,
+        "ctr": 0,
+        "position": 6.967479674796748
+      },
+      {
+        "query": "seo company littleton co",
+        "page": "https://seolittleton.com/pricing.html",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 16.03448275862069
+      },
+      {
+        "query": "seo company littleton co",
+        "page": "https://seolittleton.com/services/",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 18.379310344827587
+      },
+      {
+        "query": "how much does local seo cost in denver",
+        "page": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 8.076923076923077
+      },
+      {
+        "query": "seo centennial",
+        "page": "https://seolittleton.com/centennial-seo.html",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 11.210526315789474
+      },
+      {
+        "query": "answer engine optimization for local business",
+        "page": "https://seolittleton.com/learn/",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 11.375
+      },
+      {
+        "query": "seo consultants in littleton colorado",
+        "page": "https://seolittleton.com/",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 9.6875
+      },
+      {
+        "query": "seo centennial co",
+        "page": "https://seolittleton.com/centennial-seo.html",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 12.5
+      },
+      {
+        "query": "how much does local seo cost in denver",
+        "page": "https://seolittleton.com/pricing.html",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 7.8
+      }
+    ]
+  },
+  "step2_audit": {
+    "robotsTxt": "User-agent: *\nAllow: /\n\nSitemap: https://seolittleton.com/sitemap.xml\n",
+    "robotsStatus": 200,
+    "bots": {
+      "Googlebot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "Bingbot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "OAI-SearchBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "Claude-SearchBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "PerplexityBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "GPTBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      },
+      "ClaudeBot": {
+        "allowed": true,
+        "matchedRule": "*",
+        "blockedPaths": []
+      }
+    },
+    "disallows": [],
+    "sitemapCount": 31,
+    "sitemapUrls": [
+      "https://seolittleton.com/",
+      "https://seolittleton.com/services/",
+      "https://seolittleton.com/services/local-seo.html",
+      "https://seolittleton.com/highlands-ranch-seo.html",
+      "https://seolittleton.com/ken-caryl-seo.html",
+      "https://seolittleton.com/downtown-littleton-seo.html",
+      "https://seolittleton.com/centennial-seo.html",
+      "https://seolittleton.com/services/local-citations.html",
+      "https://seolittleton.com/services/google-business-profile.html",
+      "https://seolittleton.com/services/contractors-home-services.html",
+      "https://seolittleton.com/services/dental-practices.html",
+      "https://seolittleton.com/services/websites-content.html",
+      "https://seolittleton.com/pricing.html",
+      "https://seolittleton.com/learn/",
+      "https://seolittleton.com/learn/seo-vs-geo-vs-aeo.html",
+      "https://seolittleton.com/learn/local-marketing-glossary.html",
+      "https://seolittleton.com/learn/google-business-profile-checklist.html",
+      "https://seolittleton.com/learn/local-seo-audit.html",
+      "https://seolittleton.com/learn/should-i-rebuild-my-website.html",
+      "https://seolittleton.com/learn/ai-search-visibility-checklist.html",
+      "https://seolittleton.com/learn/how-to-ask-for-reviews.html",
+      "https://seolittleton.com/learn/real-job-content-workflow.html",
+      "https://seolittleton.com/learn/local-citations-guide.html",
+      "https://seolittleton.com/learn/local-seo-prompt-library.html",
+      "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+      "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+      "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+      "https://seolittleton.com/about.html",
+      "https://seolittleton.com/zach-bailey.html",
+      "https://seolittleton.com/contact.html",
+      "https://seolittleton.com/case-studies/littleton-floor-coatings.html"
+    ],
+    "gscSitemaps": [
+      {
+        "path": "https://seolittleton.com/sitemap.xml",
+        "lastSubmitted": "2026-09-30T23:28:27.154Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-09T00:11:12.035Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "31",
+            "indexed": "0"
+          },
+          {
+            "type": "image",
+            "submitted": "2",
+            "indexed": "0"
+          }
+        ]
+      }
+    ],
+    "pageAudits": [
+      {
+        "url": "https://seolittleton.com/",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-12-11T20:46:06Z",
+        "gscGoogleCanonical": "https://seolittleton.com/",
+        "gscUserCanonical": "https://seolittleton.com/",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Local SEO Company in Littleton, CO | SEO Littleton",
+          "metaDescription": "Owner-led local SEO for Littleton service businesses. GBP setup is $395 one-time; ongoing Local Growth is $995/month. Get a free three-priority checkup.",
+          "h1s": [
+            "Local SEO for Littleton service businesses."
+          ],
+          "canonical": "https://seolittleton.com/",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": true,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": false,
+          "wordCount": 1001,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/contact.html?service=checkup&amp;source=home-hero",
+            "https://seolittleton.com/assets/local-audit-ugc-v2-20261208.mp4",
+            "https://seolittleton.com/services/contractors-home-services.html",
+            "https://seolittleton.com/services/dental-practices.html",
+            "https://seolittleton.com/ken-caryl-seo.html",
+            "https://seolittleton.com/downtown-littleton-seo.html",
+            "https://seolittleton.com/centennial-seo.html",
+            "https://seolittleton.com/highlands-ranch-seo.html",
+            "https://seolittleton.com/services/google-business-profile.html",
+            "https://seolittleton.com/services/local-seo.html",
+            "https://seolittleton.com/services/websites-content.html",
+            "https://seolittleton.com/zach-bailey.html",
+            "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+            "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+            "https://seolittleton.com/learn/google-business-profile-checklist.html",
+            "https://seolittleton.com/learn/ai-search-visibility-checklist.html",
+            "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+            "https://seolittleton.com/contact.html?service=checkup&amp;source=home-bottom"
+          ],
+          "snippet": "Skip to main content Menu Services Pricing Free guides About Get a free checkup Littleton, Colorado · Local SEO Local SEO for Littleton service businesses. Google Business Profile optimization, service pages, and local search strategy focused on the calls and estimate requests your business needs. Work directly with Zach Bailey , from strategy to implementation. Get a free SEO checkup ↗ View pricing → Owner-led Clear priorities No long contract Your browser does not support embedded video. Watch"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/services/google-business-profile.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/services/google-business-profile.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-21T06:42:10Z",
+        "gscGoogleCanonical": "https://seolittleton.com/services/google-business-profile.html",
+        "gscUserCanonical": "https://seolittleton.com/services/google-business-profile.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Google Business Profile Help in Littleton, CO | SEO Littleton",
+          "metaDescription": "Google Business Profile setup, optimization, posts, reviews, and ongoing management for Littleton and Denver Metro service businesses.",
+          "h1s": [
+            "Google Business Profile optimization for Littleton service businesses."
+          ],
+          "canonical": "https://seolittleton.com/services/google-business-profile.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": false,
+          "wordCount": 646,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/contact.html?service=gbp",
+            "https://seolittleton.com/learn/google-business-profile-checklist.html",
+            "https://seolittleton.com/learn/how-to-ask-for-reviews.html",
+            "https://seolittleton.com/contact.html?service=gbp-foundation",
+            "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+            "https://seolittleton.com/zach-bailey.html"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Services / Google Business Profile Google Maps and local results Google Business Profile optimization for Littleton service businesses. What is included in Google Business Profile help? SEO Littleton reviews access, categories, services, service areas, hours, photos, review responses, posts, and conversion fields for Littleton and Denver Metro businesses. The goal is a complete, accurate local storefront that gives"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-10-29T06:57:46Z",
+        "gscGoogleCanonical": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+        "gscUserCanonical": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Littleton Floor Coatings SEO Case Study | SEO Littleton",
+          "metaDescription": "See how SEO Littleton built LittletonFloorCoatings.com around a local SEO hub, 15 service topics, 15 distinct area-intent pages, structured data, and estimate routing.",
+          "h1s": [
+            "Littleton Floor Coatings: a local SEO site built around real search intent."
+          ],
+          "canonical": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": true,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 744,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/contact.html?service=website",
+            "https://seolittleton.com/contact.html?service=website-case-study",
+            "https://seolittleton.com/zach-bailey.html"
+          ],
+          "snippet": "Skip to main content Menu Services Pricing Free guides About Get a free checkup Home / Case study Featured build · launch-stage case study Littleton Floor Coatings: a local SEO site built around real search intent. SEO Littleton built LittletonFloorCoatings.com as an inspectable local-search system: one Littleton hub, 15 service topics, 15 distinct nearby-area intent pages, explicit structured data, and a clear estimate path. Visit the live project Plan a focused website 36 URLs in sitemap 15 se"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/highlands-ranch-seo.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/highlands-ranch-seo.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-22T21:36:47Z",
+        "gscGoogleCanonical": "https://seolittleton.com/highlands-ranch-seo.html",
+        "gscUserCanonical": "https://seolittleton.com/highlands-ranch-seo.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "SEO Highlands Ranch, CO | Local SEO for Service Businesses",
+          "metaDescription": "SEO for Highlands Ranch service businesses: accurate Google Business Profile facts, useful service pages, reviews, citations, and clearer paths to qualified leads.",
+          "h1s": [
+            "Highlands Ranch SEO for service businesses."
+          ],
+          "canonical": "https://seolittleton.com/highlands-ranch-seo.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": false,
+          "wordCount": 637,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/contact.html?service=local-seo&area=highlands-ranch",
+            "https://seolittleton.com/learn/local-seo-audit.html",
+            "https://seolittleton.com/services/google-business-profile.html",
+            "https://seolittleton.com/services/websites-content.html",
+            "https://seolittleton.com/services/local-citations.html",
+            "https://seolittleton.com/zach-bailey.html"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Services / SEO Highlands Ranch Highlands Ranch · owner-led local search help Highlands Ranch SEO for service businesses. What does Highlands Ranch SEO include? SEO Littleton helps service businesses improve Google Maps visibility, service pages, local citations, website conversion, reviews, and AI-search clarity across Highlands Ranch and the south Denver Metro area. The work documents real services and coverage so"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-29T04:14:48Z",
+        "gscGoogleCanonical": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+        "gscUserCanonical": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "AI Search Visibility: A Durable AEO &amp; GEO Strategy",
+          "metaDescription": "A practical, fact-checked AEO and GEO strategy for earning visibility in Google AI Overviews, ChatGPT search, Claude, and Gemini without short-lived hacks.",
+          "h1s": [
+            "AI search visibility without the short-lived hacks."
+          ],
+          "canonical": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large,max-snippet:-1"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": true,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 1562,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/zach-bailey.html",
+            "https://seolittleton.com/learn/seo-vs-geo-vs-aeo.html",
+            "https://seolittleton.com/learn/ai-search-visibility-checklist.html",
+            "https://seolittleton.com/services/local-seo.html"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Free guides / AI search visibility strategy Insight · reviewed September 30, 2026 AI search visibility without the short-lived hacks. Google AI Overviews, ChatGPT search, Claude, and Gemini have changed how people discover sources. The durable response is not a secret hashtag or a disposable third-party page. It is clear entities, crawlable evidence, useful answers, consistent public facts, and a measurement proces"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/learn/",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/learn/",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-23T07:40:29Z",
+        "gscGoogleCanonical": "https://seolittleton.com/learn/",
+        "gscUserCanonical": "https://seolittleton.com/learn/",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Free Local SEO Tools & AI Marketing Guides | SEO Littleton",
+          "metaDescription": "Free local SEO tools and plain-English guides for business owners: audit visibility, improve business listings and Google profiles, diagnose websites, and understand AI search.",
+          "h1s": [
+            "Useful local marketing, explained plainly."
+          ],
+          "canonical": "https://seolittleton.com/learn/",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": false,
+          "wordCount": 932,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/learn/local-seo-audit.html",
+            "https://seolittleton.com/services/local-seo.html",
+            "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+            "https://seolittleton.com/learn/google-business-profile-checklist.html",
+            "https://seolittleton.com/services/google-business-profile.html",
+            "https://seolittleton.com/learn/ai-search-visibility-checklist.html",
+            "https://seolittleton.com/learn/seo-vs-geo-vs-aeo.html",
+            "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+            "https://seolittleton.com/learn/should-i-rebuild-my-website.html",
+            "https://seolittleton.com/services/websites-content.html",
+            "https://seolittleton.com/learn/how-to-ask-for-reviews.html",
+            "https://seolittleton.com/learn/local-citations-guide.html",
+            "https://seolittleton.com/learn/local-marketing-glossary.html",
+            "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+            "https://seolittleton.com/learn/real-job-content-workflow.html",
+            "https://seolittleton.com/learn/local-seo-prompt-library.html",
+            "https://seolittleton.com/zach-bailey.html"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Free guides The method is not a secret Useful local marketing, explained plainly. Score what is working, diagnose what is not, and use the guides yourself. Every resource ends with a decision, not a cliffhanger. Prefer someone to make the changes with you? See SEO Littleton's owner-led local SEO approach . No email gate Plain-English answers Built for local businesses Five connected topic clusters Learn the system,"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-10-24T18:17:43Z",
+        "gscGoogleCanonical": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "gscUserCanonical": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "How to Read Google Search Console for Local SEO",
+          "metaDescription": "A plain-English field guide to Search Console clicks, impressions, CTR, position, query filters, page filters, declines, and practical Local SEO decisions.",
+          "h1s": [
+            "Read the signal. Ignore the scoreboard."
+          ],
+          "canonical": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 1832,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/zach-bailey.html",
+            "https://seolittleton.com/learn/local-marketing-glossary.html",
+            "https://seolittleton.com/learn/local-seo-audit.html",
+            "https://seolittleton.com/contact.html?topic=search-console"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Free guides / Search Console Google Search Console · 18-minute guide Read the signal. Ignore the scoreboard. Site-wide clicks and average position can tell you that something changed. They rarely tell you what changed or what to do next. The useful view is usually one business question, one page, and one query family at a time. Written by the owner Zach Bailey · SEO Littleton See owner profile and public work The s"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/learn/local-citations-guide.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/learn/local-citations-guide.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-10-31T04:15:37Z",
+        "gscGoogleCanonical": "https://seolittleton.com/learn/local-citations-guide.html",
+        "gscUserCanonical": "https://seolittleton.com/learn/local-citations-guide.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "Local Business Citation Finder & Listings Guide",
+          "metaDescription": "Use this local business citation finder to choose 5 to 10 relevant free, paid, local, licensing, and niche listings without buying directory spam.",
+          "h1s": [
+            "Local business citation finder: which listings actually matter?"
+          ],
+          "canonical": "https://seolittleton.com/learn/local-citations-guide.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": true,
+          "wordCount": 1191,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/zach-bailey.html",
+            "https://seolittleton.com/learn/local-seo-audit.html",
+            "https://seolittleton.com/contact.html?service=local-citations"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Free guides / Local citations Free guide · updated July 2026 Local business citation finder: which listings actually matter? Start with five core profiles. Add up to five local, licensing, or niche sources only when they help customers find, verify, or choose the business. Written by the owner Zach Bailey · SEO Littleton See owner profile and public work The short answer: For many local businesses, begin with Googl"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/about.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/about.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-12-10T18:48:48Z",
+        "gscGoogleCanonical": "https://seolittleton.com/about.html",
+        "gscUserCanonical": "https://seolittleton.com/about.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "About SEO Littleton | Owner-Led Local Search Help",
+          "metaDescription": "SEO Littleton is an owner-led local SEO and AI visibility practice for service businesses that want clear work, local meetings, and no agency handoffs.",
+          "h1s": [
+            "A local operator, not an account-management layer."
+          ],
+          "canonical": "https://seolittleton.com/about.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": false,
+          "wordCount": 482,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/zach-bailey.html",
+            "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+            "https://seolittleton.com/highlands-ranch-seo.html"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / About Small by design A local operator, not an account-management layer. SEO Littleton exists for business owners who want senior attention, clear explanations, and the option to sit down with the person doing the work. For the services and next step, see the Littleton SEO company overview . This page is about who does the work and how I work with owners. Meet Zach Bailey Why this model Agency-quality thinking with"
+        }
+      },
+      {
+        "url": "https://seolittleton.com/centennial-seo.html",
+        "httpStatus": 200,
+        "finalUrl": "https://seolittleton.com/centennial-seo.html",
+        "gscVerdict": "PASS",
+        "gscCoverageState": "Submitted and indexed",
+        "gscRobotsTxtState": "ALLOWED",
+        "gscIndexingState": "INDEXING_ALLOWED",
+        "gscLastCrawlTime": "2026-11-21T01:29:32Z",
+        "gscGoogleCanonical": "https://seolittleton.com/centennial-seo.html",
+        "gscUserCanonical": "https://seolittleton.com/centennial-seo.html",
+        "gscCrawledAs": "MOBILE",
+        "html": {
+          "title": "SEO Centennial, CO | Local SEO for Service Businesses",
+          "metaDescription": "SEO for Centennial service businesses: accurate Maps and service-area facts, useful website pages, reviews, and clear booking or estimate paths. Owner-led help.",
+          "h1s": [
+            "Centennial SEO for businesses with real service reach."
+          ],
+          "canonical": "https://seolittleton.com/centennial-seo.html",
+          "metaRobots": [
+            {
+              "name": "robots",
+              "content": "index,follow,max-image-preview:large"
+            }
+          ],
+          "xRobotsTag": null,
+          "hasNoindex": false,
+          "hasNosnippet": false,
+          "hasMaxSnippet": false,
+          "hasDataNosnippet": false,
+          "hasAuthorSignal": false,
+          "wordCount": 592,
+          "internalLinks": [
+            "https://seolittleton.com/",
+            "https://seolittleton.com/services/",
+            "https://seolittleton.com/pricing.html",
+            "https://seolittleton.com/learn/",
+            "https://seolittleton.com/about.html",
+            "https://seolittleton.com/contact.html",
+            "https://seolittleton.com/contact.html?service=local-seo&amp;area=centennial",
+            "https://seolittleton.com/learn/local-seo-audit.html",
+            "https://seolittleton.com/services/google-business-profile.html",
+            "https://seolittleton.com/services/websites-content.html",
+            "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+            "https://seolittleton.com/zach-bailey.html"
+          ],
+          "snippet": "Skip to content Menu Services Pricing Free guides About Get a free checkup Home / Services / Centennial SEO Centennial · south Denver metro Centennial SEO for businesses with real service reach. What does SEO for a Centennial business include? Start with accurate Google Business Profile details, a website that explains the service and where it is available, trustworthy evidence, and a clear call or booking path. A broad “Denver Metro” claim is rarely enough: a customer needs to know what happens"
+        }
+      }
+    ],
+    "clickDepth": {
+      "https://seolittleton.com/": 0,
+      "https://seolittleton.com/services/google-business-profile.html": 1,
+      "https://seolittleton.com/case-studies/littleton-floor-coatings.html": 1,
+      "https://seolittleton.com/highlands-ranch-seo.html": 1,
+      "https://seolittleton.com/insights/ai-search-visibility-strategy.html": 1,
+      "https://seolittleton.com/learn/": 1,
+      "https://seolittleton.com/learn/how-to-read-google-search-console.html": 2,
+      "https://seolittleton.com/learn/local-citations-guide.html": 2,
+      "https://seolittleton.com/about.html": 1,
+      "https://seolittleton.com/centennial-seo.html": 1
+    },
+    "brokenCrawledPages": [],
+    "aboutPages": [
+      "https://seolittleton.com/about.html"
+    ]
+  },
+  "step8_refresh": {
+    "decayingPages": [
+      {
+        "page": "https://seolittleton.com/about.html",
+        "recentClicks": 0,
+        "priorClicks": 2,
+        "clickDelta": -2,
+        "recentImpressions": 1867,
+        "priorImpressions": 1966,
+        "impressionDelta": -99,
+        "recentPosition": 44.562935190144614,
+        "priorPosition": 62.239572736520856
+      },
+      {
+        "page": "https://seolittleton.com/zach-bailey.html",
+        "recentClicks": 0,
+        "priorClicks": 1,
+        "clickDelta": -1,
+        "recentImpressions": 121,
+        "priorImpressions": 81,
+        "impressionDelta": 40,
+        "recentPosition": 21.107438016528924,
+        "priorPosition": 7.049382716049383
+      },
+      {
+        "page": "https://seolittleton.com/contact.html?service=local-seo",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 0,
+        "priorImpressions": 100,
+        "impressionDelta": -100,
+        "recentPosition": 0,
+        "priorPosition": 34.26
+      },
+      {
+        "page": "https://seolittleton.com/learn/local-seo-audit.html",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 1,
+        "priorImpressions": 77,
+        "impressionDelta": -76,
+        "recentPosition": 9,
+        "priorPosition": 84.62337662337663
+      },
+      {
+        "page": "http://seolittleton.com/",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 0,
+        "priorImpressions": 41,
+        "impressionDelta": -41,
+        "recentPosition": 0,
+        "priorPosition": 50.048780487804876
+      },
+      {
+        "page": "https://seolittleton.com/contact.html?service=checkup",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 0,
+        "priorImpressions": 22,
+        "impressionDelta": -22,
+        "recentPosition": 0,
+        "priorPosition": 37.36363636363637
+      },
+      {
+        "page": "https://seolittleton.com/learn/how-to-ask-for-reviews.html",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 0,
+        "priorImpressions": 13,
+        "impressionDelta": -13,
+        "recentPosition": 0,
+        "priorPosition": 74.15384615384616
+      },
+      {
+        "page": "https://seolittleton.com/learn/local-seo-prompt-library.html",
+        "recentClicks": 0,
+        "priorClicks": 0,
+        "clickDelta": 0,
+        "recentImpressions": 0,
+        "priorImpressions": 7,
+        "impressionDelta": -7,
+        "recentPosition": 0,
+        "priorPosition": 21.285714285714285
+      },
+      {
+        "page": "https://seolittleton.com/learn/local-citations-guide.html",
+        "recentClicks": 1,
+        "priorClicks": 0,
+        "clickDelta": 1,
+        "recentImpressions": 5,
+        "priorImpressions": 405,
+        "impressionDelta": -400,
+        "recentPosition": 59.6,
+        "priorPosition": 94.98271604938272
+      },
+      {
+        "page": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "recentClicks": 1,
+        "priorClicks": 0,
+        "clickDelta": 1,
+        "recentImpressions": 12,
+        "priorImpressions": 133,
+        "impressionDelta": -121,
+        "recentPosition": 34.666666666666664,
+        "priorPosition": 81.33082706766918
+      }
+    ],
+    "priorQueryPagesCount": 579
+  },
+  "step9_links": {
+    "inlinks": [
+      {
+        "url": "https://seolittleton.com/ken-caryl-seo.html",
+        "inlinks": 2,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/downtown-littleton-seo.html",
+        "inlinks": 2,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/services/dental-practices.html",
+        "inlinks": 2,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/seo-vs-geo-vs-aeo.html",
+        "inlinks": 2,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/learn/should-i-rebuild-my-website.html",
+        "inlinks": 2,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/learn/real-job-content-workflow.html",
+        "inlinks": 2,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/learn/local-citations-guide.html",
+        "inlinks": 2,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/learn/how-to-read-google-search-console.html",
+        "inlinks": 2,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/highlands-ranch-seo.html",
+        "inlinks": 3,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/centennial-seo.html",
+        "inlinks": 3,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/services/contractors-home-services.html",
+        "inlinks": 3,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/local-marketing-glossary.html",
+        "inlinks": 3,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/insights/ai-search-visibility-strategy.html",
+        "inlinks": 3,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/case-studies/littleton-floor-coatings.html",
+        "inlinks": 3,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/services/local-citations.html",
+        "inlinks": 4,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/learn/local-seo-prompt-library.html",
+        "inlinks": 4,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/learn/how-much-does-local-seo-cost.html",
+        "inlinks": 6,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/google-business-profile-checklist.html",
+        "inlinks": 7,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/how-to-ask-for-reviews.html",
+        "inlinks": 7,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/services/local-seo.html",
+        "inlinks": 8,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/ai-search-visibility-checklist.html",
+        "inlinks": 8,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/services/websites-content.html",
+        "inlinks": 11,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/local-seo-audit.html",
+        "inlinks": 11,
+        "depth": 2
+      },
+      {
+        "url": "https://seolittleton.com/services/google-business-profile.html",
+        "inlinks": 14,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/",
+        "inlinks": 30,
+        "depth": 0
+      },
+      {
+        "url": "https://seolittleton.com/services/",
+        "inlinks": 30,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/pricing.html",
+        "inlinks": 30,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/learn/",
+        "inlinks": 30,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/about.html",
+        "inlinks": 30,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/zach-bailey.html",
+        "inlinks": 30,
+        "depth": 1
+      },
+      {
+        "url": "https://seolittleton.com/contact.html",
+        "inlinks": 30,
+        "depth": 1
+      }
+    ]
+  }
+}
