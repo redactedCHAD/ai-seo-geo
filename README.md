@@ -1,91 +1,175 @@
+<p align="center"><img src="site/readme-banner.svg" width="1100" alt="SEO GEO GO — Big insights. Smaller stack."></p>
+
+<p align="center">
+  <a href="https://seogeogo.netlify.app/"><strong>Try a website ↗</strong></a> ·
+  <a href="https://seogeogo.netlify.app/app/">Your workspace</a> ·
+  <a href="https://seogeogo.netlify.app/dashboard/?site=seolittleton">Explore a saved audit</a> ·
+  <a href="docs/HOSTED-BETA.md">Beta guide</a>
+</p>
+
 # SEO GEO GO
 
-The current splash leads with **Big insights. Smaller stack.** It promotes search, AI-answer and local research in one workflow, preserves the provider orbit, and puts API routes, sample costs and the 12-step process behind expandable details. Selecting an orbit source opens the playbook automatically.
+**Search, AI-answer and local research—organized into a twelve-step dashboard for one website.**
 
-The December 13, 2026 comparison links selected monthly plans: [Semrush SEO](https://www.semrush.com/pricing/seo-ai-search/) at $139 and [Ahrefs Lite](https://ahrefs.com/pricing) at $129. Lower-cost/free plans exist, limits differ, and these suites are comparison examples rather than connected sources. Historical $0.7984 provider spend is not retail pricing; planned hosted beta pricing is $99/month for 4 reports or refreshes and $249/month for 20. A 7-day trial includes one report and requires a verified email and card; checkout stays closed until hosted fulfillment passes verification.
+SEO GEO GO combines targeted provider data, website evidence and reviewable recommendations so you can see what deserves attention and hand the work to your marketer, developer, Codex or Claude Code. You do not need a separate dashboard subscription for every provider the workflow queries.
 
-The current **Signal Arrow** identity uses original geometric vector artwork inspired by the supplied reference. Assets: [standalone icon](site/icon.svg), [yellow app icon](site/mark.svg), [spell-out wordmark](site/wordmark.svg), [horizontal lockup](site/logo.svg). See [brand notes](site/BRAND.md). The earlier globe identity is retained under `site/brand-v1/`; mentions of it below describe the earlier release.
+> **Current release · December 14, 2026**
+> Hosted beta on Netlify. Temporary friends & family reports are available from the splash. Accounts, private reports, snapshots and Stripe sandbox trials are built. **Live billing is off.** Customer GSC/GA4 OAuth awaits Treg activation; uploads remain available in account audits. `seogeogo.com` is registered; DNS/domain cutover is still pending.
 
-A second zer0shot product, styled to match Pathworthy: cream, yellow and black with a bold geometric identity. The public product includes a separate splash, the complete original DistroPixel and SEO Littleton dashboards, two styled findings reports, Markdown/CSV handoffs, standalone offline dashboards and an email-safe summary.
+## Try it
 
-Live product: https://seogeogo.netlify.app
+| Experience | What you get |
+| --- | --- |
+| **[Domain → Get Report](https://seogeogo.netlify.app/)** | A fresh twelve-step public-data dashboard. No card or signup during the temporary preview. GSC, GA4 and private uploads are excluded. |
+| **[Your workspace](https://seogeogo.netlify.app/app/)** | Verified-email account, profile, audit configuration, report library and private downloads. Invited beta; sandbox billing only. |
+| **[SEO Littleton example](https://seogeogo.netlify.app/dashboard/?site=seolittleton)** | Complete saved audit and source evidence from December 12, 2026. |
+| **[DistroPixel example](https://seogeogo.netlify.app/dashboard/?site=distropixel)** | The same complete dashboard experience for a different business and search footprint. |
 
-## Interactive playbook
+Temporary previews run through December 21, 2026 unless extended or disabled. They currently allow up to 25 HTML pages, three requests per network per day, six reports per day across the preview, and a separate bounded research allowance. Availability and source coverage vary; missing results stay visible.
 
-The splash hero uses an original orbit interaction inspired by [this orbit reference](https://v3-orbit--zachbcv-entity.netlify.app/), with eleven locally hosted source icons, depth scaling, drag momentum, normal page scrolling, a pause control and an alternate grid. Selecting a logo smooth-scrolls to its primary playbook step, highlights every related step and provides a compact step navigator. Each step links into the full saved dashboard. Keyboard focus follows the destination; reduced-motion preferences disable autoplay and animated scrolling. Motion stops when the hero is offscreen or the tab is hidden.
+## The product
 
-Step 9 presents Pathworthy as the dedicated internal-link product and links to its separate experience. The existing sample link maps remain intact; an automated cross-product handoff is not implemented. The saved evidence panel remains below the hero with both properties and all three signal views. The rest of the page follows the same cream, yellow and black system, with clearer hierarchy, consistent cards, controls and form states.
+- **One site per dashboard.** The customer dashboard uses the reference dashboard’s cream/yellow/black design, horizontal step rail, six-metric strip, evidence panels and expandable five-engine answer matrix. Your report library is a separate page.
+- **A plan backed by sources.** Inspect actual requests and retained responses, collection dates, provider call IDs and the evidence behind findings. Unknown values are not converted into zero scores.
+- **History that stays intact.** Every refresh creates a new immutable report and artifact set. The current site view changes to the latest completed audit; the version selector opens older snapshots without changing them.
+- **Useful handoffs.** Print/save the styled PDF, download the complete Markdown dossier, keep an offline HTML report, or export the original evidence archive. Copy briefs and draft sections directly from the dashboard.
+- **Private account evidence.** Select your own matching Google properties or upload GSC/GA4 CSV exports. Customer Google requests never fall back to the operator’s accounts.
+- **A growing research dataset.** Exact collected response bytes, CSV bytes/rows, metrics, findings and report versions are retained locally and in the separate Supabase project.
 
-## Setup
+```mermaid
+flowchart LR
+  A[Website URL] --> B[Public website evidence]
+  B --> C[Targeted provider research]
+  C --> D[12-step single-site dashboard]
+  D --> E[PDF and Markdown handoff]
+  D --> F[Immutable snapshot history]
+  G[Your Google properties or CSVs] -. Account audits only .-> C
+```
 
-Node 22+: `npm ci`, `npm run doctor`, `npm run build`, then `npm run dev` (http://127.0.0.1:4173). Rebuilding uses saved source evidence and makes no paid research calls. The existing Treg CLI connection is used only when explicitly refreshing research. `npm test` checks output completeness, source coverage and private job queue boundaries.
+## Inside the twelve-step audit
 
-The original collectors and all eleven dashboard tab groups are retained. Machine-specific paths are now portable, and explicit site selection opens either full property dashboard. Provider logos include accessible role tooltips. All 23 source-ledger entries and the expanded 21 AI capability groups are documented in the splash; expanded routes are not misrepresented as results in the five-engine saved examples. The Doubao route is provider-key-only, unpriced and deprecated upstream.
+| Step | What it helps you investigate | Evidence |
+| --- | --- | --- |
+| **01 · Baseline** | Search demand, trends, channels and identifiable AI referrals | GSC / GA4 or supplied exports; excluded from guest reports |
+| **02 · Technical health** | Crawl findings, canonicals, Lighthouse and indexation | Bounded HTML crawl; mobile/desktop lab audits; connected index inspection |
+| **03 · Keywords & SERPs** | Demand, candidate gaps and actual search results | Serpstat, DataForSEO and routed Google SERPs |
+| **04 · Authority & backlinks** | Domain benchmarks, referring domains, anchors and link intersections | Moz, Serpstat, SE Ranking and DataForSEO |
+| **05 · AI & local visibility** | Actual answers, mentions, citations, local listings and review samples | ChatGPT, Gemini, Google AI Mode, Perplexity and Claude; optional local/grid evidence |
+| **06 · Content brief** | A focused topic, proposed sections and evidence-linked priorities | Retained website/research evidence and explicit business context |
+| **07 · Working draft** | Reviewable titles, descriptions, outlines and copy | Optional model drafting; unverified facts marked `[NEED]` |
+| **08 · Refresh** | Pages losing clicks and queries appearing on several pages | Comparable Google windows when connected; contextual investigation guidance |
+| **09 · Internal links** | Observed page/link coverage and deeper link decisions | Actual crawl map and a separate [Pathworthy](https://pathworthy.netlify.app/) handoff |
+| **10 · Distribution** | Advertiser matches, creative and destination evidence | Public ad-library research with matching warnings |
+| **11 · Community** | Public discussions and video candidates | Search/video evidence requiring topic and community-rule review |
+| **12 · Outreach & handoff** | Published contacts and an implementation sequence | Explicit publication domains, or a cited source in automatic previews; no messages sent |
 
-## Reports and dashboards
+**A complete dashboard is not a guarantee of complete provider coverage.** Local grids need an exact business Place ID and coordinates. Index inspection needs authorized GSC. Empty responses, missing inputs and failed providers are disclosed. The expanded AI capability catalog is separate from the default bounded audit.
 
-- [SEO Littleton dashboard](https://seogeogo.netlify.app/dashboard/?site=seolittleton) and [styled report](https://seogeogo.netlify.app/reports/seolittleton/).
-- [DistroPixel dashboard](https://seogeogo.netlify.app/dashboard/?site=distropixel) and [styled report](https://seogeogo.netlify.app/reports/distropixel/).
-- Report headers offer print/save PDF, complete Markdown and offline HTML. Dashboard headers include these exports and the email summary. CSVs remain available in the corresponding report folder.
-- Samples retain their actual December 12 collection date and search windows. They are saved research, not a live visitor scan, a broad share-of-voice estimate, or a guarantee of rankings.
+## Sources, without another subscription stack
 
-## Production foundation
+<p>
+<img src="site/providers/google-search-console.png" width="28" alt="Google Search Console">&nbsp;
+<img src="site/providers/google-analytics.png" width="28" alt="Google Analytics">&nbsp;
+<img src="site/providers/moz.png" width="28" alt="Moz">&nbsp;
+<img src="site/providers/serpstat.png" width="28" alt="Serpstat">&nbsp;
+<img src="site/providers/dataforseo.png" width="28" alt="DataForSEO">&nbsp;
+<img src="site/providers/se-ranking.png" width="28" alt="SE Ranking">&nbsp;
+<img src="site/providers/cloro.png" width="28" alt="Cloro">&nbsp;
+<img src="site/providers/crawl4ai.png" width="28" alt="Crawl4AI">&nbsp;
+<img src="site/providers/serper.png" width="28" alt="Serper">&nbsp;
+<img src="site/providers/local-falcon.png" width="28" alt="Local Falcon">&nbsp;
+<img src="site/providers/tomba.png" width="28" alt="Tomba">
+</p>
 
-Run the private URL/CSV/Google research workspace with `npm run dev:tool` at http://127.0.0.1:4183/tool/. It retains raw evidence, exact CSV bytes and rows, indexed observations, findings and report versions in private SQLite. Print/save PDF, Markdown and evidence archive exports are available. See [tool setup and scope](docs/TOOL.md).
+[Treg](https://treg.to/) routes specific research requests to supported providers. Search Console and Analytics use the customer’s own authorization. Fresh collection incurs provider usage; rebuilding saved reports does not.
 
-A dedicated SEO GEO GO Supabase project is connected with RLS and private Storage; a complete local research archive has been synced and backed up. The hosted `/app/` adds verified-email accounts, profiles, a report library and gated Stripe billing. Solo is $99/4 and Agency $249/20, with a one-report, seven-day card-required trial. Sandbox products and a dedicated webhook are configured; public checkout remains disabled. The durable research worker uses fenced claims and private checkpoints, and never automatically replays an uncertain billed call. A real Netlify background audit, sign-in delivery, private dashboard/PDF flow and sandbox trial/cancellation fulfillment have been verified. Customer Google OAuth, full metered research parity and public paid checkout remain release gates. Numeric observations are indexed in Supabase as well as retained in the complete raw archive. See the [hosted production plan](docs/HOSTED-PRODUCT-PLAN.md).
+This workflow is not a feature-for-feature replacement for Semrush, Ahrefs or Moz Pro. Those suites are comparison examples, not additional integrations. Provider logos identify sources and do not imply partnership.
 
-Read [production setup and remaining gates](docs/PRODUCTION.md) before enabling refreshes or hosted jobs. The original Google Search Console and Analytics integrations require authorized property access; the source workflow's two configured properties do not become a general public audit service merely by being hosted.
+- [Source ledger and historical sample costs](reports/DATA-SOURCES.md)
+- [Collector scope and retention](docs/TOOL.md)
+- [Hosted configuration, limits and verified behavior](docs/HOSTED-BETA.md)
 
-## Brand and source
+## Hosted pricing being tested
 
-`site/wordmark.svg` contains the bold outlined SEO GEO GO spell-out; `site/mark.svg` is the compact yellow Signal Arrow. The standalone monochrome symbol is `site/icon.svg` and the combined lockup is `site/logo.svg`. DM Sans is self-hosted with its OFL license. Small provider identification icons are served locally, with English role descriptions; they do not imply partnership.
+| Plan | Proposed monthly price | Reports / full refreshes |
+| --- | ---: | ---: |
+| **Solo** | **$99** | **4** |
+| **Agency** | **$249** | **20** |
+| **First trial** | **7 days** | **1 report; verified email + card required** |
 
-The existing source documentation below is retained for the audit's data provenance. Source prices describe the recorded sample, not retail pricing or a new-run cost cap.
+Viewing stored work and downloading its files do not consume another credit. Monthly credits do not roll over. **Checkout currently uses Stripe test mode; no live billing is enabled.** The temporary public preview is separate from the account trial.
+
+The owner’s service-assigned super-user account can create account reports without a subscription, report-credit allowance or user spend cap. Its research credential is separate from the capped guest-preview caller. Browser clients cannot assign themselves this role.
+
+The agent/source workflow stays free to use; provider charges and hosting remain separate.
+
+## Run locally
+
+**Node 22.13+** is required (`node:sqlite`).
+
+```sh
+npm ci
+npm test
+npm run build
+npm run dev
+```
+
+The static product preview opens at **http://127.0.0.1:4173**. Building renders saved evidence; it does not run paid research.
+
+For the private operator research workspace:
+
+```sh
+npm run dev:tool
+```
+
+Open **http://127.0.0.1:4183/tool/**. It uses your configured Treg CLI or server token and stores private SQLite data under `.local/`. Review a current price/scope plan before collecting.
+
+For hosted functions and accounts, copy `.env.example` to ignored `.env`, configure a **separate Supabase project**, apply the migrations and set server environment variables. Follow [the hosted beta guide](docs/HOSTED-BETA.md) and [production plan](docs/HOSTED-PRODUCT-PLAN.md). Never place server keys in `VITE_*` variables or frontend source.
+
+## Architecture & saved data
+
+| Layer | Implementation |
+| --- | --- |
+| Splash & dashboard | Static product pages, shared dashboard styles, bundled browser modules |
+| Accounts | Supabase Auth, verified-email profiles, Resend delivery |
+| Database | Separate Supabase Postgres project with ownership RLS |
+| Evidence & exports | Private Supabase Storage, exact original bytes and hashes |
+| Research | Fenced Node worker, private SQLite, per-source checkpoints and indexed observations |
+| Billing | Dedicated Stripe products, signed/deduplicated webhooks, sandbox Checkout and portal |
+| Hosting | Netlify static pages, authenticated functions and background execution |
+
+A browser never receives the Supabase service key or a Treg credential. Guest reports require an unguessable access ticket and contain public website research only. Rate-limit network identifiers are hashed. Report delivery never edits the audited website, starts ads, posts to a community or sends outreach.
+
+Collection is bounded. **All collected data is retained**; this does not mean every record held by every provider is retrieved. Unknown costs remain unknown. Failed or interrupted billed requests are not silently replayed.
+
+## Current verification
+
+- **20 automated tests passed**, covering original example parity, private output boundaries, RLS, trial credits/refunds, super-user exemption, guest limits, ticket checks, source escaping and provider request/privacy bounds.
+- A real 25-page audit produced all twelve sections, five completed engine answers, mobile/desktop Lighthouse and an evidence-linked working draft. A related-keyword query returned no data and remains disclosed.
+- Deployed history and export checks verified owner isolation and unchanged hashes for earlier snapshots.
+- The domain-only guest flow collected a real 25-page DistroPixel report, rejected invalid tickets, ignored injected Google/upload fields, and delivered private HTML, Markdown and archive downloads.
+- The single-site dashboard was checked on desktop and at 390 px, including answer expansion and historical-version selection.
+
+Before live billing: finish the owner’s signup-to-report acceptance test, verify positive customer GSC/GA4 consent after Treg activation, and complete the remaining operational/retention gates in [the production plan](docs/HOSTED-PRODUCT-PLAN.md).
+
+## For coding agents
+
+Start with [AGENTS.md](AGENTS.md), then [HOSTED-BETA.md](docs/HOSTED-BETA.md).
+
+| Area | Start here |
+| --- | --- |
+| Single-site dashboard & snapshot selection | `app-ui/report.html`, `app-ui/report.js`, `app-ui/report.css` |
+| Account UI & audit form | `app-ui/app.js` |
+| Research plans & twelve-step rendering | `tool/full-plan.mjs`, `tool/full-pipeline.mjs`, `tool/playbook.mjs`, `tool/presentation.mjs` |
+| Domain-only public audit | `tool/auto-audit.mjs`, `backend/functions/preview-*.mjs` |
+| Queue, ownership & roles | `supabase/migrations/`, `backend/admin.mjs` |
+| Worker & evidence retention | `worker/research.mjs`, `tool/store.mjs` |
+| Brand assets | [Signal Arrow logo and typography](site/BRAND.md) |
+
+Preserve the provider orbit and original sample evidence. Keep one property per customer dashboard. Refreshes create new report versions; they never overwrite historical artifacts. Keep live billing off until explicitly approved. `.env`, `.local`, credentials and customer archives never belong in Git or the public build.
 
 ---
 
-# AEO / SEO / GEO Intelligence Dossier — DistroPixel.com & SEOlittleton.com
+**SEO GEO GO** · A zer0shot product · [Meet Pathworthy ↗](https://pathworthy.netlify.app/)
 
-Live 12-step **Treg AI SEO Playbook** intelligence suite and standalone interactive dashboard for **DistroPixel.com** and **SEOlittleton.com**, powered by **23 live Treg endpoints** and connected Google OAuth accounts.
-
-## Quick Start
-- **Offline / Single-File:** Open `exports/ai-seo-dossier-standalone.html` directly in any browser (zero dependencies, full interactive tooltips & charts).
-- **Local Server:** Run `node scripts/serve-dashboard.mjs` and open `http://localhost:4173`.
-
-## Key Features
-- **Standalone Property Command Centers:** Switch cleanly between `DistroPixel.com` and `SEOlittleton.com`, benchmarked directly against each site's real market competitors.
-- **Hover & Click `(i)` Metric Tooltips:** Every KPI and key table metric reveals a plain-English definition plus the exact Treg endpoint & pricing behind the number.
-- **Full 12-Step Treg AI SEO Playbook:** GSC baselines & striking distance, technical/bot/CWV audits, Serpstat keywords & live US SERPs, Moz/Serpstat authority & backlink intersect, 5-engine AEO + Local GEO, content briefs & `[NEED]` fact-check guardrails, decay refresh, internal link maps, and Step 12 outreach & community monitoring.
-
-## All 23 Live Data Sources & Treg Spend (`$0.7984` of `$1.00` Credit)
-| Category | Provider / Connector | Treg Endpoint(s) |
-|---|---|---|
-| **SEO Baseline, Indexation & Decay** | Google Search Console (Free OAuth) | `searchAnalytics/query`, `v1/urlInspection/index:inspect`, `sitemaps` |
-| **Traffic & AI Assistant Attribution** | Google Analytics 4 (Free OAuth) | `v1beta/properties/546071079:runReport` |
-| **Authority & Link Equity** | Moz Links API | `moz.web.url.metrics` (DA, PA, Spam Score, Linking RDs vs market peers) |
-| **Backlink Optimization & Anchors** | DataForSEO + SE Ranking | `backlinks-domain-intersection-live`, `seranking.web.linking_domains.list`, `web.anchors.list` |
-| **Keyword Intelligence & Peer Traffic** | Serpstat | `serpstat.google.keywords.ideas`, `keywords.volume`, `domain.overview`, `backlinks.summary` |
-| **Live Google US SERPs & Competitor Gaps** | Crawl4AI + DataForSEO Labs | `treg.google.serp.organic`, `dataforseo.google.domain.ranked_keywords` |
-| **Core Web Vitals (Mobile & Desktop)** | DataForSEO Lighthouse v13.4 | `dataforseo.x.on-page-lighthouse-live-json` |
-| **5-Engine AEO Visibility** | Cloro + DataForSEO | `cloro.ai-search.chatgpt.scrape`, `cloro.ai-search.gemini.scrape`, `cloro.google.serp.ai_mode`, `perplexity-llm-responses-live`, `claude-llm-responses-live` |
-| **Local Pack, Reviews & 3×3 Geo-Grid (GEO)** | Serper + Local Falcon | `serper.google.serp.places`, `serper.google.serp.reviews`, `localfalcon.google.maps.rank` |
-| **GTM Ad Spy, Outreach & Community** | Crawl4AI + Tomba + Serper | `crawl4ai.meta-ads.library.advertiser`, `tomba.companies.emails.list`, `serper.google.serp.videos` |
-
-## Repository Structure
-- `dashboard/` — Editorial interactive web dashboard (`index.html`, `styles.css`, `app.js`, `data.js`)
-- `exports/ai-seo-dossier-standalone.html` — Single-file offline HTML bundle (email-attachment ready)
-- `exports/email-body.html` — Inline-CSS email-client-safe HTML executive summary
-- `reports/distropixel/` & `reports/seolittleton/` — All 12-step playbook markdown/CSV deliverables (`baseline.md`, `striking.csv`, `audit.md`, `keywords.csv`, `gaps.csv`, `ai-answers.md`, `brief.md`, `refresh.md`, `links.md`, `mentions.md`, `log.md`, `authority-aeo-geo.md`, `v2-backlinks-gtm-community.md`)
-- `reports/DATA-SOURCES.md` — Complete 23-endpoint & cost provenance ledger
-- `scripts/` — Reproducible Treg data collectors (`collect-free.mjs`, `collect-metered.mjs`, `collect-enriched.mjs`, `collect-v2.mjs`) and builders (`build-reports-and-data.mjs`, `build-exports.mjs`, `serve-dashboard.mjs`)
-
-## Refreshing Data
-```bash
-node scripts/collect-free.mjs
-node scripts/collect-metered.mjs
-node scripts/collect-enriched.mjs
-node scripts/collect-v2.mjs
-node scripts/build-reports-and-data.mjs
-node scripts/build-exports.mjs
-```
+[Earlier README and source-workflow history](docs/archive/README-before-hosted-beta.md) · [Production setup](docs/PRODUCTION.md) · [Source provenance](reports/DATA-SOURCES.md)

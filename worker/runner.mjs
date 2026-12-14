@@ -15,7 +15,7 @@ do{
  if(!job){if(process.argv.includes('--once'))break;await new Promise(r=>setTimeout(r,5000));continue;}
  const dir=path.join(base,job.id,job.lease_token);await mkdir(dir,{recursive:true});
  try{
-  for(const name of ['site','dashboard','reports','tool-ui','app-ui'])await cp(path.join(root,name),path.join(dir,name),{recursive:true});
+  for(const name of ['site','dashboard','reports','tool-ui','app-ui','tool'])await cp(path.join(root,name),path.join(dir,name),{recursive:true});
   await cp(path.join(root,'index.html'),path.join(dir,'index.html'));
   const env={...process.env,AUDIT_WORKSPACE:dir};for(const key of Object.keys(env))if(/^(SUPABASE_|TREG_|SMTP_|STRIPE_|RESEND_)/.test(key))delete env[key];
   await new Promise((accept,reject)=>{const child=spawn(process.execPath,[path.join(root,'scripts','build-product.mjs')],{cwd:root,env,windowsHide:true,stdio:['ignore','pipe','pipe']});let log='';child.stdout.on('data',b=>{log=(log+b).slice(-20000);});child.stderr.on('data',b=>{log=(log+b).slice(-20000);});const timer=setTimeout(()=>child.kill(),120000);child.once('error',e=>{clearTimeout(timer);reject(e);});child.once('exit',code=>{clearTimeout(timer);writeFile(path.join(dir,'build.log'),log).catch(()=>{});code===0?accept():reject(Error('Report build failed'));});});

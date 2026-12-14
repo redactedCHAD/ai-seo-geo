@@ -9,3 +9,9 @@ New Treg calls may cost money and connected Google data is account-specific. Rea
 `npm test` checks the output allowlist and original dashboard parity. `npm run doctor` checks local dependencies/Treg access without new research. The backend is gated; do not describe it as a completed public SaaS.
 
 Keep the provider orbit. Detailed playbook and source panels start collapsed; provider selection opens the playbook before focus and hash navigation. Subscription comparisons need dated vendor pricing links. Historical research spend is not hosted pricing.
+
+Customer dashboards live at `app-ui/report.html` and reuse `dashboard/styles.css` plus `dashboard/product-theme.css`: keep the original horizontal rail, metric ledger, panels and answer interactions. One website per customer dashboard; the account report library is separate. A refresh creates a new immutable job/artifact set. The version selector must preserve historical snapshots and show the latest completed audit without replacing older data.
+
+The temporary splash preview runs a public-data audit without signup, GSC, GA4 or private uploads. Its ticketed endpoints must remain isolated from authenticated customer reports. Keep guest abuse/spend limits separate from the owner super-user. Only service-assigned `research_admins` entries can bypass subscription/credit limits; never trust a client role or email field. Keep live billing off.
+
+`seogeogo.com` is registered but the Netlify URL remains the test deployment until DNS, redirects, OAuth return hosts and webhook origins are deliberately cut over. The current branded product README replaces the earlier mixed source/product document; historical content is preserved under `docs/archive/`.

@@ -1,3 +1,5 @@
+> Invited hosted beta / December 14: see [the current test flow and twelve-step scope](HOSTED-BETA.md). Stripe remains in test mode; live billing is off. Customer Google OAuth awaits Treg activation. Earlier release gates below are historical.
+
 # Current hosted build
 
 The December 13 implementation is documented in [HOSTED-PRODUCT-PLAN.md](HOSTED-PRODUCT-PLAN.md) and [TOOL.md](TOOL.md). A separate SEO GEO GO Supabase project, verified sign-in email, private account/report UI, normalized observations, sandbox billing and Netlify background collection now exist. Public paid collection remains gated. The sections below retain the earlier saved-report scaffold details; migration-applied and account-availability statements there describe that earlier release.

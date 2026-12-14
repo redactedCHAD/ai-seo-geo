@@ -1,7 +1,9 @@
+import {isAdmin} from '../admin.mjs';
 import {randomUUID} from 'node:crypto';
+import {betaTester} from '../beta.mjs';
 import {route,user,json,body,check} from '../app-runtime.mjs';import {parseUpload} from '../../tool/inputs.mjs';import {createHash} from 'node:crypto';
 export default async req=>route(req,['POST'],async()=>{
- const {client,owner}=await user(req),input=await body(req,2800000);
+ const {client,owner}=await user(req);const admin=await isAdmin(client,owner.id);if(!admin&&!betaTester(owner.email))return json({error:'CSV audit testing is limited to invited accounts.'},403);const input=await body(req,2800000);
  if(!['gsc','ga4'].includes(input.kind)||typeof input.bodyBase64!=='string'||!/^[A-Za-z0-9+/]*={0,2}$/.test(input.bodyBase64))return json({error:'Choose a GSC or GA4 CSV export.'},400);
  const buffer=Buffer.from(input.bodyBase64,'base64');if(!buffer.length||buffer.length>2000000)return json({error:'CSV files must be 2 MB or smaller for the hosted beta.'},400);
  let parsed;try{parsed=parseUpload(new TextDecoder('utf-8',{fatal:true}).decode(buffer),input.kind);}catch(e){return json({error:e.message},400);}

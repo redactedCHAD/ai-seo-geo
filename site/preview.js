@@ -1,0 +1,7 @@
+const form=document.getElementById('publicReportForm'),button=document.getElementById('publicReportSubmit'),status=document.getElementById('publicReportStatus');
+if(form){
+ fetch('/api/app/config').then(r=>r.json()).then(c=>{if(!c.previewEnabled){button.disabled=true;status.textContent='The temporary preview is closed. Explore a saved audit below.';}}).catch(()=>{});
+ form.addEventListener('submit',async event=>{event.preventDefault();button.disabled=true;button.textContent='Starting your report…';status.textContent='Collecting public website evidence. Your dashboard will open with live progress.';const url=document.getElementById('publicReportUrl').value.trim(),key='preview-request:'+url;let requestKey=sessionStorage.getItem(key);if(!requestKey){requestKey=crypto.randomUUID();sessionStorage.setItem(key,requestKey);}
+  try{const r=await fetch('/api/preview/start',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url,requestKey,company:document.getElementById('publicReportCompany').value})}),data=await r.json();if(!r.ok)throw Error(data.error||'The report could not start.');sessionStorage.removeItem(key);const destination=new URL(data.url,location.origin),id=destination.searchParams.get('preview'),ticket=new URLSearchParams(destination.hash.slice(1)).get('access');if(id&&ticket){sessionStorage.setItem('preview:'+id,ticket);destination.hash='';}location.assign(destination.href);}catch(error){status.textContent=error.message;button.disabled=false;button.textContent='Get Report ↗';}
+ });
+}

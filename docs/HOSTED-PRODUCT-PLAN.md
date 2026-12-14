@@ -1,3 +1,5 @@
+> Invited hosted beta / December 14: see [the current test flow and twelve-step scope](HOSTED-BETA.md). Stripe remains in test mode; live billing is off. Customer Google OAuth awaits Treg activation. Earlier release gates below are historical.
+
 # SEO GEO GO hosted production plan
 
 Decisions confirmed December 13, 2026: retain the orbit splash; use a separate Supabase project; Solo $99/month with 4 report/refresh credits; Agency $249/month with 20; a 7-day, one-report trial requiring a card and verified email. A full refresh consumes one credit just like a new report. No automatic background refresh that unexpectedly consumes credits.
