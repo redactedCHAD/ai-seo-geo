@@ -9,7 +9,7 @@ function initialize() {
  let geometry;
  function measure(){geometry=orbitGeometry(stage.clientWidth,stage.clientHeight,compact.matches);paint();}
  function paint(){if(layout!=='orbit'||!geometry)return;nodes.forEach((node,i)=>{const p=orbitPoint(i,nodes.length,angle,geometry,compact.matches);node.style.transform=`translate3d(${p.x}px,${p.y}px,0) translate(-50%,-50%) scale(${p.scale}) rotate(${p.tilt}deg)`;node.style.zIndex=String(p.z);});}
- const running=()=>!paused&&!hovered&&!focused&&!drag&&visible&&!document.hidden&&layout==='orbit';
+ const running=()=>!transitioning&&!paused&&!hovered&&!focused&&!drag&&visible&&!document.hidden&&layout==='orbit';
  function tick(now){frame=0;const dt=last?(now-last)/1000:0;last=now;if(running()){({angle,velocity}=inertiaStep(angle,velocity,dt));paint();schedule();}}
  function schedule(){if(running()&&!frame){last=performance.now();frame=requestAnimationFrame(tick);}}
  function stop(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;}
@@ -19,20 +19,32 @@ function initialize() {
  layoutToggle?.addEventListener('click',async()=>{
   if(transitioning)return;
   transitioning=true;stop();velocity=0;
-  const before=nodes.map(node=>node.getBoundingClientRect()),oldHeight=hero.getBoundingClientRect().height;
+  const capture=node=>({rect:node.getBoundingClientRect(),width:node.offsetWidth,height:node.offsetHeight,matrix:new DOMMatrix(getComputedStyle(node).transform)});
+  const before=nodes.map(capture),copy=hero.querySelector('.hero-copy'),oldCopy=copy.getBoundingClientRect(),oldHeight=hero.getBoundingClientRect().height;
   layout=layout==='orbit'?'grid':'orbit';hero.dataset.layout=layout;
   layoutToggle.setAttribute('aria-pressed',String(layout==='grid'));
   layoutToggle.setAttribute('aria-label',layout==='grid'?'Arrange sources in an orbit':'Arrange sources in rows');
   layoutToggle.title=layout==='grid'?'Return to orbit':'Arrange sources in rows';
+  if(layout==='grid')nodes.forEach(node=>node.style.removeProperty('transform'));
   measure();
   if(!reduced.matches){
-   const after=nodes.map(node=>node.getBoundingClientRect()),newHeight=hero.getBoundingClientRect().height;
+   const after=nodes.map(capture),newCopy=copy.getBoundingClientRect(),newHeight=hero.getBoundingClientRect().height;
+   const timing={duration:1100,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'};
+   hero.classList.add('is-transitioning');
    const animations=nodes.map((node,i)=>{
     const a=before[i],b=after[i];
-    return node.animate([{translate:`${a.x+a.width/2-b.x-b.width/2}px ${a.y+a.height/2-b.y-b.height/2}px`,scale:String(a.width/b.width)},{translate:'0px 0px',scale:'1'}],{duration:760,delay:i*17,easing:'cubic-bezier(.22,1,.36,1)'});
+    const x=a.rect.x+a.rect.width/2-b.rect.x-b.rect.width/2+b.matrix.e,y=a.rect.y+a.rect.height/2-b.rect.y-b.rect.height/2+b.matrix.f;
+    const sx=a.width/b.width,sy=a.height/b.height,m=a.matrix;
+    const from=`matrix(${m.a*sx},${m.b*sx},${m.c*sy},${m.d*sy},${x},${y})`;
+    return node.animate([{transform:from},{transform:b.matrix.toString()}],timing);
    });
-   animations.push(hero.animate([{height:oldHeight+'px'},{height:newHeight+'px'}],{duration:800,easing:'cubic-bezier(.22,1,.36,1)'}));
+   animations.push(copy.animate([{translate:`${oldCopy.x-newCopy.x}px ${oldCopy.y-newCopy.y}px`},{translate:'0px 0px'}],timing));
+   // Move the content below as one surface, without resizing the orbit geometry every frame.
+   const following=[...hero.parentElement.children].filter(node=>node!==hero&&Boolean(hero.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING));
+   const footer=document.querySelector('body>.footer');if(footer)following.push(footer);
+   following.forEach(node=>animations.push(node.animate([{translate:`0px ${oldHeight-newHeight}px`},{translate:'0px 0px'}],timing)));
    await Promise.allSettled(animations.map(animation=>animation.finished));
+   animations.forEach(animation=>animation.cancel());hero.classList.remove('is-transitioning');
   }
   transitioning=false;update();
  });
@@ -59,7 +71,7 @@ function initialize() {
  // The document always keeps normal vertical scrolling. Pausing never blocks source selection.
  document.addEventListener('visibilitychange',()=>{document.hidden?stop():schedule();});
  reduced.addEventListener('change',()=>{paused=reduced.matches;velocity=0;update();});
- const resize=new ResizeObserver(measure);resize.observe(stage);compact.addEventListener('change',measure);
+ const resize=new ResizeObserver(()=>{if(!transitioning)measure();});resize.observe(stage);compact.addEventListener('change',measure);
  const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visible?schedule():stop();},{threshold:.05});observer.observe(hero);
  measure();update();
 }
