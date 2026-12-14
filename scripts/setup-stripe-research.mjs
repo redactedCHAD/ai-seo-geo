@@ -1,0 +1,13 @@
+// Explicit sandbox setup. Never creates live prices or takes payment.
+import {readFile,writeFile} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import Stripe from 'stripe';
+const root=fileURLToPath(new URL('..',import.meta.url));try{process.loadEnvFile(path.join(root,'.env'));}catch(e){if(e.code!=='ENOENT')throw e;}
+if(!process.argv.includes('--test-only')||!process.env.STRIPE_SECRET_KEY?.startsWith('sk_test_'))throw Error('Use --test-only and a sandbox STRIPE_SECRET_KEY in the ignored .env.');
+const stripe=new Stripe(process.env.STRIPE_SECRET_KEY,{apiVersion:'2026-11-18.endive'});const existing=await stripe.products.search({query:"metadata['product']:'seogeogo' AND active:'true'",limit:1});const product=existing.data[0]||await stripe.products.create({name:'SEO GEO GO',description:'Search, AI-answer and local research reports',metadata:{product:'seogeogo'}},{idempotencyKey:'seogeogo-product-v1'});
+const prices={};for(const [plan,amount,credits]of [['solo',9900,4],['agency',24900,20]]){const lookup='seogeogo_'+plan+'_monthly_v1';const old=await stripe.prices.list({lookup_keys:[lookup],active:true,limit:1});const price=old.data[0]||await stripe.prices.create({product:product.id,currency:'usd',unit_amount:amount,recurring:{interval:'month'},lookup_key:lookup,nickname:`${plan}: ${credits} reports / month`,metadata:{product:'seogeogo',plan,credits:String(credits)}},{idempotencyKey:lookup});if(price.livemode||price.unit_amount!==amount)throw Error('Unexpected price configuration');prices['STRIPE_PRICE_RESEARCH_'+plan.toUpperCase()]=price.id;}
+const portalConfigs=await stripe.billingPortal.configurations.list({limit:100});const portal=portalConfigs.data.find(p=>p.metadata?.product==='seogeogo'&&p.active)||await stripe.billingPortal.configurations.create({business_profile:{headline:'SEO GEO GO — your plan and billing',privacy_policy_url:'https://seogeogo.netlify.app/privacy/'},features:{invoice_history:{enabled:true},payment_method_update:{enabled:true},subscription_cancel:{enabled:true,mode:'at_period_end'}},metadata:{product:'seogeogo'}});prices.STRIPE_RESEARCH_PORTAL_CONFIG=portal.id;
+let env='';try{env=await readFile(path.join(root,'.env'),'utf8');}catch(e){if(e.code!=='ENOENT')throw e;}
+for(const [key,value]of Object.entries(prices)){const line=key+'='+value;env=new RegExp('^'+key+'=.*$','m').test(env)?env.replace(new RegExp('^'+key+'=.*$','m'),line):env+'\n'+line;}
+await writeFile(path.join(root,'.env'),env.trim()+'\n');console.log('SEO GEO GO sandbox products/prices configured: Solo $99/4, Agency $249/20. No payment taken.');

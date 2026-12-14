@@ -1,0 +1,43 @@
+{
+  "project_id": "seogeogo",
+  "auth": {
+    "site_url": "https://seogeogo.netlify.app/app/",
+    "additional_redirect_urls": [
+      "https://seogeogo.netlify.app/app/"
+    ],
+    "minimum_password_length": 12,
+    "enable_anonymous_sign_ins": false,
+    "email": {
+      "enabled": true,
+      "enable_confirmations": true,
+      "double_confirm_changes": true,
+      "max_frequency": "1m",
+      "smtp": {
+        "enabled": true,
+        "host": "smtp.resend.com",
+        "port": 465,
+        "user": "resend",
+        "pass": "env(RESEND_API_KEY)",
+        "admin_email": "seogeogo@seolittleton.com",
+        "sender_name": "SEO GEO GO"
+      },
+      "template": {
+        "confirmation": {
+          "subject": "Confirm your SEO GEO GO email",
+          "content_path": "./supabase/templates/confirmation.html"
+        },
+        "magic_link": {
+          "subject": "Sign in to SEO GEO GO",
+          "content_path": "./supabase/templates/magic_link.html"
+        },
+        "recovery": {
+          "subject": "Reset your SEO GEO GO password",
+          "content_path": "./supabase/templates/recovery.html"
+        }
+      }
+    },
+    "rate_limit": {
+      "email_sent": 30
+    }
+  }
+}

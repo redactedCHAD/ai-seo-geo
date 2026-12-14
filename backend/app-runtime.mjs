@@ -1,0 +1,13 @@
+import {createClient} from '@supabase/supabase-js';
+import Stripe from 'stripe';
+export const plans={solo:{name:'Solo',amount:9900,credits:4,price:()=>process.env.STRIPE_PRICE_RESEARCH_SOLO},agency:{name:'Agency',amount:24900,credits:20,price:()=>process.env.STRIPE_PRICE_RESEARCH_AGENCY}};
+export const origin=()=>process.env.APP_ORIGIN||'https://seogeogo.netlify.app';
+export const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+export const check=result=>{if(result.error)throw Error(result.error.message);return result.data;};
+export function db(){if(!process.env.SUPABASE_URL||!process.env.SUPABASE_SERVICE_ROLE_KEY)throw Object.assign(Error('The separate SEO GEO GO database is not connected yet.'),{status:503});return createClient(process.env.SUPABASE_URL,process.env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false}});}
+export const stripe=()=>{if(!process.env.STRIPE_SECRET_KEY)throw Object.assign(Error('Billing is not configured yet.'),{status:503});return new Stripe(process.env.STRIPE_SECRET_KEY,{apiVersion:'2026-11-18.endive'});};
+export async function user(req){const bearer=req.headers.get('authorization')?.match(/^Bearer (.+)$/)?.[1];if(!bearer)throw Object.assign(Error('Sign in to continue.'),{status:401});const client=db();const {data,error}=await client.auth.getUser(bearer);if(error||!data.user)throw Object.assign(Error('Your session has expired.'),{status:401});if(!data.user.email_confirmed_at)throw Object.assign(Error('Verify your email before starting a trial or audit.'),{status:403});return {client,owner:data.user};}
+export async function body(req,maxBytes=16384){const s=await req.text();if(Buffer.byteLength(s)>maxBytes)throw Object.assign(Error('Request too large.'),{status:413});try{return JSON.parse(s||'{}');}catch{throw Object.assign(Error('Invalid JSON.'),{status:400});}}
+export async function route(req,methods,fn){if(!methods.includes(req.method))return json({error:'Method not allowed.'},405);try{if(req.method!=='GET'&&req.headers.get('origin')!==origin())return json({error:'Origin not allowed.'},403);return await fn();}catch(e){if(!e.status)console.error(JSON.stringify({event:'app_request_failed',path:new URL(req.url).pathname,code:e.code||null,message:String(e.message||'Unknown error').replace(/(?:sk_test_|sk_live_|sb_secret_|re_)[A-Za-z0-9_-]{10,}/g,'[REDACTED]')}));return json({error:e.status?e.message:'The request could not complete. Check server configuration.'},e.status||500);}}
+export const subPeriod=sub=>sub.current_period_end??sub.items?.data?.[0]?.current_period_end;
+export const iso=value=>value?new Date(value*1000).toISOString():null;

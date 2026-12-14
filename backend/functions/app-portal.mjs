@@ -1,0 +1,3 @@
+import {route,user,json,stripe,origin,check} from '../app-runtime.mjs';
+export default async req=>route(req,['POST'],async()=>{const {client,owner}=await user(req);const sub=check(await client.from('research_subscriptions').select('stripe_customer_id').eq('owner_id',owner.id).maybeSingle());if(!sub?.stripe_customer_id)return json({error:'No billing account exists yet.'},404);if(!process.env.STRIPE_RESEARCH_PORTAL_CONFIG)return json({error:'The dedicated billing portal is not configured yet.'},503);const session=await stripe().billingPortal.sessions.create({configuration:process.env.STRIPE_RESEARCH_PORTAL_CONFIG,customer:sub.stripe_customer_id,return_url:origin()+'/app/'});return json({url:session.url});});
+export const config={path:'/api/app/portal'};

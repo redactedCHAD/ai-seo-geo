@@ -2,7 +2,7 @@
 
 The current splash leads with **Big insights. Smaller stack.** It promotes search, AI-answer and local research in one workflow, preserves the provider orbit, and puts API routes, sample costs and the 12-step process behind expandable details. Selecting an orbit source opens the playbook automatically.
 
-The December 13, 2026 comparison links selected monthly plans: [Semrush SEO](https://www.semrush.com/pricing/seo-ai-search/) at $139 and [Ahrefs Lite](https://ahrefs.com/pricing) at $129. Lower-cost/free plans exist, limits differ, and these suites are comparison examples rather than connected sources. Historical $0.7984 provider spend is not retail pricing; hosted pricing remains in development.
+The December 13, 2026 comparison links selected monthly plans: [Semrush SEO](https://www.semrush.com/pricing/seo-ai-search/) at $139 and [Ahrefs Lite](https://ahrefs.com/pricing) at $129. Lower-cost/free plans exist, limits differ, and these suites are comparison examples rather than connected sources. Historical $0.7984 provider spend is not retail pricing; planned hosted beta pricing is $99/month for 4 reports or refreshes and $249/month for 20. A 7-day trial includes one report and requires a verified email and card; checkout stays closed until hosted fulfillment passes verification.
 
 The current **Signal Arrow** identity uses original geometric vector artwork inspired by the supplied reference. Assets: [standalone icon](site/icon.svg), [yellow app icon](site/mark.svg), [spell-out wordmark](site/wordmark.svg), [horizontal lockup](site/logo.svg). See [brand notes](site/BRAND.md). The earlier globe identity is retained under `site/brand-v1/`; mentions of it below describe the earlier release.
 
@@ -31,7 +31,9 @@ The original collectors and all eleven dashboard tab groups are retained. Machin
 
 ## Production foundation
 
-The installed stack is Node + a static Netlify build, with Supabase client dependencies for gated server API handlers. A separate durable job queue migration, ownership RLS, private output storage, idempotent enqueue, completion fencing, a saved-report worker and 60-second signed downloads are scaffolded. They are not connected to hosted credentials or enabled for public customer jobs. Fresh metered collection remains an explicit operator command.
+Run the private URL/CSV/Google research workspace with `npm run dev:tool` at http://127.0.0.1:4183/tool/. It retains raw evidence, exact CSV bytes and rows, indexed observations, findings and report versions in private SQLite. Print/save PDF, Markdown and evidence archive exports are available. See [tool setup and scope](docs/TOOL.md).
+
+A dedicated SEO GEO GO Supabase project is connected with RLS and private Storage; a complete local research archive has been synced and backed up. The hosted `/app/` adds verified-email accounts, profiles, a report library and gated Stripe billing. Solo is $99/4 and Agency $249/20, with a one-report, seven-day card-required trial. Sandbox products and a dedicated webhook are configured; public checkout remains disabled. The durable research worker uses fenced claims and private checkpoints, and never automatically replays an uncertain billed call. A real Netlify background audit, sign-in delivery, private dashboard/PDF flow and sandbox trial/cancellation fulfillment have been verified. Customer Google OAuth, full metered research parity and public paid checkout remain release gates. Numeric observations are indexed in Supabase as well as retained in the complete raw archive. See the [hosted production plan](docs/HOSTED-PRODUCT-PLAN.md).
 
 Read [production setup and remaining gates](docs/PRODUCTION.md) before enabling refreshes or hosted jobs. The original Google Search Console and Analytics integrations require authorized property access; the source workflow's two configured properties do not become a general public audit service merely by being hosted.
 

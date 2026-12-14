@@ -1,3 +1,7 @@
+# Current hosted build
+
+The December 13 implementation is documented in [HOSTED-PRODUCT-PLAN.md](HOSTED-PRODUCT-PLAN.md) and [TOOL.md](TOOL.md). A separate SEO GEO GO Supabase project, verified sign-in email, private account/report UI, normalized observations, sandbox billing and Netlify background collection now exist. Public paid collection remains gated. The sections below retain the earlier saved-report scaffold details; migration-applied and account-availability statements there describe that earlier release.
+
 # SEO GEO GO production setup
 
 Current splash update, December 13, 2026: the provider orbit is retained. Outcome-led copy explains the research model before technical details. The complete playbook and source/cost ledger start collapsed; source selection opens the playbook. The build renders the existing 23-entry ledger safely, omitting the irrelevant remaining-credit line. Optional API routes use nested disclosures.

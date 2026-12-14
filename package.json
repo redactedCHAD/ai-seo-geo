@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "build": "node scripts/build-product.mjs",
@@ -12,14 +12,21 @@
     "test": "node --test tests/*.test.mjs",
     "doctor": "node scripts/doctor.mjs",
     "refresh": "node scripts/refresh.mjs",
-    "worker": "node --env-file=.env worker/runner.mjs"
+    "worker": "node --env-file=.env worker/runner.mjs",
+    "predev:tool": "node scripts/build-product.mjs",
+    "dev:tool": "node tool/server.mjs",
+    "dataset:backup": "node tool/backup.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
+    "csv-parse": "^7.0.3",
     "marked": "^18.4.1",
-    "sanitize-html": "^2.18.2"
+    "parse5": "^8.1.1",
+    "sanitize-html": "^2.18.2",
+    "stripe": "^23.3.0"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.6.3"
+    "@electric-sql/pglite": "^0.6.3",
+    "esbuild": "^0.28.2"
   }
 }
