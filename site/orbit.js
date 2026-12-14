@@ -14,6 +14,28 @@ function initialize() {
  function schedule(){if(running()&&!frame){last=performance.now();frame=requestAnimationFrame(tick);}}
  function stop(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;}
  function update(){hero.dataset.motion=paused?'paused':'running';if(running())schedule();else stop();}
+ const layoutToggle=document.getElementById('orbitLogoToggle');
+ let transitioning=false;
+ layoutToggle?.addEventListener('click',async()=>{
+  if(transitioning)return;
+  transitioning=true;stop();velocity=0;
+  const before=nodes.map(node=>node.getBoundingClientRect()),oldHeight=hero.getBoundingClientRect().height;
+  layout=layout==='orbit'?'grid':'orbit';hero.dataset.layout=layout;
+  layoutToggle.setAttribute('aria-pressed',String(layout==='grid'));
+  layoutToggle.setAttribute('aria-label',layout==='grid'?'Arrange sources in an orbit':'Arrange sources in rows');
+  layoutToggle.title=layout==='grid'?'Return to orbit':'Arrange sources in rows';
+  measure();
+  if(!reduced.matches){
+   const after=nodes.map(node=>node.getBoundingClientRect()),newHeight=hero.getBoundingClientRect().height;
+   const animations=nodes.map((node,i)=>{
+    const a=before[i],b=after[i];
+    return node.animate([{translate:`${a.x+a.width/2-b.x-b.width/2}px ${a.y+a.height/2-b.y-b.height/2}px`,scale:String(a.width/b.width)},{translate:'0px 0px',scale:'1'}],{duration:760,delay:i*17,easing:'cubic-bezier(.22,1,.36,1)'});
+   });
+   animations.push(hero.animate([{height:oldHeight+'px'},{height:newHeight+'px'}],{duration:800,easing:'cubic-bezier(.22,1,.36,1)'}));
+   await Promise.allSettled(animations.map(animation=>animation.finished));
+  }
+  transitioning=false;update();
+ });
  stage.addEventListener('pointerover',event=>{if(event.target.closest('.orbit-source')){hovered=true;stop();}});
  stage.addEventListener('pointerout',event=>{if(!event.relatedTarget?.closest?.('.orbit-source')){hovered=false;schedule();}});
  stage.addEventListener('focusin',()=>{focused=nodes.some(node=>node.matches(':focus-visible'));if(focused)stop();});
