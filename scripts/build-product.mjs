@@ -7,7 +7,11 @@ const root=path.resolve(process.env.AUDIT_WORKSPACE||fileURLToPath(new URL('..',
 const out=path.join(root,'publish');
 if(path.dirname(out)!==path.resolve(root)||path.basename(out)!=='publish')throw Error('Invalid publish path');
 await fs.rm(out,{recursive:true,force:true});await fs.mkdir(out,{recursive:true});
-for(const file of ['index.html'])await fs.copyFile(path.join(root,file),path.join(out,file));
+const landing=await fs.readFile(path.join(root,'index.html'),'utf8');
+const ledger=await fs.readFile(path.join(root,'reports/DATA-SOURCES.md'),'utf8');
+const publicLedger=ledger.replace(/\s*\(\$[\d.]+ remaining of \$[\d.]+ credit\)/,'');
+const ledgerHtml=sanitize(marked.parse(publicLedger)).replace(/<h1>/g,'<h3>').replace(/<\/h1>/g,'</h3>');
+await fs.writeFile(path.join(out,'index.html'),landing.replace('<!-- SOURCE_LEDGER -->',ledgerHtml));
 await fs.cp(path.join(root,'site'),path.join(out,'site'),{recursive:true});
 await fs.cp(path.join(root,'dashboard'),path.join(out,'dashboard'),{recursive:true});
 const raw=await fs.readFile(path.join(root,'dashboard/data.js'),'utf8');

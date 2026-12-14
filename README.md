@@ -1,6 +1,12 @@
 # SEO GEO GO
 
-A second zer0shot product, styled to match Pathworthy: cream, yellow and black with a wordmark with a globe only for the final O in GO. The public product includes a separate splash, the complete original DistroPixel and SEO Littleton dashboards, two styled findings reports, Markdown/CSV handoffs, standalone offline dashboards and an email-safe summary.
+The current splash leads with **Big insights. Smaller stack.** It promotes search, AI-answer and local research in one workflow, preserves the provider orbit, and puts API routes, sample costs and the 12-step process behind expandable details. Selecting an orbit source opens the playbook automatically.
+
+The December 13, 2026 comparison links selected monthly plans: [Semrush SEO](https://www.semrush.com/pricing/seo-ai-search/) at $139 and [Ahrefs Lite](https://ahrefs.com/pricing) at $129. Lower-cost/free plans exist, limits differ, and these suites are comparison examples rather than connected sources. Historical $0.7984 provider spend is not retail pricing; hosted pricing remains in development.
+
+The current **Signal Arrow** identity uses original geometric vector artwork inspired by the supplied reference. Assets: [standalone icon](site/icon.svg), [yellow app icon](site/mark.svg), [spell-out wordmark](site/wordmark.svg), [horizontal lockup](site/logo.svg). See [brand notes](site/BRAND.md). The earlier globe identity is retained under `site/brand-v1/`; mentions of it below describe the earlier release.
+
+A second zer0shot product, styled to match Pathworthy: cream, yellow and black with a bold geometric identity. The public product includes a separate splash, the complete original DistroPixel and SEO Littleton dashboards, two styled findings reports, Markdown/CSV handoffs, standalone offline dashboards and an email-safe summary.
 
 Live product: https://seogeogo.netlify.app
 
@@ -31,7 +37,7 @@ Read [production setup and remaining gates](docs/PRODUCTION.md) before enabling 
 
 ## Brand and source
 
-`site/wordmark.svg` contains the outlined SEO GEO GO wordmark with a globe only for the final O in GO; `site/mark.svg` is the compact yellow globe mark. DM Sans is self-hosted with its OFL license. Small provider identification icons are served locally, with English role descriptions; they do not imply partnership.
+`site/wordmark.svg` contains the bold outlined SEO GEO GO spell-out; `site/mark.svg` is the compact yellow Signal Arrow. The standalone monochrome symbol is `site/icon.svg` and the combined lockup is `site/logo.svg`. DM Sans is self-hosted with its OFL license. Small provider identification icons are served locally, with English role descriptions; they do not imply partnership.
 
 The existing source documentation below is retained for the audit's data provenance. Source prices describe the recorded sample, not retail pricing or a new-run cost cap.
 

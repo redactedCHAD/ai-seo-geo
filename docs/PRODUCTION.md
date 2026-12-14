@@ -1,5 +1,9 @@
 # SEO GEO GO production setup
 
+Current splash update, December 13, 2026: the provider orbit is retained. Outcome-led copy explains the research model before technical details. The complete playbook and source/cost ledger start collapsed; source selection opens the playbook. The build renders the existing 23-entry ledger safely, omitting the irrelevant remaining-credit line. Optional API routes use nested disclosures.
+
+The dated comparison uses selected Semrush SEO ($139/month) and Ahrefs Lite ($129/month) plans from their official pricing pages. It does not claim identical functionality, cheapest available plans, or those vendors as integrations. Do not infer hosted pricing from historical metered spend. The new identity is Signal Arrow with a bold spell-out; older globe-brand references below are historical.
+
 ## Shipped product surfaces
 
 A separate Netlify splash, the original complete interactive dashboard for both saved properties, two styled report dossiers, downloadable Markdown/CSV and standalone offline HTML dashboards. The cream, yellow and black visual system follows Pathworthy, with a separate wordmark with a globe only for the final O in GO. Provider-logo tooltips explain the role of every core connector. The source guide documents the ten core research areas and all 21 expanded AI capabilities supplied for this product.

@@ -23,15 +23,17 @@
  const status=document.getElementById('playbookSelection'),clear=document.getElementById('clearSource');
  function reset(){document.querySelectorAll('.playbook-step').forEach(card=>card.classList.remove('is-related'));status.textContent='A connected process, from baseline to next move.';clear.hidden=true;document.getElementById('relatedSteps').replaceChildren();}
  window.followAuditSource=(id,name)=>{
+  document.getElementById("playbookDetails").open=true;
   const selected=sourceSteps[id]||[];
   document.querySelectorAll('.playbook-step').forEach(card=>card.classList.toggle('is-related',selected.includes(Number(card.dataset.step))));
   status.textContent=`Following ${name} · ${selected.length===12?'all twelve steps':selected.length+' related '+(selected.length===1?'step':'steps')}`;
   document.getElementById('relatedSteps').innerHTML=selected.map(n=>`<a href="#playbook-step-${n}" aria-label="Go to step ${n}">${String(n).padStart(2,'0')}</a>`).join('');clear.hidden=false;
  };
  clear.addEventListener('click',reset);
+ if(/^#playbook-step-\d+$/.test(location.hash))document.getElementById('playbookDetails').open=true;
  // Native anchors retain shareable URLs. Focus follows the visual scroll for keyboard users.
  document.addEventListener('click',event=>{
   const link=event.target.closest('a[href^="#playbook-step-"]');if(!link)return;
-  const card=document.getElementById(link.hash.slice(1));if(card)card.focus({preventScroll:true});
+  const card=document.getElementById(link.hash.slice(1));if(card){document.getElementById("playbookDetails").open=true;card.focus({preventScroll:true});}
  });
 })();
