@@ -9,7 +9,7 @@
 
 # SEO GEO GO
 
-**Search, AI-answer and local research—organized into a twelve-step dashboard for one website.**
+**All the data. One subscription.** Search, AI-answer and local research—organized into a twelve-step dashboard for one website.
 
 SEO GEO GO combines targeted provider data, website evidence and reviewable recommendations so you can see what deserves attention and hand the work to your marketer, developer, Codex or Claude Code. You do not need a separate dashboard subscription for every provider the workflow queries.
 
@@ -28,6 +28,8 @@ SEO GEO GO combines targeted provider data, website evidence and reviewable reco
 Temporary previews run through December 21, 2026 unless extended or disabled. They currently allow up to 25 HTML pages, three requests per network per day, six reports per day across the preview, and a separate bounded research allowance. Availability and source coverage vary; missing results stay visible.
 
 ## The product
+
+The splash is written for solo SEOs, digital marketers and small agencies: an orbit-led URL entry, two audience use cases, three steps, real report evidence, handoffs and pricing. The full playbook, AI capabilities, subscription comparisons and endpoint/cost details are expandable.
 
 - **One site per dashboard.** The customer dashboard uses the reference dashboard’s cream/yellow/black design, horizontal step rail, six-metric strip, evidence panels and expandable five-engine answer matrix. Your report library is a separate page.
 - **A plan backed by sources.** Inspect actual requests and retained responses, collection dates, provider call IDs and the evidence behind findings. Unknown values are not converted into zero scores.

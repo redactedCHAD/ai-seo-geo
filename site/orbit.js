@@ -5,7 +5,6 @@ function initialize() {
  const nodes=Array.from(stage.querySelectorAll('.orbit-source'));if(!nodes.length)return;
  stage.dataset.ready='true';
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'),compact=matchMedia('(max-width: 700px)');
- const pause=document.getElementById('orbitPause');
  let angle=.10,velocity=0,frame=0,last=0,paused=reduced.matches,visible=true,hovered=false,focused=false,layout='orbit',drag=null,suppressClick=false;
  let geometry;
  function measure(){geometry=orbitGeometry(stage.clientWidth,stage.clientHeight,compact.matches);paint();}
@@ -14,14 +13,7 @@ function initialize() {
  function tick(now){frame=0;const dt=last?(now-last)/1000:0;last=now;if(running()){({angle,velocity}=inertiaStep(angle,velocity,dt));paint();schedule();}}
  function schedule(){if(running()&&!frame){last=performance.now();frame=requestAnimationFrame(tick);}}
  function stop(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;}
- function update(){pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?'Resume orbit motion':'Pause orbit motion');pause.querySelector('span').textContent=paused?'Resume':'Pause';hero.dataset.motion=paused?'paused':'running';if(running())schedule();else stop();}
- pause.addEventListener('click',()=>{paused=!paused;update();});
- document.querySelectorAll('[data-orbit-layout]').forEach(button=>button.addEventListener('click',()=>{
-  layout=button.dataset.orbitLayout;hero.dataset.layout=layout;
-  hero.querySelector('.orbit-hint').textContent=layout==='orbit'?'Drag to orbit · Select a source to follow its role':'Select a source to follow its playbook steps';
-  document.querySelectorAll('[data-orbit-layout]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
-  pause.disabled=layout==='grid';velocity=0;measure();update();
- }));
+ function update(){hero.dataset.motion=paused?'paused':'running';if(running())schedule();else stop();}
  stage.addEventListener('pointerover',event=>{if(event.target.closest('.orbit-source')){hovered=true;stop();}});
  stage.addEventListener('pointerout',event=>{if(!event.relatedTarget?.closest?.('.orbit-source')){hovered=false;schedule();}});
  stage.addEventListener('focusin',()=>{focused=nodes.some(node=>node.matches(':focus-visible'));if(focused)stop();});

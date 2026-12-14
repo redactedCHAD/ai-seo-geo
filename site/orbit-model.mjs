@@ -2,8 +2,8 @@
 export function orbitGeometry(width, height, compact = false) {
   return {
     cx: width / 2, cy: height / 2,
-    rx: Math.max(72, width / 2 - (compact ? 37 : 83)),
-    ry: Math.max(72, height / 2 - (compact ? 39 : 67)),
+    rx: Math.max(72, width / 2 - (compact ? 46 : 91)),
+    ry: Math.max(72, height / 2 - (compact ? 46 : 103)),
   };
 }
 export function orbitPoint(index, count, angle, geometry, compact = false) {
