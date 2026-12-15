@@ -41,9 +41,9 @@ export async function runFullAudit(store,id,plan,{collectBase=runAudit,call:tran
   if(reserved+call.reserve>c.budget+1e-9){skip('The accepted research reservation would be exceeded.');completed++;return;}
   reserved+=call.reserve;
   if(call.catalog&&!catalogues.has(call.endpoint)){catalogues.set(call.endpoint,true);const e=store.begin(id,'catalog',call.endpoint,{quotedAt:plan.createdAt});store.finish(e,{body:call.catalog});}
-  store.progress={phase:'research',done:completed,total:calls.length,current:call.label};
+  store.progress={phase:'research',done:completed,total:calls.length,current:call.label,source:call.source,key:call.key,engine:call.engine||null};
   const result=await transport(store,id,call.source,call.endpoint,{body:call.body,query:call.query,method:call.method,estimate:call.expected,ceiling:call.ceiling,timeout:call.key.startsWith('lighthouse-')?150000:90000});
-  external.push({...call,result});completed++;store.progress={phase:'research',done:completed,total:calls.length,current:call.label};
+  external.push({...call,result});completed++;store.progress={phase:'research',done:completed,total:calls.length,current:call.label,source:call.source,key:call.key,engine:call.engine||null};
  }
  await mapLimit(calls.filter(x=>!x.deferred),3,collect);
  await mapLimit(calls.filter(x=>x.deferred?.kind==='review'),2,collect);
