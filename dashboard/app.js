@@ -1395,7 +1395,7 @@
     const site = DATA.sites[state.mode];
     let html = '';
 
-    if (state.tab === 'overview') html = renderOverview(site);
+    if (state.tab === 'overview') html = renderOverview(site)+(window.SEOGEO_UI?.searchCards(site.step1.daily)||'');
     else if (state.tab === 'step1') html = renderStep1(site);
     else if (state.tab === 'step2') html = renderStep2(site);
     else if (state.tab === 'step3') html = renderStep3(site);

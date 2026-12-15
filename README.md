@@ -37,6 +37,7 @@ The splash is written for solo SEOs, digital marketers and small agencies: an or
 - **Useful handoffs.** Print/save the styled PDF, download the complete Markdown dossier, keep an offline HTML report, or export the original evidence archive. Copy briefs and draft sections directly from the dashboard.
 - **Private account evidence.** Select your own matching Google properties or upload GSC/GA4 CSV exports. Customer Google requests never fall back to the operator’s accounts.
 - **A growing research dataset.** Exact collected response bytes, CSV bytes/rows, metrics, findings and report versions are retained locally and in the separate Supabase project.
+- **Purposeful interactions.** Hold to start a reviewed audit, switch optional drafting, inspect contextual popovers, select earlier snapshots, and read live meters, credit rings, Spark Bars and Heat Cells. [Interaction guide](docs/UI-SYSTEM.md).
 
 ```mermaid
 flowchart LR
@@ -146,7 +147,7 @@ Collection is bounded. **All collected data is retained**; this does not mean ev
 
 ## Current verification
 
-- **20 automated tests passed**, covering original example parity, private output boundaries, RLS, trial credits/refunds, super-user exemption, guest limits, ticket checks, source escaping and provider request/privacy bounds.
+- **24 automated tests passed**, covering original example parity, private output boundaries, RLS, trial credits/refunds, super-user exemption, guest limits, ticket checks, source escaping, provider request/privacy bounds and the new interaction/data states.
 - A real 25-page audit produced all twelve sections, five completed engine answers, mobile/desktop Lighthouse and an evidence-linked working draft. A related-keyword query returned no data and remains disclosed.
 - Deployed history and export checks verified owner isolation and unchanged hashes for earlier snapshots.
 - The domain-only guest flow collected a real 25-page DistroPixel report, rejected invalid tickets, ignored injected Google/upload fields, and delivered private HTML, Markdown and archive downloads.
@@ -167,6 +168,7 @@ Start with [AGENTS.md](AGENTS.md), then [HOSTED-BETA.md](docs/HOSTED-BETA.md).
 | Queue, ownership & roles | `supabase/migrations/`, `backend/admin.mjs` |
 | Worker & evidence retention | `worker/research.mjs`, `tool/store.mjs` |
 | Brand assets | [Signal Arrow logo and typography](site/BRAND.md) |
+| Shared UI components | [Interaction guide](docs/UI-SYSTEM.md), `site/premium-ui.js`, `site/premium-ui.css` |
 
 Preserve the provider orbit and original sample evidence. Keep one property per customer dashboard. Refreshes create new report versions; they never overwrite historical artifacts. Keep live billing off until explicitly approved. `.env`, `.local`, credentials and customer archives never belong in Git or the public build.
 
@@ -175,3 +177,5 @@ Preserve the provider orbit and original sample evidence. Keep one property per 
 **SEO GEO GO** · A zer0shot product · [Meet Pathworthy ↗](https://pathworthy.netlify.app/)
 
 [Earlier README and source-workflow history](docs/archive/README-before-hosted-beta.md) · [Production setup](docs/PRODUCTION.md) · [Source provenance](reports/DATA-SOURCES.md)
+
+Interaction patterns adapted from [Interior](https://www.interior.dev/) under its [MIT license](site/INTERIOR-LICENSE.txt).
