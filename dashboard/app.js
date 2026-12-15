@@ -340,7 +340,7 @@
                   <h3 class="panel-title">90-Day Search Console Trajectory</h3>
                   <p class="panel-subtitle" style="margin:0;">${site.windows.recent.start} → ${site.windows.recent.end} · Source: <span class="mono">google-search-console</span> (Free)</p>
                 </div>
-                <div class="filter-pills">
+                <div class="filter-pills" data-ui-segmented="Table or chart view">
                   <button class="pill-btn ${state.chartMetric === 'impressions' ? 'active' : ''}" data-chart-metric="impressions">Impressions</button>
                   <button class="pill-btn ${state.chartMetric === 'clicks' ? 'active' : ''}" data-chart-metric="clicks">Clicks</button>
                 </div>
@@ -1341,7 +1341,7 @@
         <div class="panel">
           <h3 class="panel-title">Connected APIs & Treg Catalog Endpoints</h3>
           <p class="panel-subtitle">Every number in this dashboard is pulled live from the endpoints below — zero fabricated or estimated metrics.</p>
-          <div class="table-wrap">
+          ${window.SEOGEO_UI ? window.SEOGEO_UI.filterShell(DATA.dataSourcesCatalog.map(s=>`<article class="source-row" data-ui-item data-ui-category="${/Google Search Console|Google Analytics|Google Business Profile/i.test(s.provider)?'google':/ai[-_]|chatgpt|gemini|perplexity|claude/i.test(s.endpoint)?'ai':'research'}"><div><strong>${esc(s.provider)}</strong><p class="mono">${esc(s.endpoint)}</p><p>${esc(s.category)} · ${esc(s.auth)} · ${esc(s.cost)}</p><p>${esc(s.metrics)}</p></div></article>`).join(''),'Saved sources',[['all','All'],['google','Google'],['ai','AI answers'],['research','Research']]) : `<div class="table-wrap">
             <table>
               <thead><tr><th>Provider</th><th>Treg Endpoint ID</th><th>Category</th><th>Auth</th><th>Cost</th><th>Metrics Provided</th></tr></thead>
               <tbody>
@@ -1357,7 +1357,7 @@
                 `).join('')}
               </tbody>
             </table>
-          </div>
+          </div>`}
         </div>
 
         <div class="panel">
@@ -1468,13 +1468,7 @@
       btn.addEventListener('click', async () => {
         const idx = btn.dataset.copyPitch;
         const txt = document.getElementById(`pitch-${idx}`)?.textContent || '';
-        try {
-          await navigator.clipboard.writeText(txt);
-          btn.textContent = 'Copied ✓';
-          setTimeout(() => (btn.textContent = 'Copy Pitch'), 1600);
-        } catch {
-          btn.textContent = 'Select & Copy';
-        }
+        try { await window.SEOGEO_UI.copy(btn,txt); } catch { btn.title='Copy failed. Select the pitch text to copy it manually.'; }
       });
     });
   }

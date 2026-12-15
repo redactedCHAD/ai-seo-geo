@@ -16,9 +16,9 @@ export function progressIdentity(progress={}){
 }
 // Keep this panel mounted across polling so idle motion never restarts every five seconds.
 export function renderProgress(root,progress={}){
- if(!root.querySelector('#auditProgress'))root.innerHTML='<section class="panel audit-progress" id="auditProgress"><h3 class="panel-title">Your twelve-step audit is collecting</h3><div class="progress-stage" role="status" aria-live="polite" aria-atomic="true"></div><progress hidden aria-label="Source calls completed"></progress><div class="ui-progress-meter"></div><p class="panel-subtitle progress-count"></p></section>';
+ if(!root.querySelector('#auditProgress'))root.innerHTML='<section class="panel audit-progress" id="auditProgress"><h3 class="panel-title">Your twelve-step audit is collecting</h3><span class="audit-progress-status" aria-live="polite"></span><div class="progress-stage" role="status" aria-live="polite" aria-atomic="true"></div><progress hidden aria-label="Source calls completed"></progress><div class="ui-progress-meter"></div><p class="panel-subtitle progress-count"></p></section>';
  const host=root.querySelector('.progress-stage'),identity=progressIdentity(progress),bar=root.querySelector('progress');
- bar.max=Number(progress.total)||1;bar.value=Number(progress.done)||0;window.SEOGEO_UI.updateSegment(root.querySelector('.ui-progress-meter'),Number(progress.done)||0,Number(progress.total)||0);
+ window.SEOGEO_UI.setStatus(root.querySelector('.audit-progress-status'),progress.status||'running');bar.max=Number(progress.total)||1;bar.value=Number(progress.done)||0;window.SEOGEO_UI.updateSegment(root.querySelector('.ui-progress-meter'),Number(progress.done)||0,Number(progress.total)||0);
  root.querySelector('.progress-count').textContent=`${Number(progress.done)||0} of ${progress.total||'the planned'} source calls completed. Your previous snapshots are preserved.`;
  if(host.dataset.stage===identity.key)return;
  host.dataset.stage=identity.key;

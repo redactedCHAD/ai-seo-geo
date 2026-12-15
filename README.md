@@ -37,7 +37,7 @@ The splash is written for solo SEOs, digital marketers and small agencies: an or
 - **Useful handoffs.** Print/save the styled PDF, download the complete Markdown dossier, keep an offline HTML report, or export the original evidence archive. Copy briefs and draft sections directly from the dashboard.
 - **Private account evidence.** Select your own matching Google properties or upload GSC/GA4 CSV exports. Customer Google requests never fall back to the operator’s accounts.
 - **A growing research dataset.** Exact collected response bytes, CSV bytes/rows, metrics, findings and report versions are retained locally and in the separate Supabase project.
-- **Purposeful interactions.** Hold to start a reviewed audit, switch optional drafting, inspect contextual popovers, select earlier snapshots, and read live meters, credit rings, Spark Bars and Heat Cells. [Interaction guide](docs/UI-SYSTEM.md).
+- **Purposeful interactions.** Fourteen shared patterns: review-and-hold actions, switches, popovers, dropdowns, meters, credit rings, real-data activity charts, segmented views, status tags, reading progress, filter grids and honest loading/copy feedback. [Interaction guide](docs/UI-SYSTEM.md).
 
 ```mermaid
 flowchart LR
@@ -147,7 +147,7 @@ Collection is bounded. **All collected data is retained**; this does not mean ev
 
 ## Current verification
 
-- **24 automated tests passed**, covering original example parity, private output boundaries, RLS, trial credits/refunds, super-user exemption, guest limits, ticket checks, source escaping, provider request/privacy bounds and the new interaction/data states.
+- **28 automated tests passed**, covering original example parity, private output boundaries, RLS, trial credits/refunds, super-user exemption, guest limits, ticket checks, source escaping, provider request/privacy bounds and the interaction/data states.
 - A real 25-page audit produced all twelve sections, five completed engine answers, mobile/desktop Lighthouse and an evidence-linked working draft. A related-keyword query returned no data and remains disclosed.
 - Deployed history and export checks verified owner isolation and unchanged hashes for earlier snapshots.
 - The domain-only guest flow collected a real 25-page DistroPixel report, rejected invalid tickets, ignored injected Google/upload fields, and delivered private HTML, Markdown and archive downloads.
