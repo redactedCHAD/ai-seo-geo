@@ -1,9 +1,9 @@
 <p align="center"><img src="site/readme-banner.svg" width="1100" alt="SEO GEO GO — Big insights. Smaller stack."></p>
 
 <p align="center">
-  <a href="https://seogeogo.netlify.app/"><strong>Try a website ↗</strong></a> ·
-  <a href="https://seogeogo.netlify.app/app/">Your workspace</a> ·
-  <a href="https://seogeogo.netlify.app/dashboard/?site=seolittleton">Explore a saved audit</a> ·
+  <a href="https://seogeogo.com/"><strong>Try a website ↗</strong></a> ·
+  <a href="https://seogeogo.com/app/">Your workspace</a> ·
+  <a href="https://seogeogo.com/dashboard/?site=seolittleton">Explore a saved audit</a> ·
   <a href="docs/HOSTED-BETA.md">Beta guide</a>
 </p>
 
@@ -20,10 +20,10 @@ SEO GEO GO combines targeted provider data, website evidence and reviewable reco
 
 | Experience | What you get |
 | --- | --- |
-| **[Domain → Get Report](https://seogeogo.netlify.app/)** | A fresh twelve-step public-data dashboard. No card or signup during the temporary preview. GSC, GA4 and private uploads are excluded. |
-| **[Your workspace](https://seogeogo.netlify.app/app/)** | Verified-email account, profile, audit configuration, report library and private downloads. Invited beta; sandbox billing only. |
-| **[SEO Littleton example](https://seogeogo.netlify.app/dashboard/?site=seolittleton)** | Complete saved audit and source evidence from December 12, 2026. |
-| **[DistroPixel example](https://seogeogo.netlify.app/dashboard/?site=distropixel)** | The same complete dashboard experience for a different business and search footprint. |
+| **[Domain → Get Report](https://seogeogo.com/)** | A fresh twelve-step public-data dashboard. No card or signup during the temporary preview. GSC, GA4 and private uploads are excluded. |
+| **[Your workspace](https://seogeogo.com/app/)** | Verified-email account, profile, audit configuration, report library and private downloads. Invited beta; sandbox billing only. |
+| **[SEO Littleton example](https://seogeogo.com/dashboard/?site=seolittleton)** | Complete saved audit and source evidence from December 12, 2026. |
+| **[DistroPixel example](https://seogeogo.com/dashboard/?site=distropixel)** | The same complete dashboard experience for a different business and search footprint. |
 
 Temporary previews run through December 21, 2026 unless extended or disabled. They currently allow up to 25 HTML pages, three requests per network per day, six reports per day across the preview, and a separate bounded research allowance. Availability and source coverage vary; missing results stay visible.
 

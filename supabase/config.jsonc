@@ -1,8 +1,10 @@
 {
   "project_id": "seogeogo",
   "auth": {
-    "site_url": "https://seogeogo.netlify.app/app/",
+    "site_url": "https://seogeogo.com/app/",
     "additional_redirect_urls": [
+      "https://seogeogo.com/app/",
+      "https://www.seogeogo.com/app/",
       "https://seogeogo.netlify.app/app/"
     ],
     "minimum_password_length": 12,

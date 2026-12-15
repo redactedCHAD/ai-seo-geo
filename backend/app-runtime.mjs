@@ -1,7 +1,7 @@
 import {createClient} from '@supabase/supabase-js';
 import Stripe from 'stripe';
 export const plans={solo:{name:'Solo',amount:9900,credits:4,price:()=>process.env.STRIPE_PRICE_RESEARCH_SOLO},agency:{name:'Agency',amount:24900,credits:20,price:()=>process.env.STRIPE_PRICE_RESEARCH_AGENCY}};
-export const origin=()=>process.env.APP_ORIGIN||'https://seogeogo.netlify.app';
+export const origin=()=>process.env.APP_ORIGIN||'https://seogeogo.com';
 export const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 export const check=result=>{if(result.error)throw Error(result.error.message);return result.data;};
 export function db(){if(!process.env.SUPABASE_URL||!process.env.SUPABASE_SERVICE_ROLE_KEY)throw Object.assign(Error('The separate SEO GEO GO database is not connected yet.'),{status:503});return createClient(process.env.SUPABASE_URL,process.env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false}});}
