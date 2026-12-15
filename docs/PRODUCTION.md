@@ -1,61 +1,76 @@
-> Invited hosted beta / December 14: see [the current test flow and twelve-step scope](HOSTED-BETA.md). Stripe remains in test mode; live billing is off. Customer Google OAuth awaits Treg activation. Earlier release gates below are historical.
+# SEO GEO GO · Deployment and operations
 
-# Current hosted build
+**Current origin: https://seogeogo.com · Hosted beta · Live billing OFF**
 
-The December 13 implementation is documented in [HOSTED-PRODUCT-PLAN.md](HOSTED-PRODUCT-PLAN.md) and [TOOL.md](TOOL.md). A separate SEO GEO GO Supabase project, verified sign-in email, private account/report UI, normalized observations, sandbox billing and Netlify background collection now exist. Public paid collection remains gated. The sections below retain the earlier saved-report scaffold details; migration-applied and account-availability statements there describe that earlier release.
+This guide describes the current deployment. The [production roadmap](HOSTED-PRODUCT-PLAN.md) defines remaining launch work and the proposed admin dashboard. Earlier scaffold-only instructions are preserved in [the archived deployment notes](archive/PRODUCTION-before-production-roadmap.md).
 
-# SEO GEO GO production setup
+## Current stack
 
-Current splash update, December 13, 2026: the provider orbit is retained. Outcome-led copy explains the research model before technical details. The complete playbook and source/cost ledger start collapsed; source selection opens the playbook. The build renders the existing 23-entry ledger safely, omitting the irrelevant remaining-credit line. Optional API routes use nested disclosures.
+| Component | Location / behavior |
+| --- | --- |
+| Frontend | Netlify project `seogeogo`; publishes only `publish/` |
+| API | `backend/functions/`; verified account or isolated guest-ticket authorization |
+| Accounts / database | Separate SEO GEO GO Supabase project; owner RLS |
+| Private outputs | Supabase private Storage; ownership-checked downloads and immutable report artifacts |
+| Collection | Netlify research background function calling `worker/research.mjs`; leased queue claims and checkpoints |
+| Scheduled recovery | `research-reconcile.mjs`; checks stalled jobs and dispatches queued work every five minutes |
+| Email | Resend SMTP through Supabase Auth; branded confirmation, magic-link and recovery templates |
+| Billing | Dedicated Stripe sandbox prices, webhook and portal; live charging disabled |
 
-The dated comparison uses selected Semrush SEO ($139/month) and Ahrefs Lite ($129/month) plans from their official pricing pages. It does not claim identical functionality, cheapest available plans, or those vendors as integrations. Do not infer hosted pricing from historical metered spend. The new identity is Signal Arrow with a bold spell-out; older globe-brand references below are historical.
+The operator SQLite workspace and ignored `.local/` files are private. Public sample reports are intentionally published saved examples. Account evidence is not copied into the static sample dataset.
 
-## Shipped product surfaces
+## Configure
 
-A separate Netlify splash, the original complete interactive dashboard for both saved properties, two styled report dossiers, downloadable Markdown/CSV and standalone offline HTML dashboards. The cream, yellow and black visual system follows Pathworthy, with a separate wordmark with a globe only for the final O in GO. Provider-logo tooltips explain the role of every core connector. The source guide documents the ten core research areas and all 21 expanded AI capabilities supplied for this product.
+Use Node 22.13+. Start with `.env.example` and store actual values only in ignored `.env` and server-side deployment configuration. Never expose Supabase service-role, Stripe, Treg, SMTP or dispatch secrets through frontend variables.
 
-The original dashboard renderer and all eleven tab groups remain in place: overview; baseline; technical; keywords/SERPs; authority/backlinks; five-engine AI/local; brief/draft; refresh; links; outreach/community; and sources. Property selection, query/keyword search and filters, sorting, chart metrics/tooltips, AI answer expansion, local checklists and copy-pitch actions remain available. The two reports use all saved Markdown/CSV inputs rather than a shortened mock dashboard.
+- `APP_ORIGIN=https://seogeogo.com`
+- `LIVE_BILLING_ENABLED=false`
+- Separate SEO GEO GO Supabase URL/service key plus the browser-safe publishable key.
+- Existing scoped Treg research credential and separate owner/guest identities; retain provider and preview limits.
+- Stripe **test** secret, product prices, webhook signing secret and portal configuration.
+- Research enable/dispatch settings and the explicit preview expiry/limits.
 
-## Local installation and verification
+Preserve existing environment scopes and unrelated settings when changing values. Do not import an entire local environment or reset remote configuration blindly. Keep Pathworthy's project, tables and entitlements separate.
 
-Node 22+ is required. Run `npm ci`, `npm run doctor`, `npm run build`, `npm test`, and `npm run dev`. The app runs at http://127.0.0.1:4173. The doctor checks the actual Treg CLI and authenticated balance-read access without printing tokens or account financial details. Rebuilding uses saved data and incurs no research charges.
+Supabase Auth site URL: `https://seogeogo.com/app/`. Exact app redirect URLs include apex, www and the previous Netlify host for compatibility. Its SMTP/templates are existing configured resources. See [domain setup](DOMAIN-SETUP.md) before changing an origin.
 
-The supplied collector scripts used absolute paths from a different computer. They now resolve the checkout or `AUDIT_WORKSPACE`. `TREG_CLI` can point to an explicit executable. `AUDIT_SITE` scopes a refresh to one of the two existing configured properties. The original builders remain available; `build-exports.mjs` no longer overwrites the product README with stale documentation.
+Apply reviewed migrations from `supabase/migrations/` in order, to the correct product project. Review RLS/private Storage before opening account reports. Existing hosted research tables and migrations are implemented; this is no longer the original saved-report-only scaffold.
 
-## Fresh Treg research
+## Build and deploy
 
-`treg login` uses the operator's existing Treg team and authorized connected Google accounts. A connected MCP session and a CLI session are different integrations. Verify `treg catalog get` prices, your active team and property access before refreshing. No provider credentials belong in browser JavaScript.
+```sh
+npm ci
+npm test
+npm run build
+```
 
-Set `INTEL_ALLOW_METERED_REFRESH=true`, then run `npm run refresh -- --site seolittleton --confirm-metered` (or `distropixel`). This runs the original four collector stages and rebuilds reports. The core source manifest is the existing `reports/DATA-SOURCES.md`; its $0.7984 is the historical two-site sample cost, not a fresh-run quote, retail price or hard cap. A whole-run enforced spend budget is not implemented. Keep fresh collection operator-only until it is.
+Builds render saved evidence without provider collection. Run the allowlist/secret checks before publishing. Deploy `publish/` and `backend/functions` to the existing `seogeogo` project using its current Netlify configuration. Do not rebuild or run build-producing tests while a deploy is uploading.
 
-The initial collector configuration still targets these two explicit properties and their research questions, competitors and connected Google properties. New customer sites need their own validated configuration and account-scoped OAuth access. Do not accept an arbitrary customer domain and apply the operator's Google session to it. Collectors include direct HTTP fetches and have not been approved as an unrestricted public crawl service.
+Record the source commit, deploy ID, migration version and any changed server setting. A deployment must pick up changed function environment variables; updating a setting alone is not proof the active functions use it.
 
-## Expanded AI search coverage
+## Verify after a release
 
-The expanded source guide reproduces all requested capability groups, including full/lite variants, queued scrapes, shopping/ads, AI keyword volume, mention comparisons/history/deltas, new/lost mentions, brands/categories and cited domains/pages. These are a documented extension configuration; the original collectors and saved reports do not yet implement every extended route. Do not present missing expanded results as zero mentions.
+- Splash, workspace and saved dashboard return successfully over HTTPS.
+- www and the old Netlify hostname preserve paths and queries while redirecting to seogeogo.com.
+- `/api/app/config` reports the expected origin, test mode and `liveBillingEnabled:false`.
+- Login/recovery return to the new origin; account APIs reject missing/foreign identities.
+- Existing customer report versions, hashes and downloads remain unchanged.
+- No server secrets, customer archives or `.local/` files entered the public output.
 
-The Treg catalog was checked December 12, 2026. Brave AI Mode, ChatGPT shopping, AI keyword volume and mention analytics routes were available. The listed Doubao route is deprecated, unpriced and provider-key-only; it is not enabled by default. Six named AI systems in expanded coverage are distinct from the saved five-engine sample (which also includes Google AI Mode). An API response and a web-interface scrape are different evidence types.
+Use saved fixtures/read-only requests for routine release verification. A new audit can incur provider spend; scope and budget fresh acceptance runs deliberately. A green response code does not by itself establish email delivery, report quality or payment fulfillment.
 
-## Backend scaffold
+## Worker capacity and recovery
 
-The chosen stack matches Pathworthy: Supabase Auth/Postgres/private Storage, Netlify Functions and a separate Node worker. `supabase/migrations/202612120001_intel_jobs.sql` creates separate `intel_jobs` and `intel_artifacts` tables, an `intel-outputs` private bucket, ownership RLS, idempotent rate-limited enqueue, leased claims and fenced atomic artifact publication. It does not change Pathworthy tables or entitlements. The migration is included and tested locally; it has not been applied to a hosted database in this release.
+The current hosted worker has a twelve-minute deadline inside Netlify's background execution window. Preserve leases/fencing, per-source checkpoints, uncertain-call reconciliation and credit refund behavior. A timeout is not proof an upstream request was free or safe to replay.
 
-`POST /api/intel/jobs` verifies a confirmed Supabase identity, checks the exact origin and invited email, accepts only the two configured property keys, then queues a **saved-report render**. It is disabled by `INTEL_RUNNER_ENABLED=false`. No public endpoint runs a crawler or Treg process. `POST /api/intel/download` rechecks ownership and completed state before issuing a 60-second attachment URL.
+`npm run worker` invokes the older saved-report worker, not an always-on hosted research service. A future VM service needs a reviewed wrapper around the research claim/execution path and graceful shutdown. Follow the hosting decision in the roadmap rather than enabling two competing dispatch paths.
 
-The worker runs with `INTEL_WORKER_ENABLED=true` and server Supabase variables in an ignored `.env`. It renders isolated job files, uploads three private files and commits the manifest through the lease fence. Saved report rendering requires no provider tokens; those variables are removed from child build processes. Jobs do not regenerate paid research. This scaffold is a base for a private account library, not an implemented public signup/billing application.
+## Incident and rollback outline
 
-## Next production gates
+1. Pause new guest/account intake separately if the incident requires it; keep existing report access available where safe.
+2. Record affected job/provider IDs and reconcile running leases and uncertain charges. Do not erase evidence or replay paid calls blindly.
+3. Restore the last known good Netlify deploy for a code regression. Keep the canonical origin, current secrets and live-billing-off setting aligned.
+4. Handle database changes with a reviewed forward repair or tested restoration; an older frontend deploy does not undo a migration.
+5. Verify ownership, queue state, credits, old report hashes and exports before resuming intake.
 
-1. Choose a separate Supabase project or explicitly apply the isolated product migration to the existing project. Configure server environment and invited users. Add the account UI, session handling and property connection flow.
-2. Parameterize site-specific inputs and implement customer-scoped Google OAuth/Treg access. Define a request manifest and enforce whole-run spend before hosted metered collection. Build and validate expanded adapters with explicit feature-level availability states.
-3. Deploy an always-on worker, with model/provider timeouts, health checks, recovery monitoring, output retention, deletion and storage cleanup. Current prototype retries leases; orphan uploads need cleanup.
-4. Decide hosted pricing, then add Stripe products/Checkout/webhooks and an account entitlement design. No pricing or payment collection is invented by this splash.
-5. Verify live auth, per-account RLS, paid/no-paid behavior, download expiry and backup/restore before enabling public private-report jobs. Update privacy terms for actual hosted operations.
-
-## Deployment
-
-The splash includes a eleven-source orbit and linked twelve-step playbook, with role tooltips, multi-step highlighting, a sticky source navigator, grid/pause controls, drag momentum and reduced-motion handling. `site/playbook.js` owns the source-to-step mapping. The orbit is progressive UI around ordinary hash links; it makes no API calls. Step 9 links out to Pathworthy, while the original saved link-map tab is preserved. A live Pathworthy job handoff remains a separate production task.
-
-Netlify project: `seogeogo`, site ID `ac65e2d4-4275-4892-b3bc-95d3c071d383`. Build with `npm run build` and deploy only `publish/` plus `backend/functions`. The allowlisted build never publishes raw `data/`, `.env`, worker workspaces, `.git` or node_modules. The public dashboard intentionally includes the saved sample evidence already provided for the two published examples. It has no visitor OAuth access.
-
-Netlify Forms captures `seo-geo-go-waitlist` submissions. Verify the deployed form registration and actual delivery separately; this release does not send an unsolicited test message or claim inbox delivery.
+Detailed admin controls, alerts, retention/deletion, backup restoration and paid-launch acceptance are remaining work in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as an implemented incident-management system.

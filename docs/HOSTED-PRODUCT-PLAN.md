@@ -1,108 +1,154 @@
-> Invited hosted beta / December 14: see [the current test flow and twelve-step scope](HOSTED-BETA.md). Stripe remains in test mode; live billing is off. Customer Google OAuth awaits Treg activation. Earlier release gates below are historical.
+# SEO GEO GO · Production roadmap
 
-# SEO GEO GO hosted production plan
+**December 15, 2026 · Planning document · Live billing remains OFF**
 
-Decisions confirmed December 13, 2026: retain the orbit splash; use a separate Supabase project; Solo $99/month with 4 report/refresh credits; Agency $249/month with 20; a 7-day, one-report trial requiring a card and verified email. A full refresh consumes one credit just like a new report. No automatic background refresh that unexpectedly consumes credits.
+[Product](https://seogeogo.com/) · [Workspace](https://seogeogo.com/app/) · [README](../README.md) · [Deployment guide](PRODUCTION.md)
 
-## Deployment recommendation
+The goal is a paid service the owner can operate confidently: reliable twelve-step reports, visible source coverage and costs, private customer history, recoverable failures and understandable billing. This plan describes remaining work; proposed admin screens and infrastructure are not implemented by this document.
 
-Start with **Netlify frontend/functions + separate Supabase Auth/Postgres/private Storage**. Keep the working Node research pipeline behind an authenticated job queue. Use Netlify background execution for bounded, checkpointed work in the beta; move the same Node worker to a 2 GB DigitalOcean Droplet when concurrency or long-running audits justify it. A plain Cloudflare Worker is not a drop-in home for the present CLI + native SQLite pipeline.
+## Starting point
 
-| Option | Current evidence | Fit |
+| Area | Current evidence | Still required |
 | --- | --- | --- |
-| Netlify | [Background Functions](https://docs.netlify.com/build/functions/background-functions/) support up to 15 minutes on credit-based plans including Free; retry behavior requires idempotency. [Usage is metered](https://docs.netlify.com/build/functions/usage-and-billing/). | Existing deployment and Node ecosystem; easiest beta route. Split or checkpoint work before the wall limit. Verify the team's plan availability. |
-| Cloudflare | [Workers limits](https://developers.cloudflare.com/workers/platform/limits/) include 10 ms free CPU per request; [Workflows](https://developers.cloudflare.com/workflows/reference/limits/) provide durable steps and long network waits, with separate [billing](https://developers.cloudflare.com/workflows/reference/pricing/). | Attractive later API-first architecture, but needs a deliberate port away from child-process CLI/native SQLite and external durable raw-data storage. Free CPU is tight for parsing/report generation. |
-| DigitalOcean | [Basic Droplets](https://www.digitalocean.com/pricing/droplets): 1 GB $6/month, 2 GB $12/month, before backups/extras. | Straightforward Node/CLI compatibility and predictable always-on execution; adds OS patching, process supervision and backup work. Recommend 2 GB for an early shared worker rather than the smallest plan. |
-| Supabase | [Free](https://supabase.com/pricing): 500 MB DB / 1 GB Storage, pauses after inactivity; Pro from $25/month with larger allowances and backups. | Strong fit for identity, ownership rules, metadata and job coordination. Raw HTML/AI payloads belong in private object storage, not unbounded hot database rows. |
+| Domain | seogeogo.com has valid HTTPS; www and old Netlify links redirect; auth callback and account access checked | Include the custom domain in every final acceptance journey |
+| Accounts | Separate Supabase project, verified-email auth, profiles and owner RLS | Fresh non-admin signup, recovery and session acceptance by owner |
+| Research | Hosted Node pipeline, twelve-step output, checkpoints, raw evidence and indexed observations | Failure matrix, measured costs/runtime and promise-to-coverage review |
+| Reports | One site per dashboard, private downloads, immutable versions and history | Acceptance of partial reports, exports and refresh behavior with a normal account |
+| Google | Customer-scoped integration paths and CSV ingestion implemented; return hosts updated | Positive GSC/GA4 consent, property discovery, revoked access and wrong-property tests; Treg activation dependency remains |
+| Billing | Dedicated sandbox prices, Checkout, portal, signed events and credit transactions | Final trial/conversion/failure matrix, reminders and explicit approval of live billing |
+| Owner access | Service-assigned research_admins exemption exists | An actual operations dashboard and audited administrative controls |
+| Operations | Scheduled stalled-job reconciliation and private storage exist | Alerting, support procedures, restore drill, retention/deletion and capacity plan |
 
-A custom domain is **not a prerequisite**. Use `seogeogo.netlify.app` for the beta, exact auth return URLs and Stripe redirect URLs. Add the .com later, then update Supabase's site/redirect allowlist, Stripe return URLs, CORS/origin rules, canonical URLs and email links. Leave the Netlify hostname redirecting to the new domain once verified.
+The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The repository's 28 tests passed at the domain cutover. These are dated evidence, not a substitute for production acceptance.
 
-## Product contract and pricing
+## Delivery order
 
-| Offer | Price | Credits | Trial |
+| Phase | Effort estimate | Dependency | Release gate |
 | --- | --- | --- | --- |
-| Solo | $99/month | 4 full reports or refreshes per billing period | 1 report over 7 days, once per customer |
-| Agency | $249/month | 20 full reports or refreshes per billing period | Same single trial allowance |
+| 1 · Owner control room | 3–5 engineering days | Existing owner role and research tables | Owner can inspect health/costs and safely resolve a failed report |
+| 2 · Report reliability | 3–5 days | Read-only admin visibility; can overlap Phase 1 | Failure/restart/cost tests pass without duplicate collection |
+| 3 · Customer acceptance | 2–4 days | Reliable pipeline; Treg activation for Google | Owner accepts the full non-admin journey |
+| 4 · Data & operations | 2–4 days | Cost/runtime measurements | Restore, deletion, alerts and deployment rollback verified |
+| 5 · Paid launch | 1–2 days plus observation | Phases 1–4 and owner approval | Controlled live fulfillment and reconciliation pass |
+| 6 · Growth | Ongoing | Stable launch metrics | Capacity and product expansion justified by usage |
 
-The approved per-credit prices are $24.75 and $12.45. Agency is about 50% lower per credit, so page/prompt/competitor limits must be explicit before selling. Start with identical per-report research limits across paid plans and test the unit economics at those limits. The present local tool supports 25 pages, not an unimplemented 250/500-page promise. Final hosted page, prompt and peer allowances are a launch gate.
+Planning estimate: **11–20 engineering days**, with overlap possible and external activation/review delays excluded. Re-estimate after Phases 1–2. Do not enable billing merely because a calendar date arrives.
 
-- Views, report downloads and historical results do not consume credits.
-- Credits reset at the paid billing-period boundary; no rollover in the first version.
-- Reserve a credit atomically when a valid job is accepted. Settle on usable completion; release on terminal system failure. Clearly define partial completion and retry policy before launch.
-- A refresh creates a new immutable version tied to the same site, retaining its prior report and sources.
-- The trial starts only after verified email and successful card-collecting Stripe Checkout. One report total during the trial, not one per day or one per plan. A customer cannot restart a trial by canceling or changing plans.
-- Before starting the trial, show the selected recurring amount, trial end date and cancellation path. Send a trial-ending reminder. Stripe handles card data; the app never stores PAN/CVC.
-- Implement trials using [Stripe subscription trials](https://docs.stripe.com/billing/subscriptions/trials), card collection `always`, and cancel if a required payment method is missing. Stripe webhook state, not the success-page query string, grants access.
+## Phase 1 · Owner control room
 
-The historical $0.7984 sample research spend is not the unit cost of delivering a hosted report. Measure provider charges, failed calls, model synthesis, crawl resources, storage, support and payment fees. Track actual cost per successful report and per account. Avoid launching an unlimited archive or unrestricted crawl promise under these fixed prices.
+Build `/admin/` in the existing cream/yellow/black system. It is separate from the customer's library and single-site dashboard. Start with read-only visibility, then add a small set of logged operational actions.
 
-## Phased implementation and acceptance
+### Proposed screens
 
-### 1. Reliable operator research engine
+| Screen | What the owner needs to see | Initial controls |
+| --- | --- | --- |
+| Overview | Queue age, queued/running/stalled jobs, completion/partial/failure rates, today's settled spend and unresolved costs | Pause new guest intake; pause new customer intake independently |
+| Jobs | Account, domain, run/version ID, phase, timestamps, heartbeat, lease and source coverage | Inspect redacted events; open the existing report; reconcile a stalled job |
+| Costs & providers | Source-level calls, settled/reserved/unknown charges, cost per report, provider failures and latency | Pause an unhealthy source for future plans; show the resulting coverage impact |
+| Customers | Profile, account status, sites, subscription state and credit ledger | Add an expiring support credit or suspend future intake, with a required reason |
+| Billing | Sandbox/live banner, webhook receipt/processing states, duplicate events, Stripe references and grant reconciliation | Reconcile a verified event; link to Stripe for financial actions |
+| Dataset & storage | Job/artifact counts, bytes, observation growth, orphan candidates, retention state and last restore result | Queue an export or deletion request under the approved policy |
+| Audit log | Actor, action, target, reason, request key, timestamp and before/after metadata | Search and export redacted operational records |
 
-Finish the real URL / CSV / connected-Google run, durable local evidence, report generation, restart persistence, unknown-cost handling and failure visibility. Verify the existing seven tests plus live end-to-end behavior. Test URL redirects, robots rules, timeouts and rejected private destinations. Keep original saved dashboards intact.
+### Authorization and action design
 
-### 2. Separate hosted project and account UI
+- Use the existing service-assigned `research_admins` membership. Check a verified session and role on every admin API request. A hidden navigation link is not access control. Do not let email strings or client-supplied roles grant access.
+- Require MFA/step-up for privileged changes before public paid launch. Keep role assignment outside self-service UI initially.
+- Expose paginated, redacted server responses. Never ship the service-role key, provider credentials, raw auth tokens or an unrestricted database browser.
+- Add a proposed `research_admin_events` append-only log and transactional support-credit entries; server-write only. Use reason fields and idempotency keys for mutations.
+- Admin views default to metadata. Opening customer-private content requires a support purpose and creates an audit event. Do not add silent customer impersonation in v1.
+- Keep report artifacts immutable. Recovery must reconcile or create a new attempt/version; never rewrite an earlier successful snapshot.
+- Canceling a job is cooperative: stop before the next external call, retain already incurred charges and evidence, then resolve its credit under the documented policy. Do not promise to reverse a provider charge.
+- A retry must show whether it will incur new costs. Reconcile uncertain billed requests before retrying them. No blind replay button.
+- The owner keeps the existing unlimited account entitlement. Provider balance, host resource limits, queue concurrency and an emergency global pause still apply. Do not accidentally introduce a customer spend cap on the owner.
 
-Create the separate Supabase project. Apply product migrations and RLS. Configure SMTP and exact Netlify auth redirects. Build signup, email verification, sign-in, recovery, sign-out, profile update and workspace ownership. Test user A cannot list/read/download user B's sites, jobs, responses or artifacts. Server role keys never enter frontend bundles. Public Google connection flow must use customer-scoped OAuth/Treg end-user connections, not the operator's team accounts.
+Proposed API surface: authenticated `/api/admin/overview`, `/jobs`, `/customers`, `/costs`, `/events`, and explicit POST actions for pause/reconcile/support-credit. Reuse existing queue and credit RPCs where valid; design additional RPCs as atomic operations rather than direct browser table writes.
 
-### 3. Report library and dashboards
+**Acceptance:** a normal user and an unauthenticated caller cannot access any admin data or action; forged roles fail; all mutations have one audit event and are idempotent. The owner can explain a failed report's source coverage, charges and credit outcome from the console.
 
-Create sites, audit requests, run versions, report artifacts, uploads and normalized observation tables. Show queued/running/partial/failed/complete states, collection windows, source coverage and usage remaining. Provide report/PDF, Markdown and evidence downloads through short-lived, ownership-checked URLs. Compare a refresh with its own prior version using compatible dimensions and date windows. Store raw originals privately and keep stable evidence IDs.
+## Phase 2 · Report reliability and unit economics
 
-### 4. Stripe subscriptions, trial and entitlements
+Make the current pipeline operable before expanding its scope.
 
-Use SEO GEO GO-specific products/prices and a dedicated webhook endpoint, even if the Stripe account is shared. Keep test and live credentials/prices distinct. Require a verified user session before Checkout; set owner and product metadata server-side. Verify webhook signatures from the exact raw body; persist event IDs and process replay/out-of-order events safely. Create one trial grant on confirmed trial activation, and 4/20 paid grants only from verified paid billing events. A duplicate event must not create duplicate credits. Handle cancellation, payment failure, customer portal, plan changes and unused reservations. Test trial expiry, conversion, abandoned Checkout and duplicate requests.
+1. Build a coverage matrix: each twelve-step section, required inputs, promised provider output, observed success, empty/failure behavior and test evidence. Keep expanded capabilities distinct from the default report.
+2. Define sellable per-report page, prompt, competitor and local-grid limits. The current public preview is bounded to 25 HTML pages; larger packages are not implemented promises.
+3. Verify atomic credit reservation, one accepted request per idempotency key, lease fencing, heartbeats, stalled-job reconciliation and duplicate dispatch rejection.
+4. Exercise provider timeout, 429/402, empty result, parser failure, artifact-upload failure, worker restart and partial completion. Use recorded fixtures where possible; budget any fresh metered acceptance runs explicitly.
+5. Define usable completion and refund policy. A source failure must not silently yield a perfect score or consume another credit through an automatic retry.
+6. Track reserved, settled and unknown costs separately. Persist provider call IDs and actual charge evidence. Reconcile an uncertain request before any paid replay.
+7. Measure p50/p95 duration, queue wait, completion rate, provider cost, generation cost, storage/export volume and contribution margin by plan. Historical sample spend is not hosted delivery cost.
 
-### 5. Durable hosted execution
+**Acceptance:** repeated submission cannot duplicate a job/charge; restarted work cannot publish with a stale lease; history hashes stay unchanged; missing sources are visible; every terminal job has an explainable credit and cost result.
 
-Keep API ingress short. Authenticate, validate the URL and Google source mapping, check entitlement, reserve credit and enqueue in a single database transaction. Worker claims need leases/fencing. Write each external request before sending it; save its call ID, response and charge before advancing. Never automatically repeat an uncertain billed call after a timeout: reconcile with Treg's call history or require a deliberate retry. Checkpoint each stage and publish artifacts only after a fenced manifest commit. Netlify retries must not double-run research or consume another credit. Use a server-side Treg credential and explicit spend limits. Add per-user concurrency, per-account spend ceilings and queue backpressure.
+## Phase 3 · Customer Google connections and owner acceptance
 
-### 6. Dataset growth and operations
+Treg staff activation is an external dependency. Keep uploads available and label connection availability honestly until a real customer's consent path succeeds.
 
-Separate account-private evidence from reusable datasets. Keep run/source/provider/schema versions, content hashes, request dimensions, response status, collection time and licensing/consent metadata. Add indexes and partitioning as measured row counts justify them. Use compressed object storage for full payloads and retain searchable metrics in Postgres. Define export/deletion/retention, quota and backup/restore behavior before collecting paying customers' private Google data. Test restoration from both a database backup and raw archive. Add job health, queue-age, failure and cost alerts with secret/PII redaction.
+- Verify GSC and GA4 consent, exact return hosts, owned property discovery and explicit property selection. Test denied/revoked access, no matching property and a property belonging to another account. Never substitute the operator's Google connection.
+- Test normal CSV ingestion, unsupported headers, file-size limits, ownership and unchanged original bytes.
+- Use a fresh invited non-admin account for the full journey; the exempt owner account cannot prove trial or quota behavior.
 
-## Release gates
+Owner acceptance sequence:
 
-- Dedicated Supabase project, migrations, RLS and private Storage verified.
-- Real signup/verification email delivered and auth redirect works on Netlify.
-- Cross-user isolation and signed download expiry tests pass.
-- Stripe test Checkout, one-time trial grant, paid renewal, cancellation and webhook replay tests pass.
-- At least one customer-scoped live research job completes through the hosted queue after a worker restart.
-- Credits and charges reconcile after failures and retries.
-- Scope/limits, trial renewal disclosure, privacy, retention and cancellation behavior are visible before signup.
-- Test-mode beta is labeled. Live charging stays disabled until live Stripe settings and end-to-end fulfillment are verified.
+1. Sign up on seogeogo.com, receive verification, sign in, reload, sign out and test recovery.
+2. Complete card-required sandbox Checkout. Confirm one seven-day trial credit and visible renewal terms.
+3. Submit a public-domain audit, then an authorized Google/CSV audit within agreed test scope.
+4. Follow progress to a complete or honestly partial twelve-step dashboard. Inspect actual evidence and all five default engine states.
+5. Print/save the styled PDF; download Markdown, HTML and the evidence archive. Validate that exports belong to the same report version.
+6. Refresh the same website. Retain the previous dashboard until the new version is ready; confirm the historical version and downloads are unchanged.
+7. Check a second account cannot read those reports, uploads, tickets or signed exports.
+8. Cancel in the sandbox portal, exercise payment failure/trial expiry and verify entitlement behavior.
 
-## Current status
+**Acceptance:** owner signs off on the ordinary customer flow, exported output and history. Positive Google consent is required to advertise connected-Google availability; otherwise explicitly launch CSV-only scope and revise the promise before selling it.
 
-The splash is deployed with the new identity and preserved orbit. The local operator tool completed a real 5-page SEO Littleton run with connected GSC/GA4, Moz/Serpstat and three AI engines; 2,075 metric observations and all source payloads were retained. A complete private archive sync to the dedicated Supabase project and a consistent SQLite backup were verified.
+## Phase 4 · Data, support and deployment operations
 
-The separate project is SEO GEO GO (`ildcowjsdbjadezhczmi`, us-west-2). Account/profile/library UI, owner RLS, credit transactions, sandbox Stripe prices, a dedicated webhook, and Resend SMTP from `seogeogo@seolittleton.com` are configured. Claims, lease fencing, checkpoints and stalled-job credit returns are implemented. Actual hosted execution, sign-in delivery, subscription fulfillment and customer-scoped Google OAuth must pass end-to-end checks before public billing is enabled. The original saved 12-step examples have broader coverage than the new bounded collector; do not sell the collector as full parity yet.
+- Approve a retention schedule for raw payloads, uploads, reports, expired guest tickets, operational logs and database backups. Define deletion timing, backup expiry, legal exceptions and support turnaround. Do not claim indefinite customer retention until cost and policy are settled.
+- Keep full compressed originals in private object storage and searchable observations in Postgres. Record schema/source/run versions, content hashes, collection windows and source rights.
+- Separate private customer Google/CSV evidence from any reusable dataset. Dataset reuse requires explicit rights/consent and a documented transformation policy; collected data is not automatically licensed for resale or cross-customer use.
+- Implement dry-run orphan detection and reviewed cleanup. Define how an approved customer deletion removes raw artifacts and derived data without corrupting other accounts.
+- Restore a database backup and a private artifact archive into an isolated environment. Verify hashes and dashboard rendering. Proposed recovery targets: RPO 24 hours, RTO 4 hours; advertise only after a measured drill supports them.
+- Alert on old queued jobs, expired heartbeats, repeated provider failures, unresolved costs, budget pressure, webhook failures and backup failures. Redact secrets and private payloads.
+- Add deploy/migration rollback procedures, a support inbox route, incident runbook and public privacy/terms/cancellation information aligned with actual operations.
 
+**Acceptance:** the owner receives a test alert, can pause intake, restore a report and handle a support/deletion request. Database and storage usage have explicit thresholds and an upgrade decision before exhaustion.
 
-## Verified beta milestone — December 13, 2026
+## Hosting decision
 
-- Dedicated project created, migrations through `202612130007` applied, private buckets and owner RLS tested.
-- Resend sending-only key restricted to seolittleton.com; branded Supabase confirmation/sign-in/recovery templates configured. A real sign-in email arrived in the owner inbox and its link opened the account library; session persistence survived reload.
-- Actual operator audit: 5 pages, 6 findings, 2,075 normalized metric observations. Full raw archive synced; observations also indexed in Postgres and ownership preserved on repeat sync. Exact response bytes are included as base64 alongside decoded text.
-- The owner library contains the real audit, interactive findings/pages/research/source tabs, a working styled PDF print preview, Markdown, offline HTML and the complete private archive. Imported reports do not fabricate a subscription or consume a trial credit.
-- Netlify background execution completed a fresh 5-page audit. A missing bundled logo was found and fixed; its failed predecessor retained the checkpoint and received a credit refund. Duplicate claims do not rerun completed work.
-- Real Stripe sandbox subscription with a saved test card granted exactly one trial credit. Replayed webhook did not add another; cancellation synchronized and a canceled account could not enqueue work. Dedicated $99/$249 prices, webhook and cancellation/payment-method portal exist.
-- Hosted CSV ingestion is limited to 2 MB per file and 10 uploads per account/day, preserves originals privately, validates GSC/GA4 headers, and checks ownership and SHA-256 before the worker imports rows.
-- Ten automated tests pass. Live API checks verified account access, cross-owner 404s, report data, signed download and webhook replay. npm audit reported zero vulnerabilities.
+**Keep Netlify + the separate Supabase project for beta.** Use the existing Node research implementation rather than changing platforms during acceptance.
 
-### Still required before a paid public launch
+[Netlify Background Functions](https://docs.netlify.com/build/functions/background-functions/) support up to 15 minutes; this worker currently sets a twelve-minute execution deadline. Checkpointing and measured p95 runtime must fit comfortably inside that window.
 
-1. Complete and verify hosted metered Treg execution with a dedicated scoped server identity, per-run cost limits and all promised 12-step adapters. The present hosted ingress is a bounded HTML/CSV collector; it must not be sold as full 23-source parity.
-2. Configure and verify customer-scoped GSC/GA4 Managed Auth. Operator team connections remain local-only.
-3. Exercise Stripe Checkout itself, paid renewal/conversion, failed payment recovery, trial-ending reminders and the live-mode rollout. Public checkout and customer job submission remain disabled; only internal authenticated dispatch has been enabled for worker QA.
-4. Finalize audit limits, retention/deletion, archive quotas, restore drills and operational alerts. The .com can follow without blocking the current Netlify account preview.
+Move research execution to a **dedicated Node service on a DigitalOcean VM** if audits approach the deadline, need persistent workspaces, or concurrency makes serverless recovery unreliable. Keep the UI/API on Netlify and the queue/artifacts in Supabase. Size the VM from memory/runtime measurements, supervise the process, patch it and verify recovery. Pricing depends on the selected size/region; consult [current Droplet pricing](https://docs.digitalocean.com/products/droplets/details/pricing/) before provisioning. No VM purchase is authorized or performed by this plan.
 
+A [Cloudflare Worker](https://developers.cloudflare.com/workers/platform/limits/) is not a drop-in replacement for this Node/SQLite/process pipeline. Consider a deliberate API-first port later, with durable orchestration and object storage. Keep it outside the paid-launch critical path.
 
-## December 14 follow-up verification
+Important implementation distinction: `worker/runner.mjs` is the legacy saved-report renderer. A VPS research service must wrap the current `worker/research.mjs` claim/execution path; merely running `npm run worker` would not move the hosted research pipeline. Exactly one dispatch policy should own work; leases remain the final duplicate-work fence.
 
-The deployed CSV upload API and authenticated enqueue handler were exercised with isolated QA accounts. Both UTF-8/BOM originals survived a Netlify job byte for byte, imported GSC/GA4 values matched their fixtures, and every derived metric was indexed with the correct private owner. No paid Treg call was needed for these tests.
+## Phase 5 · Controlled paid launch
 
-A real Stripe sandbox paid invoice granted four Solo credits exactly once on replay. Checkout Session creation, card collection, seven-day trial disclosure, reuse of an existing session, blocking a conflicting plan and canceling unfinished checkout also passed. The current Stripe API removed the old create-session `payment_method_types` argument; the app uses `allowed_payment_method_types` and pins `2026-11-18.endive`. See the [Stripe migration notice](https://docs.stripe.com/changelog/endive/2026-09-30/remove-payment-method-types-checkout-sessions). These API/sandbox checks do not assert that a live card-funded purchase has completed through the browser.
+Approved pricing to test: **Solo $99 / 4 reports**, **Agency $249 / 20**, with **one report over a seven-day trial**, verified email and card required. A full refresh consumes one credit; views/downloads do not. Credits do not roll over. Make final report limits and partial/refund policy visible before Checkout.
 
-The account session persisted across reopening the browser. The private dashboard was checked at 390 px with no horizontal overflow. The follow-up polish makes its three metrics and export controls more compact on mobile.
+Keep `LIVE_BILLING_ENABLED=false` throughout Phases 1–4. Prepare live-mode configuration separately from sandbox credentials and prices; confirm product amounts, webhook signatures, portal return URL and minimum required events. Replayed/out-of-order events must not create duplicate grants. Add trial-ending reminders, cancellation instructions, payment-failure handling and clearly distinguish reserved credits from usable credits.
+
+Before switching on charging, obtain the owner's explicit launch approval. Then use a controlled live purchase with an agreed spending limit, verify paid fulfillment and cancellation, and reconcile its credit ledger and provider costs. Do not use a live charge simply to test UI.
+
+**Acceptance:** completed launch checklist, owner approval, verified live fulfillment and a rollback path that stops new charging/intake without destroying historical reports. Start with a small invited cohort and review cost/error/support metrics daily.
+
+## Phase 6 · Grow from measured demand
+
+Add agency organizations/roles, scheduled refreshes with explicit credit consent, comparable report diffs, recurring monitoring and deeper Pathworthy integration only after the core service is stable. Introduce larger audits through measured capacity and unit economics. Partition observations or add an analytical warehouse when actual query/volume data justifies it.
+
+## Paid-launch checklist
+
+- [ ] Owner admin console deployed; non-admin access denied; privileged actions logged.
+- [ ] All promised default source/step behaviors represented in the coverage matrix.
+- [ ] Worker failure, duplicate dispatch, restart and uncertain-charge tests pass.
+- [ ] Per-report limits, refund/partial policy and measured margins approved.
+- [ ] Owner accepts fresh non-admin signup, trial, report, export and snapshot refresh.
+- [ ] Customer GSC/GA4 consent verified, or published scope deliberately reduced to CSV-only.
+- [ ] Retention/deletion policy, restore drill, cost/queue alerts and support runbook ready.
+- [ ] Trial disclosures, reminders, cancellation and webhook reconciliation verified.
+- [ ] Owner explicitly approves live billing; controlled live fulfillment then passes.
+
+Historical milestones remain in [the earlier production plan](archive/HOSTED-PRODUCT-PLAN-before-production-roadmap.md). They are evidence of earlier checks, not an up-to-date release checklist.

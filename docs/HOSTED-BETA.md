@@ -1,6 +1,6 @@
-# Invited hosted beta — December 14, 2026
+# Invited hosted beta — updated December 15, 2026
 
-Test at [seogeogo.netlify.app/app/](https://seogeogo.netlify.app/app/). The [splash](https://seogeogo.netlify.app/) also has a temporary domain-only public-data preview. This release uses the separate SEO GEO GO Supabase project, private reports and **Stripe test mode**. `LIVE_BILLING_ENABLED=false`; do not add a live Stripe key or enable live billing before the owner completes the signup-to-report acceptance test.
+Test at [seogeogo.com/app/](https://seogeogo.com/app/). The [splash](https://seogeogo.com/) also has a temporary domain-only public-data preview. This release uses the separate SEO GEO GO Supabase project, private reports and **Stripe test mode**. `LIVE_BILLING_ENABLED=false`; do not add a live Stripe key or enable live billing before the owner completes the signup-to-report acceptance test.
 
 The existing verified owner account is service-assigned as a super-user: no subscription, credit allowance or user spend cap is required. It uses a separate unlimited Treg server caller. Use a fresh invited Gmail plus-alias to test the normal card-required trial rather than the exempt owner account.
 
@@ -18,7 +18,7 @@ The preview excludes GSC, GA4 and private uploads even if a caller sends those f
 
 Creation is currently enabled through `2026-12-21T23:59:59Z`, controlled by `GUEST_PREVIEW_ENABLED` / `GUEST_PREVIEW_UNTIL`. Existing tickets expire seven days after creation. Current guest safeguards are three requests per hashed network/day, six total previews/day, two concurrent preview jobs and a $2 daily allowance using known settled costs plus active/unknown reservations. Each preview reserves $0.75; the capped guest Treg caller remains separate from the owner caller. Raw IP addresses are not stored.
 
-`seogeogo.com` is registered but has not been cut over. Before changing `APP_ORIGIN`, configure Netlify custom-domain/TLS and DNS, Supabase site/redirect URLs, Treg consent return hosts, Stripe return/webhook URLs and email links, and verify the complete flow on the new origin.
+`seogeogo.com` is the canonical HTTPS origin. DNS, certificate, auth redirects, APP_ORIGIN, Treg return hosts and Stripe sandbox callbacks were cut over on December 15. QA magic-link callback/private account access passed. Positive customer Google consent and the owner’s complete ordinary-user acceptance remain separate gates. See [the production roadmap](HOSTED-PRODUCT-PLAN.md).
 
 ## Test the customer journey
 
