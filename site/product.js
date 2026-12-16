@@ -24,7 +24,7 @@
  ];
  const tip=document.createElement('div');tip.id='providerTooltip';tip.className='provider-tooltip';tip.role='tooltip';tip.hidden=true;document.body.append(tip);let pinned=null;
  const orbitIds=['google','google-analytics','meta','moz','chatgpt','serpstat','claude','dataforseo','reddit','se-ranking','youtube','local-falcon'];
- const orbitAssets={google:'google.png',meta:'meta.png',chatgpt:'chatgpt.png',claude:'claude.webp',reddit:'reddit.png',youtube:'youtube.png'};
+ const orbitAssets={google:'google.webp',meta:'meta.webp',chatgpt:'chatgpt.webp',claude:'claude.webp',reddit:'reddit.webp',youtube:'youtube.webp'};
  const orbitProviders=orbitIds.map(id=>providers.find(p=>p[0]===id));
  if($('sourceOrbit'))$('sourceOrbit').innerHTML=orbitProviders.map(([id,name])=>`<a class="orbit-source" href="#playbook-step-${window.SOURCE_STEPS[id][0]}" data-provider="${id}" data-playbook-source="${id}" aria-label="${esc(name)}: explore its playbook steps" draggable="false"><span class="orbit-face provider-object${orbitAssets[id]?' orbit-extra':''}" aria-hidden="true">${orbitAssets[id]?`<img src="/site/providers/orbit-extra/${orbitAssets[id]}" alt="" draggable="false">`:''}</span><span class="orbit-name">${esc(name)}</span></a>`).join('');
  function hide(){tip.hidden=true;document.querySelectorAll('[data-provider]').forEach(b=>{b.setAttribute('aria-expanded','false');b.removeAttribute('aria-describedby');});pinned=null;}
