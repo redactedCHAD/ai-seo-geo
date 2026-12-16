@@ -2,7 +2,7 @@
  const sourceSteps = window.SOURCE_STEPS = {
   'google-search-console':[1,2,8,9], 'google-analytics':[1,11], moz:[4], serpstat:[3,4],
   dataforseo:[2,3,4,5], 'se-ranking':[4,9], cloro:[5], crawl4ai:[3,12],
-  serper:[5,12], 'local-falcon':[5], tomba:[12], treg:Array.from({length:12},(_,i)=>i+1)
+  serper:[5,12], 'local-falcon':[5], tomba:[12], google:[2,3,5], meta:[10,12], chatgpt:[5], claude:[5,6,7], reddit:[12], youtube:[12], treg:Array.from({length:12},(_,i)=>i+1)
  };
  const steps = [
   ['Baseline','Understand your starting point.','Read Search Console clicks, impressions and queries alongside Analytics traffic and recorded AI referrals. Separate branded demand from discovery.','A baseline worth comparing.','step1'],

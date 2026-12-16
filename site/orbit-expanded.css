@@ -1,0 +1,11 @@
+/* Twelve compact source tiles: six research connectors and six recognizable surfaces. */
+.orbit-hero[data-layout=orbit] .orbit-source{width:100px;gap:3px}
+.orbit-hero[data-layout=orbit] .orbit-source .orbit-face.provider-object{width:76px;height:76px}
+.orbit-hero .orbit-source .orbit-face.orbit-extra{background-image:none;background-color:transparent;border:0;box-shadow:none;overflow:visible}
+.orbit-hero .orbit-source .orbit-face.orbit-extra img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;filter:none}
+.orbit-hero .orbit-source .orbit-name{font-size:11px;font-weight:750;color:#292b25;background:#f4f0e5db;padding:2px 6px;border-radius:5px;text-shadow:none}
+.orbit-hero[data-layout=grid] .orbit-layer{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 10px}
+.orbit-hero[data-layout=grid] .orbit-source .orbit-face.provider-object{width:72px;height:72px}
+.orbit-hero .public-report-caption{margin:6px 0 11px}
+@media(max-width:1000px){.orbit-hero[data-layout=orbit] .orbit-source{width:78px}.orbit-hero[data-layout=orbit] .orbit-source .orbit-face.provider-object{width:60px;height:60px}.orbit-hero .orbit-source .orbit-name{font-size:9px}}
+@media(max-width:700px){.orbit-hero[data-layout=orbit] .orbit-source{width:56px}.orbit-hero[data-layout=orbit] .orbit-source .orbit-face.provider-object{width:47px;height:47px}.orbit-hero .orbit-source .orbit-name{font-size:8px;padding:2px 3px}.orbit-hero[data-layout=grid] .orbit-layer{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 4px}.orbit-hero[data-layout=grid] .orbit-source .orbit-face.provider-object{width:52px;height:52px}}
