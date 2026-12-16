@@ -113,7 +113,7 @@ The next milestone is an operable paid service: visible costs, recoverable jobs,
 | **5 · Paid launch** | Live Stripe configuration and fulfillment acceptance | All release gates pass; owner explicitly approves live charging. |
 | **6 · Grow deliberately** | Capacity, dataset governance and measured product expansion | Scale decisions follow observed cost, runtime, demand and quality. |
 
-**Recommended next build: Phase 1.** Your existing super-user account bypasses account credit/spend limits; an admin console will add operational visibility and logged controls. It is not built yet.
+**Phase 1 control room is live at [Owner operations](https://seogeogo.com/app/admin.html).** Your existing super-user role opens a private view of customers, jobs, source spend, credits, failures and append-only support notes. The next admin expansion covers safe intake pause, credit adjustments and verified reconciliation.
 
 [Read the full phased plan, admin specification and launch gates →](docs/HOSTED-PRODUCT-PLAN.md)
 

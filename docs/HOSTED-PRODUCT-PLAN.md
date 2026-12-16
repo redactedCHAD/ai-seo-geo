@@ -4,7 +4,7 @@
 
 [Product](https://seogeogo.com/) · [Workspace](https://seogeogo.com/app/) · [README](../README.md) · [Deployment guide](PRODUCTION.md)
 
-The goal is a paid service the owner can operate confidently: reliable twelve-step reports, visible source coverage and costs, private customer history, recoverable failures and understandable billing. This plan describes remaining work; proposed admin screens and infrastructure are not implemented by this document.
+The goal is a paid service the owner can operate confidently: reliable twelve-step reports, visible source coverage and costs, private customer history, recoverable failures and understandable billing. The owner control room now exists. Further admin actions and operational hardening remain in this plan.
 
 ## Starting point
 
@@ -16,7 +16,7 @@ The goal is a paid service the owner can operate confidently: reliable twelve-st
 | Reports | One site per dashboard, private downloads, immutable versions and history | Acceptance of partial reports, exports and refresh behavior with a normal account |
 | Google | Customer-scoped integration paths and CSV ingestion implemented; return hosts updated | Positive GSC/GA4 consent, property discovery, revoked access and wrong-property tests; Treg activation dependency remains |
 | Billing | Dedicated sandbox prices, Checkout, portal, signed events and credit transactions | Final trial/conversion/failure matrix, reminders and explicit approval of live billing |
-| Owner access | Service-assigned research_admins exemption exists | An actual operations dashboard and audited administrative controls |
+| Owner access | Service-assigned research_admins exemption exists | Owner control room and logged support notes implemented; intake pause, credit adjustments and reconciliation controls remain |
 | Operations | Scheduled stalled-job reconciliation and private storage exist | Alerting, support procedures, restore drill, retention/deletion and capacity plan |
 
 The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The repository's 28 tests passed at the domain cutover. These are dated evidence, not a substitute for production acceptance.
@@ -36,7 +36,7 @@ Planning estimate: **11–20 engineering days**, with overlap possible and exter
 
 ## Phase 1 · Owner control room
 
-Build `/admin/` in the existing cream/yellow/black system. It is separate from the customer's library and single-site dashboard. Start with read-only visibility, then add a small set of logged operational actions.
+The first control room is at `/app/admin.html` in the existing cream/yellow/black system. It is separate from the customer's library and single-site dashboard. Start with read-only visibility, then add a small set of logged operational actions.
 
 ### Proposed screens
 

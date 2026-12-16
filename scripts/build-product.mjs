@@ -16,6 +16,7 @@ await fs.writeFile(path.join(out,'index.html'),landing.replace('<!-- SOURCE_LEDG
 await fs.cp(path.join(root,'site'),path.join(out,'site'),{recursive:true});
 await fs.cp(path.join(root,'tool-ui'),path.join(out,'tool'),{recursive:true});
 await fs.cp(path.join(root,'app-ui'),path.join(out,'app'),{recursive:true});
+await bundle({entryPoints:[path.join(root,'app-ui','admin.js')],outfile:path.join(out,'app','admin.js'),bundle:true,minify:true,format:'esm',platform:'browser',target:'es2022',define:{'process.env.NODE_ENV':'"production"'},logLevel:'silent'});
 await bundle({entryPoints:[path.join(root,'app-ui','app.js')],outfile:path.join(out,'app','app.js'),bundle:true,minify:true,format:'esm',platform:'browser',target:'es2022',define:{'process.env.NODE_ENV':'"production"'},logLevel:'silent'});
 await bundle({entryPoints:[path.join(root,'app-ui','report.js')],outfile:path.join(out,'app','report.js'),bundle:true,minify:true,format:'esm',platform:'browser',target:'es2022',define:{'process.env.NODE_ENV':'"production"'},logLevel:'silent'});
 await fs.cp(path.join(root,'dashboard'),path.join(out,'dashboard'),{recursive:true});
