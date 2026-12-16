@@ -10,7 +10,7 @@
 
 # SEO GEO GO
 
-**All the data. One subscription.** A twelve-step website audit for solo SEOs, digital marketers and small agencies—bringing source evidence, priorities and implementation handoffs into one place.
+**All the data. One subscription.** A twelve-step website audit/growth plan backed by 23 Live Data Sources for small business owners, solo SEOs, digital marketers, small agencies—bringing source evidence, priorities and implementation handoffs into one place.
 
 Research the site, inspect the findings, then give your client or team a dashboard and a practical plan. Targeted provider APIs supply the research without requiring a separate dashboard subscription for every source queried.
 
