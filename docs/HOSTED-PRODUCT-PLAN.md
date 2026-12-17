@@ -12,14 +12,14 @@ The goal is a paid service the owner can operate confidently: reliable twelve-st
 | --- | --- | --- |
 | Domain | seogeogo.com has valid HTTPS; www and old Netlify links redirect; auth callback and account access checked | Include the custom domain in every final acceptance journey |
 | Accounts | Separate Supabase project, verified-email auth, profiles and owner RLS | Fresh non-admin signup, recovery and session acceptance by owner |
-| Research | Hosted Node pipeline, twelve-step output, checkpoints, raw evidence and indexed observations | Failure matrix, measured costs/runtime and promise-to-coverage review |
+| Research | Hosted Node pipeline, twelve-step output, pre-call evidence records, coverage accounting and fenced checkpoints | Full failure matrix, measured costs/runtime and owner review of source coverage |
 | Reports | One site per dashboard, private downloads, immutable versions and history | Acceptance of partial reports, exports and refresh behavior with a normal account |
-| Google | Customer-scoped integration paths and CSV ingestion implemented; return hosts updated | Positive GSC/GA4 consent, property discovery, revoked access and wrong-property tests; Treg activation dependency remains |
+| Google | Customer-scoped integration paths and CSV ingestion implemented; return hosts updated | Positive GSC/GA4 consent, property discovery, revoked access and wrong-property tests; Treg still lists both OAuth providers as disabled on December 17 |
 | Billing | Dedicated sandbox prices, Checkout, portal, signed events and credit transactions | Final trial/conversion/failure matrix, reminders and explicit approval of live billing |
-| Owner access | Service-assigned research_admins exemption exists | Owner control room and logged support notes implemented; intake pause, credit adjustments and reconciliation controls remain |
-| Operations | Scheduled stalled-job reconciliation and private storage exist | Alerting, support procedures, restore drill, retention/deletion and capacity plan |
+| Owner access | Service-assigned admin role, private console, support notes and logged verified-cost reconciliation | Intake pause, support credits and MFA for privileged actions |
+| Operations | Scheduled stalled-job reconciliation, 30-day guest link expiry and gated physical purge exist | Delivered alerts, restore drill, customer deletion workflow and capacity plan |
 
-The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The repository's 28 tests passed at the domain cutover. These are dated evidence, not a substitute for production acceptance.
+The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The local suite passed 31 tests on December 17. These are dated evidence, not a substitute for production acceptance.
 
 ## Delivery order
 

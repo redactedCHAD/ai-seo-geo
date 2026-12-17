@@ -6,6 +6,12 @@ export default async req=>route(req,['GET','POST'],async()=>{
  if(!await isAdmin(client,owner.id))return json({error:'Admin access required.'},403);
  if(req.method==='POST'){
   const data=await body(req,2048),reason=String(data.reason||'').trim();
+  if(data.action==='cost_reconciled'){
+   const actual=Number(data.actualUsd),callId=String(data.callId||'').trim();
+   if(!id.test(data.evidenceId)||!id.test(data.requestKey)||!Number.isFinite(actual)||actual<0||actual>10||callId.length>200||reason.length<20||reason.length>850)return json({error:'Enter a verified charge, evidence ID and a reason of 20–850 characters.'},400);
+   try{const saved=check(await client.rpc('research_reconcile_cost',{p_actor:owner.id,p_evidence:data.evidenceId,p_actual:actual,p_call_id:callId,p_reason:reason,p_request:data.requestKey}));return json({saved});}
+   catch(error){if(error.message.includes('job_not_terminal'))return json({error:'Wait for the job to finish before reconciling its charge.'},409);if(error.message.includes('not_unresolved'))return json({error:'This charge is already resolved or has no recorded estimate.'},409);throw error;}
+  }
   if(data.action!=='support_note'||!id.test(data.jobId)||!id.test(data.requestKey)||reason.length<12||reason.length>1000)return json({error:'Choose a job and enter a reason of 12–1000 characters.'},400);
   const job=check(await client.from('research_jobs').select('id').eq('id',data.jobId).maybeSingle());if(!job)return json({error:'Job not found.'},404);
   const result=await client.from('research_admin_events').insert({actor_id:owner.id,job_id:data.jobId,action:'support_note',reason,request_key:data.requestKey});
@@ -18,7 +24,7 @@ export default async req=>route(req,['GET','POST'],async()=>{
   client.from('research_sites').select('id,owner_id,domain').limit(500),
   client.from('research_credit_grants').select('owner_id,kind,amount,used,expires_at').order('created_at',{ascending:false}).limit(500),
   client.from('research_subscriptions').select('owner_id,plan,status,trial_end').limit(500),
-  client.from('research_evidence').select('job_id,source,status,cost_estimate,cost_actual,call_id,started_at').order('started_at',{ascending:false}).limit(1000),
+  client.from('research_evidence').select('id,job_id,source,endpoint,status,cost_estimate,cost_actual,call_id,started_at').order('started_at',{ascending:false}).limit(1000),
   client.from('research_admin_events').select('id,actor_id,job_id,action,reason,created_at').order('created_at',{ascending:false}).limit(100),
   client.from('research_previews').select('job_id,reserved_usd,actual_usd,created_at').order('created_at',{ascending:false}).limit(100)
  ]);

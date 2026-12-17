@@ -6,6 +6,7 @@ import {mkdtemp,mkdir} from 'node:fs/promises';
 import path from 'node:path';import os from 'node:os';import {gzipSync} from 'node:zlib';
 import {Store,hash} from '../tool/store.mjs';import {runAudit} from '../tool/pipeline.mjs';import {renderArtifacts} from '../tool/reports.mjs';
 import {parseUpload} from '../tool/inputs.mjs';
+import {syncEvidence} from './evidence-sync.mjs';
 const check=r=>{if(r.error)throw Error(r.error.message);return r.data;};
 export async function executeResearch(client,jobId=null,{pipeline}={}){
  const job=check(await client.rpc('research_claim',{p_job:jobId}))[0];if(!job)return {claimed:false};
@@ -20,7 +21,7 @@ export async function executeClaimedResearch(client,job,{pipeline}={}){
  const upload=async(objectPath,body,mime)=>{const r=await bucket.upload(objectPath,body,{contentType:mime,upsert:false});if(r.error&&!/already exists|duplicate/i.test(r.error.message))throw Error(r.error.message);return {object_path:objectPath,bytes:body.length,sha256:hash(body)};};
  const touch=async(objectPath,digest)=>{if(!check(await client.rpc('research_checkpoint_v2',{p_job:job.id,p_token:job.lease_token,p_path:objectPath,p_hash:digest,p_progress:store.progress||{phase:'preparing',done:0,total:job.config.plan?.calls?.length||0}})))heartbeatError();};
  const indexed=new Map();let saving=Promise.resolve();store.flush=()=>{const task=saving.then(async()=>{
-  if(stopped)heartbeatError();for(const source of store.evidence(job.id,true)){if(source.status==='pending'||indexed.get(source.id)===source.status+source.sha256)continue;const objectPath=prefix+'responses/'+source.id+'/'+source.sha256+'.json.gz';await upload(objectPath,gzipSync(Buffer.from(JSON.stringify(source))),'application/gzip');check(await client.from('research_evidence').upsert({id:source.id,job_id:job.id,owner_id:job.owner_id,source:source.source,endpoint:source.endpoint,status:source.status,bytes:source.bytes,sha256:source.sha256,truncated:!!source.truncated,started_at:source.started_at,finished_at:source.finished_at,cost_estimate:source.cost_estimate,cost_actual:source.cost_actual,call_id:source.call_id,error:source.error,object_path:objectPath},{onConflict:'id'}));indexed.set(source.id,source.status+source.sha256);}
+  if(stopped)heartbeatError();for(const source of store.evidence(job.id,true)){const fingerprint=source.status+source.sha256;if(indexed.get(source.id)===fingerprint)continue;await syncEvidence(client,source,job,prefix,async(objectPath,item)=>upload(objectPath,gzipSync(Buffer.from(JSON.stringify(item))),'application/gzip'));indexed.set(source.id,fingerprint);}
   const raw=Buffer.from(JSON.stringify(store.bundle(job.id))),digest=hash(raw),objectPath=prefix+'checkpoints/'+digest+'.json.gz';
   await upload(objectPath,gzipSync(raw),'application/gzip');await touch(objectPath,digest);
   if(previous&&previous!==objectPath)await bucket.remove([previous]);previous=objectPath;previousHash=digest;

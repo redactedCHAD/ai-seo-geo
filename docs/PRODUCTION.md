@@ -14,6 +14,7 @@ This guide describes the current deployment. The [production roadmap](HOSTED-PRO
 | Private outputs | Supabase private Storage; ownership-checked downloads and immutable report artifacts |
 | Collection | Netlify research background function calling `worker/research.mjs`; leased queue claims and checkpoints |
 | Scheduled recovery | `research-reconcile.mjs`; checks stalled jobs and dispatches queued work every five minutes |
+| Guest retention | `research-retention.mjs`; dry-run by default, purge requires two reviewed server flags |
 | Email | Resend SMTP through Supabase Auth; branded confirmation, magic-link and recovery templates |
 | Billing | Dedicated Stripe sandbox prices, webhook and portal; live charging disabled |
 
@@ -63,6 +64,14 @@ Use saved fixtures/read-only requests for routine release verification. A new au
 
 The current hosted worker has a twelve-minute deadline inside Netlify's background execution window. Preserve leases/fencing, per-source checkpoints, uncertain-call reconciliation and credit refund behavior. A timeout is not proof an upstream request was free or safe to replay.
 
+Provider attempts are indexed before the external request. A stalled attempt with an unknown charge is marked `uncertain` and appears in the owner console. Record a verified cost there only after checking provider evidence; the action is idempotent and logged. It does not replay the provider request or alter a historical report artifact.
+
+## Retention and restore gate
+
+Customer report versions remain private and retained until the account owner requests deletion. Guest preview links expire after 30 days. The scheduled retention worker counts expired, terminal guest previews in dry-run mode; it does not delete data unless **both** `GUEST_RETENTION_PURGE_ENABLED=true` and `BACKUP_RESTORE_VERIFIED=true` are set server-side.
+
+Before enabling physical purge, export a database backup and private Storage sample into an isolated environment, restore a preview and a customer report, verify their content hashes and dashboard rendering, and record the drill result. Only then set the two flags and inspect the first scheduled purge. The purge removes the expired guest job's private objects before its database rows; customer jobs and active previews are outside its scope. If object deletion fails, the database record remains for retry. Customer deletion requests need a separate reviewed workflow.
+
 `npm run worker` invokes the older saved-report worker, not an always-on hosted research service. A future VM service needs a reviewed wrapper around the research claim/execution path and graceful shutdown. Follow the hosting decision in the roadmap rather than enabling two competing dispatch paths.
 
 ## Incident and rollback outline
@@ -73,4 +82,4 @@ The current hosted worker has a twelve-minute deadline inside Netlify's backgrou
 4. Handle database changes with a reviewed forward repair or tested restoration; an older frontend deploy does not undo a migration.
 5. Verify ownership, queue state, credits, old report hashes and exports before resuming intake.
 
-Detailed admin controls, alerts, retention/deletion, backup restoration and paid-launch acceptance are remaining work in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as an implemented incident-management system.
+Intake controls, delivered alerts, a completed backup/restore drill, customer deletion requests and paid-launch acceptance remain in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as an implemented incident-management system.
