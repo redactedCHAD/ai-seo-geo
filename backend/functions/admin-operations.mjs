@@ -1,5 +1,6 @@
 import {route,user,json,check,body} from '../app-runtime.mjs';
 import {isAdmin} from '../admin.mjs';
+import {operationalAlerts} from '../operations-health.mjs';
 const id=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export default async req=>route(req,['GET','POST'],async()=>{
  const {client,owner}=await user(req);
@@ -18,7 +19,7 @@ export default async req=>route(req,['GET','POST'],async()=>{
   if(result.error&&result.error.code!=='23505')throw result.error;
   return json({saved:true,duplicate:result.error?.code==='23505'});
  }
- const [profiles,jobs,sites,grants,subscriptions,evidence,events,previews]=await Promise.all([
+ const [profiles,jobs,sites,grants,subscriptions,evidence,events,previews,stripeEvents]=await Promise.all([
   client.from('research_profiles').select('id,display_name,created_at').order('created_at',{ascending:false}).limit(100),
   client.from('research_jobs').select('id,owner_id,site_id,status,error,credit_refunded,billing_exempt,created_at,updated_at,lease_until,summary').order('created_at',{ascending:false}).limit(200),
   client.from('research_sites').select('id,owner_id,domain').limit(500),
@@ -26,9 +27,10 @@ export default async req=>route(req,['GET','POST'],async()=>{
   client.from('research_subscriptions').select('owner_id,plan,status,trial_end').limit(500),
   client.from('research_evidence').select('id,job_id,source,endpoint,status,cost_estimate,cost_actual,call_id,started_at').order('started_at',{ascending:false}).limit(1000),
   client.from('research_admin_events').select('id,actor_id,job_id,action,reason,created_at').order('created_at',{ascending:false}).limit(100),
-  client.from('research_previews').select('job_id,reserved_usd,actual_usd,created_at').order('created_at',{ascending:false}).limit(100)
+  client.from('research_previews').select('job_id,reserved_usd,actual_usd,created_at').order('created_at',{ascending:false}).limit(100),
+  client.from('research_stripe_events').select('status,created_at').order('created_at',{ascending:false}).limit(500)
  ]);
- const rows=[profiles,jobs,sites,grants,subscriptions,evidence,events,previews].map(check);
- return json({asOf:new Date().toISOString(),limits:{profiles:100,jobs:200,sites:500,grants:500,subscriptions:500,evidence:1000,events:100,previews:100},profiles:rows[0],jobs:rows[1],sites:rows[2],grants:rows[3],subscriptions:rows[4],evidence:rows[5],events:rows[6],previews:rows[7]});
+ const rows=[profiles,jobs,sites,grants,subscriptions,evidence,events,previews,stripeEvents].map(check);
+ return json({asOf:new Date().toISOString(),limits:{profiles:100,jobs:200,sites:500,grants:500,subscriptions:500,evidence:1000,events:100,previews:100,stripeEvents:500},profiles:rows[0],jobs:rows[1],sites:rows[2],grants:rows[3],subscriptions:rows[4],evidence:rows[5],events:rows[6],previews:rows[7],alerts:operationalAlerts({jobs:rows[1],evidence:rows[5],stripeEvents:rows[8]})});
 });
 export const config={path:'/api/admin/operations'};

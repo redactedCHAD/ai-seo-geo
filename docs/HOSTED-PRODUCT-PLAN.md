@@ -103,7 +103,7 @@ Owner acceptance sequence:
 
 ## Phase 4 · Data operations
 
-- Approve a retention schedule for raw payloads, uploads, reports, expired guest tickets, operational logs and database backups. Define deletion timing, backup expiry, legal exceptions and support turnaround. Do not claim indefinite customer retention until cost and policy are settled.
+- Retain customer report versions until account-owner deletion. Expire guest preview access after 30 days. Review raw payload, upload, operational log and backup retention separately. Define customer deletion timing, backup expiry, legal exceptions and support turnaround. Keep guest physical purge disabled until a backup/restore drill is recorded.
 - Keep full compressed originals in private object storage and searchable observations in Postgres. Record schema/source/run versions, content hashes, collection windows and source rights.
 - Separate private customer Google/CSV evidence from any reusable dataset. Dataset reuse requires explicit rights/consent and a documented transformation policy; collected data is not automatically licensed for resale or cross-customer use.
 - Implement dry-run orphan detection and reviewed cleanup. Define how an approved customer deletion removes raw artifacts and derived data without corrupting other accounts.

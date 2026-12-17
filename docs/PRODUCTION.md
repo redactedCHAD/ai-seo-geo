@@ -15,6 +15,7 @@ This guide describes the current deployment. The [production roadmap](HOSTED-PRO
 | Collection | Netlify research background function calling `worker/research.mjs`; leased queue claims and checkpoints |
 | Scheduled recovery | `research-reconcile.mjs`; checks stalled jobs and dispatches queued work every five minutes |
 | Guest retention | `research-retention.mjs`; dry-run by default, purge requires two reviewed server flags |
+| Operations health | `research-health.mjs`; daily queue, cost, provider and webhook checks; private owner console and optional owner email |
 | Email | Resend SMTP through Supabase Auth; branded confirmation, magic-link and recovery templates |
 | Billing | Dedicated Stripe sandbox prices, webhook and portal; live charging disabled |
 
@@ -74,6 +75,12 @@ Before enabling physical purge, export a database backup and private Storage sam
 
 `npm run worker` invokes the older saved-report worker, not an always-on hosted research service. A future VM service needs a reviewed wrapper around the research claim/execution path and graceful shutdown. Follow the hosting decision in the roadmap rather than enabling two competing dispatch paths.
 
+## Operations alerts
+
+The owner control room shows aged queued jobs, expired leases, unresolved provider charges, repeated provider failures and delayed or failed Stripe webhook events. A scheduled health check runs daily at 09:15 UTC. Set `OPS_ALERTS_ENABLED=true`, `OPS_ALERT_EMAIL` and a server-only `RESEND_API_KEY` to email the owner when an alert exists. Email requests use a daily idempotency key. Review the provider's accepted response and verify delivery separately; do not count API acceptance as inbox delivery. The console and check use bounded recent records, so investigate older history in Supabase if counts may exceed the query limits.
+
+Keep the email key scoped to sending and restricted to the verified sender domain. Do not expose it in browser variables or static output.
+
 ## Incident and rollback outline
 
 1. Pause new guest/account intake separately if the incident requires it; keep existing report access available where safe.
@@ -82,4 +89,4 @@ Before enabling physical purge, export a database backup and private Storage sam
 4. Handle database changes with a reviewed forward repair or tested restoration; an older frontend deploy does not undo a migration.
 5. Verify ownership, queue state, credits, old report hashes and exports before resuming intake.
 
-Intake controls, delivered alerts, a completed backup/restore drill, customer deletion requests and paid-launch acceptance remain in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as an implemented incident-management system.
+Intake controls, verified alert delivery, a completed backup/restore drill, customer deletion requests and paid-launch acceptance remain in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as an implemented incident-management system.
