@@ -1,6 +1,6 @@
 # SEO GEO GO · Production roadmap
 
-**December 15, 2026 · Planning document · Live billing remains OFF**
+**Updated December 17, 2026 · Planning document · Live billing remains OFF**
 
 [Product](https://seogeogo.com/) · [Workspace](https://seogeogo.com/app/) · [README](../README.md) · [Deployment guide](PRODUCTION.md)
 
@@ -28,7 +28,7 @@ The latest public configuration check confirmed the canonical origin, configured
 | 1 · Owner control room | 3–5 engineering days | Existing owner role and research tables | Owner can inspect health/costs and safely resolve a failed report |
 | 2 · Report reliability | 3–5 days | Read-only admin visibility; can overlap Phase 1 | Failure/restart/cost tests pass without duplicate collection |
 | 3 · Customer acceptance | 2–4 days | Reliable pipeline; Treg activation for Google | Owner accepts the full non-admin journey |
-| 4 · Data & operations | 2–4 days | Cost/runtime measurements | Restore, deletion, alerts and deployment rollback verified |
+| 4 · Data operations | 2–4 days | Cost/runtime measurements | Restore, deletion, alerts and deployment rollback verified |
 | 5 · Paid launch | 1–2 days plus observation | Phases 1–4 and owner approval | Controlled live fulfillment and reconciliation pass |
 | 6 · Growth | Ongoing | Stable launch metrics | Capacity and product expansion justified by usage |
 
@@ -66,7 +66,7 @@ Proposed API surface: authenticated `/api/admin/overview`, `/jobs`, `/customers`
 
 **Acceptance:** a normal user and an unauthenticated caller cannot access any admin data or action; forged roles fail; all mutations have one audit event and are idempotent. The owner can explain a failed report's source coverage, charges and credit outcome from the console.
 
-## Phase 2 · Report reliability and unit economics
+## Phase 2 · Report reliability
 
 Make the current pipeline operable before expanding its scope.
 
@@ -80,7 +80,7 @@ Make the current pipeline operable before expanding its scope.
 
 **Acceptance:** repeated submission cannot duplicate a job/charge; restarted work cannot publish with a stale lease; history hashes stay unchanged; missing sources are visible; every terminal job has an explainable credit and cost result.
 
-## Phase 3 · Customer Google connections and owner acceptance
+## Phase 3 · Customer acceptance
 
 Treg staff activation is an external dependency. Keep uploads available and label connection availability honestly until a real customer's consent path succeeds.
 
@@ -101,7 +101,7 @@ Owner acceptance sequence:
 
 **Acceptance:** owner signs off on the ordinary customer flow, exported output and history. Positive Google consent is required to advertise connected-Google availability; otherwise explicitly launch CSV-only scope and revise the promise before selling it.
 
-## Phase 4 · Data, support and deployment operations
+## Phase 4 · Data operations
 
 - Approve a retention schedule for raw payloads, uploads, reports, expired guest tickets, operational logs and database backups. Define deletion timing, backup expiry, legal exceptions and support turnaround. Do not claim indefinite customer retention until cost and policy are settled.
 - Keep full compressed originals in private object storage and searchable observations in Postgres. Record schema/source/run versions, content hashes, collection windows and source rights.
@@ -125,7 +125,7 @@ A [Cloudflare Worker](https://developers.cloudflare.com/workers/platform/limits/
 
 Important implementation distinction: `worker/runner.mjs` is the legacy saved-report renderer. A VPS research service must wrap the current `worker/research.mjs` claim/execution path; merely running `npm run worker` would not move the hosted research pipeline. Exactly one dispatch policy should own work; leases remain the final duplicate-work fence.
 
-## Phase 5 · Controlled paid launch
+## Phase 5 · Paid launch
 
 Approved pricing to test: **Solo $99 / 4 reports**, **Agency $249 / 20**, with **one report over a seven-day trial**, verified email and card required. A full refresh consumes one credit; views/downloads do not. Credits do not roll over. Make final report limits and partial/refund policy visible before Checkout.
 
@@ -135,7 +135,7 @@ Before switching on charging, obtain the owner's explicit launch approval. Then 
 
 **Acceptance:** completed launch checklist, owner approval, verified live fulfillment and a rollback path that stops new charging/intake without destroying historical reports. Start with a small invited cohort and review cost/error/support metrics daily.
 
-## Phase 6 · Grow from measured demand
+## Phase 6 · Growth
 
 Add agency organizations/roles, scheduled refreshes with explicit credit consent, comparable report diffs, recurring monitoring and deeper Pathworthy integration only after the core service is stable. Introduce larger audits through measured capacity and unit economics. Partition observations or add an analytical warehouse when actual query/volume data justifies it.
 

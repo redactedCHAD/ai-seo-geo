@@ -107,11 +107,11 @@ The next milestone is an operable paid service: visible costs, recoverable jobs,
 | Phase | Deliverable | Exit condition |
 | --- | --- | --- |
 | **1 · Owner control room** | Admin overview, users, jobs, costs and an audit log | Owner can identify a failed report and explain its credit/spend outcome; non-admins are denied. |
-| **2 · Reliable reports** | Recovery, cost reconciliation, coverage QA and queue limits | Restart and provider failures produce a usable report or a clear failure/refund without duplicate charges. |
+| **2 · Report reliability** | Recovery, cost reconciliation and coverage checks | Restart and provider failures produce a usable report or a clear failure/refund without duplicate charges. |
 | **3 · Customer acceptance** | GSC/GA4 consent and the complete non-admin journey | A fresh tester signs up, verifies email, starts a sandbox trial and receives their own report/exports. |
-| **4 · Data & operations** | Retention, deletion, backups, restore drill and alerts | A private report can be restored; customer isolation and retention behavior are verified. |
-| **5 · Paid launch** | Live Stripe configuration and fulfillment acceptance | All release gates pass; owner explicitly approves live charging. |
-| **6 · Grow deliberately** | Capacity, dataset governance and measured product expansion | Scale decisions follow observed cost, runtime, demand and quality. |
+| **4 · Data operations** | Retention, deletion, backups, restore testing and alerts | A private report can be restored; customer isolation and retention behavior are verified. |
+| **5 · Paid launch** | Approved live Stripe rollout and fulfillment verification | All release gates pass; owner explicitly approves live charging. |
+| **6 · Growth** | Agency roles, scheduled refreshes and capacity expansion | Scale decisions follow observed cost, runtime, demand and quality. |
 
 **Phase 1 control room is live at [Owner operations](https://seogeogo.com/app/admin.html).** Your existing super-user role opens a private view of customers, jobs, source spend, credits, failures and append-only support notes. The next admin expansion covers safe intake pause, credit adjustments and verified reconciliation.
 
