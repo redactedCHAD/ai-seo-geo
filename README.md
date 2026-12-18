@@ -19,6 +19,8 @@ Research the site, inspect the findings, then give your client or team a dashboa
 
 ## From website to next steps
 
+The splash includes a 20-second product film built with Remocn typography and focus transitions. See [the editable hero film workspace](promo/README.md) for source, sample provenance and render commands.
+
 | 01 · Start | 02 · Investigate | 03 · Deliver |
 | --- | --- | --- |
 | Enter a website. Account audits also accept GSC/GA4 exports. | Explore a complete twelve-step dashboard with sources, coverage and collection dates. | Save a styled PDF, Markdown brief, offline HTML or private evidence archive. |
