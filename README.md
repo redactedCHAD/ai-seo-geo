@@ -19,7 +19,7 @@ Research the site, inspect the findings, then give your client or team a dashboa
 
 ## From website to next steps
 
-The splash includes a 20-second product film built with Remocn typography and focus transitions. See [the editable hero film workspace](promo/README.md) for source, sample provenance and render commands.
+An optional 20-second product film is preserved in [the editable hero film workspace](promo/README.md), with source, sample provenance and render commands.
 
 | 01 · Start | 02 · Investigate | 03 · Deliver |
 | --- | --- | --- |
