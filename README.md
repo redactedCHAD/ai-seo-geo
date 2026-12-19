@@ -4,6 +4,7 @@
 <p align="center">
 <a href="https://seogeogo.com/"><strong>Get a report ↗</strong></a> ·
 <a href="https://seogeogo.com/app/">Your workspace</a> ·
+<a href="https://seogeogo.com/watch/">Watch the product film</a> ·
 <a href="https://seogeogo.com/dashboard/?site=seolittleton">Explore an audit</a> ·
 <a href="docs/HOSTED-PRODUCT-PLAN.md">Production roadmap</a>
 </p>
@@ -19,7 +20,7 @@ Research the site, inspect the findings, then give your client or team a dashboa
 
 ## From website to next steps
 
-An optional 20-second product film is preserved in [the editable hero film workspace](promo/README.md), with source, sample provenance and render commands.
+The separate [VSL page](https://seogeogo.com/watch/) features the 24-second product film, Treg-generated narration, English captions and a seven-day trial CTA. It opens signup and then the plan screen; hosted beta checkout remains in Stripe sandbox mode for invited accounts. The original splash keeps its provider orbit. See [the editable film workspace](promo/README.md) for sources and render commands.
 
 | 01 · Start | 02 · Investigate | 03 · Deliver |
 | --- | --- | --- |

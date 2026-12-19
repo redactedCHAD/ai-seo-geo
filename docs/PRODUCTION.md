@@ -53,6 +53,7 @@ Record the source commit, deploy ID, migration version and any changed server se
 ## Verify after a release
 
 - Splash, workspace and saved dashboard return successfully over HTTPS.
+- `/watch/` serves the narrated VSL, captions and explicit trial links. `intent=trial` opens signup; the selected plan intent survives the email-verification return for up to 24 hours. It never submits checkout automatically. The beta invitation gate and live-billing-off control still apply.
 - www and the old Netlify hostname preserve paths and queries while redirecting to seogeogo.com.
 - `/api/app/config` reports the expected origin, test mode and `liveBillingEnabled:false`.
 - Login/recovery return to the new origin; account APIs reject missing/foreign identities.

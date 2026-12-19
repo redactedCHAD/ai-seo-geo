@@ -8,4 +8,4 @@ async function install(name){
  for(const dep of item.registryDependencies||[])if(dep.startsWith('@remocn/'))await install(dep.split('/').pop());
  console.log('Installed '+name);
 }
-await install('kinetic-center-build');await install('focus-pull');
+for(const name of process.argv.slice(2).length?process.argv.slice(2):['kinetic-center-build','focus-pull'])await install(name);

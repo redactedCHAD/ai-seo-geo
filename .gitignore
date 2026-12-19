@@ -8,6 +8,7 @@ node_modules/
 .local/
 .netlify/
 publish/
+promo/review/
 
 supabase/.temp/
 supabase/.branches/
