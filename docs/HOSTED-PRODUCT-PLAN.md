@@ -1,6 +1,16 @@
 # SEO GEO GO · Production roadmap
 
-**Updated December 17, 2026 · Planning document · Live billing remains OFF**
+**Updated December 19, 2026 · Delivery roadmap · Live billing remains OFF**
+
+## Revised delivery priorities
+
+Owner direction: the core offer is an actionable, professionally presented report for a marketing-aware small or medium business owner who wants to act without buying a stack of tools or retaining an agency. Public website and third-party evidence must deliver standalone value. GSC/GA4 OAuth is optional enrichment and is no longer a blocker for the public-data offer; connected-Google claims still require positive consent verification.
+
+Finish operational recovery and the ordinary signup → trial → public-data report journey first. Then narrow the report around performance/Lighthouse, AEO/GEO and AI visibility, comparable competitor evidence in SERPs and AI answers, and outreach/backlink research with a practical plan. Preserve source coverage, dates, costs and uncertainty.
+
+Next: improve report UI/UX to match the original sample dashboard's styling, layout, components and interactions. The report should be agency-quality for monthly or quarterly review, with a concise decision layer and expandable evidence. Keep the owner-facing summary separate from the deeper implementation handoff.
+
+Last feature addition: optional GSC/GA4 export uploads in CSV **and XLSX**. CSV ingestion already exists; XLSX is not implemented yet. Scope spreadsheet parsing, file/sheet limits, formula handling, schema mapping and original-byte retention before offering XLSX uploads. Do not move the upload work ahead of operational acceptance and report presentation.
 
 [Product](https://seogeogo.com/) · [Workspace](https://seogeogo.com/app/) · [README](../README.md) · [Deployment guide](PRODUCTION.md)
 
@@ -19,7 +29,7 @@ The goal is a paid service the owner can operate confidently: reliable twelve-st
 | Owner access | Service-assigned admin role, private console, support notes and logged verified-cost reconciliation | Intake pause, support credits and MFA for privileged actions |
 | Operations | Scheduled stalled-job reconciliation, 30-day guest link expiry and gated physical purge exist | Delivered alerts, restore drill, customer deletion workflow and capacity plan |
 
-The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The local suite passed 31 tests on December 17. These are dated evidence, not a substitute for production acceptance.
+The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The local suite passed 38 tests on December 19. Application recovery and browser rendering checks are recorded in [data operations](DATA-OPERATIONS.md). Fresh non-admin email signup and verification passed; the remaining ordinary-customer trial/report journey is still under acceptance. These are dated evidence, not a substitute for owner acceptance.
 
 ## Delivery order
 

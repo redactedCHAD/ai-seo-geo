@@ -72,7 +72,9 @@ Provider attempts are indexed before the external request. A stalled attempt wit
 
 Customer report versions remain private and retained until the account owner requests deletion. Guest preview links expire after 30 days. The scheduled retention worker counts expired, terminal guest previews in dry-run mode; it does not delete data unless **both** `GUEST_RETENTION_PURGE_ENABLED=true` and `BACKUP_RESTORE_VERIFIED=true` are set server-side.
 
-Before enabling physical purge, export a database backup and private Storage sample into an isolated environment, restore a preview and a customer report, verify their content hashes and dashboard rendering, and record the drill result. Only then set the two flags and inspect the first scheduled purge. The purge removes the expired guest job's private objects before its database rows; customer jobs and active previews are outside its scope. If object deletion fails, the database record remains for retry. Customer deletion requests need a separate reviewed workflow.
+The December 19 application recovery drill restored 20 application tables and verified 666 private objects, including 11 report artifacts. Guest, hosted and imported reports rendered in an isolated browser check. The application-recovery and deletion flags are configured following that drill. This does not establish recovery of managed Supabase Auth or the hosted project. See [the recovery scope and evidence](DATA-OPERATIONS.md).
+
+The guest purge removes the expired guest job's private objects before its database rows; customer jobs and active previews are outside its scope. If object deletion fails, the database record remains for retry. Customer saved-research deletion is available in Profile with a 24-hour cancellation window, subscription/research blockers and a fenced background worker. It preserves identity, billing, connection and support records. Account closure is a separate operation.
 
 `npm run worker` invokes the older saved-report worker, not an always-on hosted research service. A future VM service needs a reviewed wrapper around the research claim/execution path and graceful shutdown. Follow the hosting decision in the roadmap rather than enabling two competing dispatch paths.
 
@@ -90,4 +92,4 @@ Keep the email key scoped to sending and restricted to the verified sender domai
 4. Handle database changes with a reviewed forward repair or tested restoration; an older frontend deploy does not undo a migration.
 5. Verify ownership, queue state, credits, old report hashes and exports before resuming intake.
 
-Intake controls, verified alert delivery, a completed backup/restore drill, customer deletion requests and paid-launch acceptance remain in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as an implemented incident-management system.
+Application-level recovery, customer research-deletion requests and delivered owner alerts have evidence in [data operations](DATA-OPERATIONS.md). Off-device backup/key recovery, managed Auth/project restoration, emergency intake controls and paid-launch acceptance remain in the [phased production plan](HOSTED-PRODUCT-PLAN.md). Do not present this outline as a complete incident-management system.

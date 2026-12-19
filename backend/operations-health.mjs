@@ -1,6 +1,6 @@
 import {check} from './app-runtime.mjs';
 
-export function operationalAlerts({jobs=[],evidence=[],stripeEvents=[]},clock=Date.now()){
+export function operationalAlerts({jobs=[],evidence=[],stripeEvents=[],deletions=[]},clock=Date.now()){
  const older=(date,minutes)=>date&&clock-Date.parse(date)>minutes*60000;
  const alerts=[];
  const queued=jobs.filter(j=>j.status==='queued'&&older(j.created_at,15)).length;
@@ -14,15 +14,18 @@ export function operationalAlerts({jobs=[],evidence=[],stripeEvents=[]},clock=Da
  if(unsettled)alerts.push({kind:'cost',count:unsettled,label:'Provider charges unresolved over an hour'});
  if(webhooks)alerts.push({kind:'webhook',count:webhooks,label:'Delayed or failed Stripe events'});
  for(const [source,count]of repeated)alerts.push({kind:'provider',source,count,label:`Repeated ${source} failures in 24 hours`});
+ const blocked=deletions.filter(d=>d.status==='failed'||d.status==='running'&&older(d.started_at,60)||d.status==='queued'&&older(d.execute_after,1440)).length;
+ if(blocked)alerts.push({kind:'deletion',count:blocked,label:'Research deletion requests need attention'});
  return alerts;
 }
 export async function loadOperationalAlerts(client){
- const [jobs,evidence,stripeEvents]=await Promise.all([
+ const [jobs,evidence,stripeEvents,deletions]=await Promise.all([
   client.from('research_jobs').select('status,created_at,lease_until').order('created_at',{ascending:false}).limit(500),
   client.from('research_evidence').select('source,status,cost_estimate,cost_actual,started_at').order('started_at',{ascending:false}).limit(2000),
-  client.from('research_stripe_events').select('status,created_at').order('created_at',{ascending:false}).limit(500)
+  client.from('research_stripe_events').select('status,created_at').order('created_at',{ascending:false}).limit(500),
+  client.from('research_deletion_requests').select('status,execute_after,started_at').in('status',['queued','running','failed']).limit(500)
  ]);
- return operationalAlerts({jobs:check(jobs),evidence:check(evidence),stripeEvents:check(stripeEvents)});
+ return operationalAlerts({jobs:check(jobs),evidence:check(evidence),stripeEvents:check(stripeEvents),deletions:check(deletions)});
 }
 export async function sendOperationalAlert({apiKey,to,from='SEO GEO GO <seogeogo@seolittleton.com>',day=new Date().toISOString().slice(0,10),test=false,transport=fetch}){
  if(!apiKey||!to)throw Error('Operations email is not configured.');

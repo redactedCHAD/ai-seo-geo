@@ -6,6 +6,7 @@ async function pathsUnder(bucket,prefix){
  for(let offset=0;;offset+=1000){
   const entries=check(await bucket.list(prefix,{limit:1000,offset}));
   for(const entry of entries){
+   if(!entry.name||['.','..'].includes(entry.name)||entry.name.includes('/'))throw Error('Invalid Storage entry');
    const path=prefix+'/'+entry.name;
    if(entry.id==null)files.push(...await pathsUnder(bucket,path));
    else files.push(path);
@@ -14,7 +15,7 @@ async function pathsUnder(bucket,prefix){
  }
  return files;
 }
-async function removeFolder(bucket,prefix){
+export async function removeFolder(bucket,prefix){
  const files=await pathsUnder(bucket,prefix);
  for(let i=0;i<files.length;i+=1000)check(await bucket.remove(files.slice(i,i+1000)));
  return files.length;
