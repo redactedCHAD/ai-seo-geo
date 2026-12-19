@@ -5,7 +5,7 @@
 <a href="https://seogeogo.com/"><strong>Get a report ↗</strong></a> ·
 <a href="https://seogeogo.com/app/">Your workspace</a> ·
 <a href="https://seogeogo.com/watch/">Watch the product film</a> ·
-<a href="https://seogeogo.com/dashboard/?site=seolittleton">Explore an audit</a> ·
+<a href="https://seogeogo.com/app/report.html?sample=distropixel">Business-owner dashboard</a> · <a href="https://seogeogo.com/dashboard/?site=seolittleton">Explore an audit</a> ·
 <a href="docs/HOSTED-PRODUCT-PLAN.md">Production roadmap</a>
 </p>
 
@@ -165,7 +165,7 @@ Collected response bytes, original CSVs, normalized observations and report vers
 
 ## Validation & project map
 
-**43 automated tests passed for the business-owner dashboard release.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
+**44 automated tests passed for the business-owner dashboard and public sample release.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
 
 | Start here | Purpose |
 | --- | --- |

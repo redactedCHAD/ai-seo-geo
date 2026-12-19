@@ -1,3 +1,5 @@
+import {businessSample} from '../tool/business-sample.mjs';
+import {renderArtifacts} from '../tool/reports.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -23,6 +25,11 @@ await bundle({entryPoints:[path.join(root,'app-ui','report.js')],outfile:path.jo
 await fs.cp(path.join(root,'dashboard'),path.join(out,'dashboard'),{recursive:true});
 const raw=await fs.readFile(path.join(root,'dashboard/data.js'),'utf8');
 const data=JSON.parse(raw.replace(/^window\.SEO_DASHBOARD_DATA\s*=\s*/,'').replace(/;\s*$/,''));
+const sample=businessSample(data.sites.distropixel),sampleDir=path.join(out,'samples','distropixel-business');
+await fs.mkdir(sampleDir,{recursive:true});await fs.writeFile(path.join(sampleDir,'data.json'),JSON.stringify(sample));
+const sampleArtifacts={};await renderArtifacts({run:()=>({...sample.job,domain:'distropixel.com',url:sample.job.config.url,updated_at:sample.job.created_at}),findings:()=>sample.findings,evidence:()=>sample.evidence,artifact:(_id,kind,_type,body)=>sampleArtifacts[kind]=body},sample.job.id);
+await Promise.all([fs.writeFile(path.join(sampleDir,'report.html'),sampleArtifacts.report),fs.writeFile(path.join(sampleDir,'handoff.md'),sampleArtifacts.markdown)]);
+await fs.writeFile(path.join(sampleDir,'evidence.json'),JSON.stringify({note:'Published OG sample fragments, not a private account archive.',evidence:sample.sampleEvidence},null,2));
 const hero={};
 for(const [key,s]of Object.entries(data.sites))hero[key]={domain:s.meta.domain,impressions:s.kpis.impressions,priorImpressions:s.kpis.priorImpressions,mobilePerf:s.kpis.mobilePerf,mobileLcp:s.kpis.mobileLcp,indexed:s.kpis.indexedTop10,inspected:s.kpis.inspectedCount,aiNamed:s.kpis.allEnginesNamed,aiTotal:s.kpis.allEnginesTotal,daily:s.step1.daily,engines:Object.entries(s.step5.engineTotals).map(([k,e])=>({name:({chatgpt:'ChatGPT',gemini:'Gemini',googleAiMode:'Google AI Mode',perplexity:'Perplexity',claude:'Claude'})[k],named:e.named,total:e.total})),insight:key==='seolittleton'?'Impressions grew in this saved window. The audit also flags overlapping page targets that merit review.':'The saved audit flags canonical URL inconsistencies. Review the current site before implementing its recommendations.'};
 await fs.writeFile(path.join(out,'site/hero-data.js'),'window.HERO_DATA='+JSON.stringify(hero)+';');

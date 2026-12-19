@@ -1,6 +1,16 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {businessModel,businessOverview,businessPlan,businessSignals} from '../tool/business-report.mjs';
+import {readFile} from 'node:fs/promises';
+import {businessSample} from '../tool/business-sample.mjs';
+import {renderStep} from '../tool/presentation.mjs';
+
+test('public business sample uses only OG published observations and renders all twelve sections',async()=>{
+ const raw=await readFile('dashboard/data.js','utf8'),saved=JSON.parse(raw.replace(/^window\.SEO_DASHBOARD_DATA\s*=\s*/,'').replace(/;\s*$/,'')),d=saved.sites.distropixel,original=JSON.stringify(d),r=businessSample(d);
+ assert.equal(r.job.config.url,'https://distropixel.com/');assert.equal(r.job.summary.insights.lighthouse[0].scores.performance,d.kpis.mobilePerf);assert.equal(r.job.summary.insights.authority[0].referringDomains,d.kpis.mozLinkingRootDomains);assert.equal(JSON.stringify(d),original);assert.ok(!JSON.stringify(r).includes('owner_id'));assert.ok(r.job.summary.insights.coverageNotes.some(n=>n.reason.includes('No new scan')));
+ for(let step=1;step<=12;step++)assert.ok(renderStep(step,r.job.summary,r.findings).length>50);
+ for(const row of r.evidence)assert.equal(Buffer.byteLength(r.sampleEvidence[row.id].body),row.bytes);
+});
 
 test('owner priorities group repeated issues, retain all evidence and keep Google requests optional',()=>{
  const findings=[{title:'Duplicate title',category:'content',severity:'medium',recommendation:'Review titles',url:'https://example.com/a',detail:'Also /b',evidence_id:'a'},{title:'Duplicate title',category:'content',severity:'high',recommendation:'Review titles',url:'https://example.com/b',detail:'Also /a',evidence_id:'b'},{title:'Add Search Console evidence',category:'input',severity:'high'}];

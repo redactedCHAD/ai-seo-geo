@@ -34,3 +34,9 @@ Further product work: deeper selected peer/AI/outreach research, an explicit com
 - Production: [seogeogo.com/app/](https://seogeogo.com/app/), Netlify deploy `6b26d730b5520c2bf4a01d0d`. Functions were explicitly repackaged without the prior build cache so the report worker includes its new renderer, styles and embedded-font asset.
 - 43 automated tests passed. Desktop/mobile fixture checks and the current-dashboard PDF button also passed against the deployed frontend. API report/evidence responses were mocked for that UI check; no new paid audit was started.
 - Post-deploy public config confirms the canonical origin, sandbox mode and `liveBillingEnabled:false`.
+
+## Direct public review link
+
+[Open the DistroPixel business-owner dashboard](https://seogeogo.com/app/report.html?sample=distropixel). No login is needed. This read-only example adapts only the deliberately published December 12 OG dataset; it does not publish a private customer job or use the deleted acceptance account. Source inspection shows those published fragments, with their hashes. Downloads are generated from that same public dataset. No fresh research or billing is triggered.
+
+A fourth presentation test verifies source preservation and all twelve sections for the public adapter (44 tests total). The live account and guest authorization paths remain separate from the explicit public sample mode.
