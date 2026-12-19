@@ -13,10 +13,10 @@
 
 **All the data. One subscription.** A twelve-step website audit & growth plan backed by 23 live data sources for: small business owners, solo SEOs, digital marketers, small agencies—bringing source evidence, priorities and implementation handoffs into one place.
 
-Research the site, inspect the findings, then give your client or team a dashboard and a practical plan. Targeted provider APIs supply the research without requiring a separate dashboard subscription for every source queried.
+See what to fix, where competitors win, and which actions to take next. Built for business owners who want an evidence-backed plan without managing a stack of SEO subscriptions. Targeted provider APIs supply the research without requiring a separate dashboard subscription for every source queried.
 
 > **Hosted beta · Updated December 19, 2026**
-> **[seogeogo.com](https://seogeogo.com)** is live with HTTPS. [Ordinary-customer acceptance](docs/CUSTOMER-ACCEPTANCE.md) covered signup, email verification, sandbox trial, a public-data partial report, exports, isolation, cancellation and research deletion. The owner control room is deployed. **Live billing is OFF.** Google OAuth is optional and still awaits provider activation. [Recovery evidence](docs/DATA-OPERATIONS.md) includes an encrypted private Drive backup and verified restore. Report UI/UX parity with the original samples is the next product priority; optional CSV/XLSX enrichment comes last.
+> **[seogeogo.com](https://seogeogo.com)** is live with HTTPS. [Ordinary-customer acceptance](docs/CUSTOMER-ACCEPTANCE.md) covered signup, email verification, sandbox trial, a public-data partial report, exports, isolation, cancellation and research deletion. The owner control room is deployed. **Live billing is OFF.** Google OAuth is optional and still awaits provider activation. [Recovery evidence](docs/DATA-OPERATIONS.md) includes an encrypted private Drive backup and verified restore. Account and guest reports now open in the business-owner dashboard, using the original sample’s styling and components. Google enrichment remains optional; upload expansion comes last.
 
 ## From website to next steps
 
@@ -26,6 +26,11 @@ The separate [VSL page](https://seogeogo.com/watch/) features the 24-second prod
 | --- | --- | --- |
 | Enter a website. Account audits also accept GSC/GA4 exports. | Explore a complete twelve-step dashboard with sources, coverage and collection dates. | Save a styled PDF, Markdown brief, offline HTML or private evidence archive. |
 
+- **Actions first.** Repeated findings become one task with every affected page and source preserved. The first three actions lead the report.
+- **Four areas to explore.** Performance, AI/local visibility, competitors, and authority/outreach, followed by a suggested 30–90 day action sequence.
+- **Original dashboard components.** Metric ledger, horizontal rail, measurement charts, filterable tables, source inspection and expandable AI answers; switch to the detailed twelve-step playbook at any time.
+- **Optional Google data.** GSC/GA4 enrich the public-data report. Missing private metrics do not create empty headline charts or count as zero.
+- **Styled exports.** New offline reports/PDFs and Markdown handoffs lead with the same grouped actions. The dashboard PDF presents the saved snapshot in the new layout; original stored export versions remain intact.
 - **One website per dashboard.** A separate library organizes your sites and saved reports.
 - **Refresh without losing history.** Every run creates its own immutable snapshot and downloads.
 - **Evidence you can inspect.** Source responses, provider call IDs, original bytes, hashes and findings stay connected.
@@ -160,7 +165,7 @@ Collected response bytes, original CSVs, normalized observations and report vers
 
 ## Validation & project map
 
-**28 automated tests passed on December 15.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
+**43 automated tests passed for the business-owner dashboard release.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
 
 | Start here | Purpose |
 | --- | --- |

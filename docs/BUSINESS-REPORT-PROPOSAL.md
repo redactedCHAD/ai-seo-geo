@@ -1,6 +1,6 @@
 # SEO GEO GO · Business report direction
 
-Proposal for review after operational acceptance. This does not change the approved beta prices or enable live billing.
+Direction approved for implementation. The business-owner dashboard is now the default for account and guest reports; see [release behavior and validation](BUSINESS-REPORT.md). The deeper research and positioning ideas below remain proposals. This does not change the approved beta prices or enable live billing.
 
 ## The offer
 

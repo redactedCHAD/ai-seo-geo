@@ -1,0 +1,29 @@
+# Business-owner report
+
+Account and guest dashboards now default to a business-owner view. The original public sample dashboards remain unchanged.
+
+## Read, explore, act
+
+The overview leads with up to three actions. Repeated findings with the same category, title and recommendation become one task; every recorded observation, URL and evidence ID remains accessible. Recorded issues precede applicable Lighthouse opportunities. AI-drafted recommendations are explicitly marked for verification. No implementation effort, revenue lift or ranking improvement is invented.
+
+The original cream/yellow/black dashboard styles supply the horizontal rail, metric ledger, panels, tables, AI-question accordions and source dialog. New measurement bars show retained Lighthouse device scores and sampled brand inclusion by AI engine. AI brand inclusion and answer completion are separate measures; missing classifications remain unknown.
+
+Explore Performance, AI & local visibility, Competitors, and Authority & outreach. The action plan suggests a first-30-day implementation sequence and a subsequent 30–90-day review cycle. It does not promise outcomes. Detailed playbook switches back to all twelve original research steps. Existing step links still work.
+
+## Google, snapshots and downloads
+
+GSC/GA4 are optional enrichment in a separate tab. A public-only report has no empty Google headline chart. Google metrics appear when retained evidence is present. No OAuth permissions, collection defaults or provider budgets changed in this release.
+
+The website/library and immutable snapshot model are preserved. The new presentation reads saved observations without rewriting historical evidence or stored artifacts. A refresh continues to create a separate snapshot. Historical comparisons are not inferred from mismatched inputs.
+
+The dashboard PDF prints the new business presentation from the selected saved snapshot. Future report generation creates a matching offline HTML/PDF and grouped Markdown handoff, retaining the detailed playbook, page inventory and provenance. Offline HTML embeds the brand font. Earlier stored HTML/Markdown/archive downloads remain their original versions.
+
+CSV ingestion remains as implemented. XLSX parsing and broader upload UX are deferred to the final feature addition. Live billing remains disabled; prices, trial rules and payment settings are unchanged.
+
+## Validation
+
+- Automated tests cover grouping, severity ordering, evidence preservation, optional Google findings, missing versus zero measurements, AI inclusion classification, escaping, and snapshot non-mutation. Fixture-based full pipeline tests verify the new report, embedded font and Markdown plus all twelve original steps.
+- Browser checks use a retained public-data DistroPixel acceptance fixture, with mocked report authorization responses. At 1440px and 390px, all business sections, the detailed rail, AI-question accordion and source dialog render without document overflow. This is UI verification, not a new customer signup or paid provider run.
+- A printable offline report and PDF are generated locally from the same saved evidence. Private QA files remain under ignored `.local/business-report/` and are not published.
+
+Further product work: deeper selected peer/AI/outreach research, an explicit comparable-snapshot diff, and owner acceptance of the business view. Google consent verification remains necessary before advertising connected-Google functionality. Any live billing rollout still requires separate approval.

@@ -7,7 +7,7 @@
   NODE_VERSION = "22"
 
 [functions."research-background"]
-  included_files = ["site/logo.svg"]
+  included_files = ["site/logo.svg", "site/dm-sans.woff2", "dashboard/styles.css", "dashboard/product-theme.css", "app-ui/report.css"]
 
 [[headers]]
   for = "/site/*.mjs"

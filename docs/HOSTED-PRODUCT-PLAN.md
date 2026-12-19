@@ -8,7 +8,9 @@ Owner direction: the core offer is an actionable, professionally presented repor
 
 Finish operational recovery and the ordinary signup → trial → public-data report journey first. Then narrow the report around performance/Lighthouse, AEO/GEO and AI visibility, comparable competitor evidence in SERPs and AI answers, and outreach/backlink research with a practical plan. Preserve source coverage, dates, costs and uncertainty.
 
-Next: improve report UI/UX to match the original sample dashboard's styling, layout, components and interactions. The report should be agency-quality for monthly or quarterly review, with a concise decision layer and expandable evidence. Keep the owner-facing summary separate from the deeper implementation handoff.
+Report UI/UX now uses the original sample dashboard's styling and components, with a concise decision layer and expandable evidence. Owner acceptance of this monthly/quarterly review experience comes before further research expansion. Keep the owner-facing summary separate from the deeper implementation handoff.
+
+Business-owner report presentation is implemented: action-first overview, four research areas, optional Google tab, grouped tasks, real public-data charts, and the original detailed playbook. See [business report release](BUSINESS-REPORT.md). Validate the new experience with the owner before expanding collection.
 
 Last feature addition: optional GSC/GA4 export uploads in CSV **and XLSX**. CSV ingestion already exists; XLSX is not implemented yet. Scope spreadsheet parsing, file/sheet limits, formula handling, schema mapping and original-byte retention before offering XLSX uploads. Do not move the upload work ahead of operational acceptance and report presentation.
 
