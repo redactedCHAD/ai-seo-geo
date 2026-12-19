@@ -29,7 +29,7 @@ The goal is a paid service the owner can operate confidently: reliable twelve-st
 | Owner access | Service-assigned admin role, private console, support notes and logged verified-cost reconciliation | Intake pause, support credits and MFA for privileged actions |
 | Operations | Scheduled stalled-job reconciliation, 30-day guest link expiry and gated physical purge exist | Delivered alerts, restore drill, customer deletion workflow and capacity plan |
 
-The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The local suite passed 38 tests on December 19. Application recovery and browser rendering checks are recorded in [data operations](DATA-OPERATIONS.md). Fresh non-admin email signup and verification passed; the remaining ordinary-customer trial/report journey is still under acceptance. These are dated evidence, not a substitute for owner acceptance.
+The latest public configuration check confirmed the canonical origin, configured auth, enabled runner and Stripe test mode with live billing disabled. The local suite passed 40 tests on December 19. [Customer acceptance](CUSTOMER-ACCEPTANCE.md) records fresh non-admin signup, email verification, sandbox trial, public-data partial report, downloads, isolation, cancellation and research deletion. [Data operations](DATA-OPERATIONS.md) records application recovery, browser rendering and a private Google Drive round trip. These are dated engineering checks, not a substitute for owner acceptance of report quality or explicit live-billing approval.
 
 ## Delivery order
 

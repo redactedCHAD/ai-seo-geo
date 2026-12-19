@@ -15,8 +15,8 @@
 
 Research the site, inspect the findings, then give your client or team a dashboard and a practical plan. Targeted provider APIs supply the research without requiring a separate dashboard subscription for every source queried.
 
-> **Hosted beta · Updated December 15, 2026**
-> **[seogeogo.com](https://seogeogo.com)** is live with HTTPS. Accounts, private reports, immutable history and Stripe sandbox fulfillment are implemented. **Live billing is OFF.** Customer GSC/GA4 consent still needs positive end-to-end verification following Treg activation. An owner operations dashboard is planned; the owner super-user role already exists.
+> **Hosted beta · Updated December 19, 2026**
+> **[seogeogo.com](https://seogeogo.com)** is live with HTTPS. [Ordinary-customer acceptance](docs/CUSTOMER-ACCEPTANCE.md) covered signup, email verification, sandbox trial, a public-data partial report, exports, isolation, cancellation and research deletion. The owner control room is deployed. **Live billing is OFF.** Google OAuth is optional and still awaits provider activation. [Recovery evidence](docs/DATA-OPERATIONS.md) includes an encrypted private Drive backup and verified restore. Report UI/UX parity with the original samples is the next product priority; optional CSV/XLSX enrichment comes last.
 
 ## From website to next steps
 
