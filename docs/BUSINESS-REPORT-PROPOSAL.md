@@ -34,6 +34,8 @@ Local Maps/review evidence should appear when the business and market make it re
 
 Match the original sample dashboard’s typography, metric ledger, horizontal navigation, chart treatment, tables, source inspection and interactions. Preserve a single business per dashboard, immutable report versions and a separate library.
 
+The acceptance screenshot makes the presentation problem concrete: an otherwise useful public-data report leads with blank GSC clicks/impressions, an unpopulated Search Console chart and a “5 / 5” completed-answer counter that can be mistaken for brand visibility. Its priority queue also repeats a duplicate-title finding for individual URLs. The next design should promote the collected public evidence, measure brand inclusion separately from engine completion, group repeated findings by root cause, and place optional Google enrichment below the core decisions. Visual parity alone will not solve that information hierarchy.
+
 1. **Start here:** business context, coverage/date, three priorities, and what changed since the last comparable report.
 2. **Explore:** performance, AI discovery, competitors and authority/outreach, with concise summaries and expandable evidence.
 3. **Act:** a short 30/90-day plan, clear task ownership and a developer/agent brief.
