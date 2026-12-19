@@ -27,3 +27,10 @@ CSV ingestion remains as implemented. XLSX parsing and broader upload UX are def
 - A printable offline report and PDF are generated locally from the same saved evidence. Private QA files remain under ignored `.local/business-report/` and are not published.
 
 Further product work: deeper selected peer/AI/outreach research, an explicit comparable-snapshot diff, and owner acceptance of the business view. Google consent verification remains necessary before advertising connected-Google functionality. Any live billing rollout still requires separate approval.
+
+## Release receipt
+
+- Source: `c614ad2` on `codex/product-splash`.
+- Production: [seogeogo.com/app/](https://seogeogo.com/app/), Netlify deploy `6b26d730b5520c2bf4a01d0d`. Functions were explicitly repackaged without the prior build cache so the report worker includes its new renderer, styles and embedded-font asset.
+- 43 automated tests passed. Desktop/mobile fixture checks and the current-dashboard PDF button also passed against the deployed frontend. API report/evidence responses were mocked for that UI check; no new paid audit was started.
+- Post-deploy public config confirms the canonical origin, sandbox mode and `liveBillingEnabled:false`.
