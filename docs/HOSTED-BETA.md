@@ -1,4 +1,6 @@
-# Invited hosted beta — updated December 15, 2026
+# Invited hosted beta — historical setup and acceptance notes
+
+**Launch-status update December 26:** this document contains earlier setup/test notes, not a current go-live checklist. Use the [revised plan](HOSTED-PRODUCT-PLAN.md) and [paid-acquisition punch list](PAID-ACQUISITION-LAUNCH.md). GSC/GA4 is optional; positive consent is required only before offering connected-Google functionality. Cold paid traffic and live billing remain unapproved.
 
 Test at [seogeogo.com/app/](https://seogeogo.com/app/). The [splash](https://seogeogo.com/) also has a temporary domain-only public-data preview. This release uses the separate SEO GEO GO Supabase project, private reports and **Stripe test mode**. `LIVE_BILLING_ENABLED=false`; do not add a live Stripe key or enable live billing before the owner completes the signup-to-report acceptance test.
 

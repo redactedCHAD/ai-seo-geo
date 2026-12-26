@@ -6,7 +6,7 @@
 <a href="https://seogeogo.com/app/">Your workspace</a> ·
 <a href="https://seogeogo.com/watch/">Watch the product film</a> ·
 <a href="https://seogeogo.com/app/report.html?sample=distropixel">Business-owner dashboard</a> · <a href="https://seogeogo.com/dashboard/?site=seolittleton">Explore an audit</a> ·
-<a href="docs/HOSTED-PRODUCT-PLAN.md">Production roadmap</a>
+<a href="docs/HOSTED-PRODUCT-PLAN.md">Production roadmap</a> · <a href="docs/PAID-ACQUISITION-LAUNCH.md">Paid-launch punch list</a>
 </p>
 
 # SEO GEO GO
@@ -15,7 +15,7 @@
 
 See what to fix, where competitors win, and which actions to take next. Built for business owners who want an evidence-backed plan without managing a stack of SEO subscriptions. Targeted provider APIs supply the research without requiring a separate dashboard subscription for every source queried.
 
-> **Hosted beta · Updated December 19, 2026**
+> **Hosted beta · Launch review updated December 26, 2026**
 > **[seogeogo.com](https://seogeogo.com)** is live with HTTPS. [Ordinary-customer acceptance](docs/CUSTOMER-ACCEPTANCE.md) covered signup, email verification, sandbox trial, a public-data partial report, exports, isolation, cancellation and research deletion. The owner control room is deployed. **Live billing is OFF.** Google OAuth is optional and still awaits provider activation. [Recovery evidence](docs/DATA-OPERATIONS.md) includes an encrypted private Drive backup and verified restore. Account and guest reports now open in the business-owner dashboard, using the original sample’s styling and components. Google enrichment remains optional; upload expansion comes last.
 
 ## From website to next steps
@@ -108,22 +108,24 @@ Semrush, Ahrefs and Moz Pro are comparison products; this is a workflow alternat
 
 A new full audit or refresh uses one credit. Viewing saved reports and downloading files uses none. Monthly credits do not roll over. **Checkout is sandbox-only; live charging requires a separate launch decision.** Final page, prompt and competitor limits are a production gate.
 
-## Production: the next release
+## Production and paid acquisition
 
-The next milestone is an operable paid service: visible costs, recoverable jobs, verified customer Google connections and a tested support workflow.
+**Cold paid subscription traffic is NO-GO until the [fresh launch punch list](docs/PAID-ACQUISITION-LAUNCH.md) is accepted.** The new report and VSL are deployed; this is now a customer-access, fulfillment, measurement and operations milestone.
+
+December 26 read-only checks found test-mode billing, invitation guards on checkout/research, a closed live preview and missing terms/refunds/support routes. Meta conversion instrumentation was not found in the inspected product code. Existing engineering acceptance and manual application recovery are valuable evidence, but do not close these commercial gates.
 
 | Phase | Deliverable | Exit condition |
 | --- | --- | --- |
-| **1 · Owner control room** | Admin overview, users, jobs, costs and an audit log | Owner can identify a failed report and explain its credit/spend outcome; non-admins are denied. |
-| **2 · Report reliability** | Recovery, cost reconciliation and coverage checks | Restart and provider failures produce a usable report or a clear failure/refund without duplicate charges. |
-| **3 · Customer acceptance** | GSC/GA4 consent and the complete non-admin journey | A fresh tester signs up, verifies email, starts a sandbox trial and receives their own report/exports. |
-| **4 · Data operations** | Retention, deletion, backups, restore testing and alerts | A private report can be restored; customer isolation and retention behavior are verified. |
-| **5 · Paid launch** | Approved live Stripe rollout and fulfillment verification | All release gates pass; owner explicitly approves live charging. |
-| **6 · Growth** | Agency roles, scheduled refreshes and capacity expansion | Scale decisions follow observed cost, runtime, demand and quality. |
+| **1 · Owner offer** | Report/export acceptance, truthful limits and coherent ad destination | Owner accepts what customers will receive |
+| **2 · Public customer journey** | Reviewed invitation policy; signup → trial → report → refresh/history | Ordinary non-admin journey and billing lifecycle pass |
+| **3 · Operations** | Support/policies, admin safeguards, alerts, recurring backups and recovery | Real customer incidents can be handled safely |
+| **4 · Acquisition measurement** | Meta/product events, attribution, pilot feedback and economics | Actual events reconcile; capped test plan approved |
+| **5 · Commercial release** | Separately approved live billing, controlled fulfillment and ad pilot | All launch gates pass before cold traffic |
+| **6 · Growth / final enrichment** | Retention-led improvements; CSV/XLSX expansion last | Expansion follows observed demand and economics |
 
-**Phase 1 control room is live at [Owner operations](https://seogeogo.com/app/admin.html).** Your existing super-user role opens a private view of customers, jobs, source spend, credits, failures and append-only support notes. The next admin expansion covers safe intake pause, credit adjustments and verified reconciliation.
+[Owner operations](https://seogeogo.com/app/admin.html) already exists. GSC/GA4 remains optional, and the experimental Google GSC MCP is not a production dependency. Keep Netlify + Supabase for beta; a hosting move is not needed simply to start testing the business.
 
-[Read the full phased plan, admin specification and launch gates →](docs/HOSTED-PRODUCT-PLAN.md)
+[Full revised plan →](docs/HOSTED-PRODUCT-PLAN.md) · [Blocking punch list, evidence and Meta event contract →](docs/PAID-ACQUISITION-LAUNCH.md)
 
 ## Run locally
 
