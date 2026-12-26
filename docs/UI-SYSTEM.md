@@ -21,6 +21,18 @@ Fourteen interaction patterns adapted from [Interior](https://www.interior.dev/)
 
 ## Implementation
 
+### Collection and completion polish
+
+The report workflow composes these existing patterns into a compact three-phase collection panel and a native **research receipt** dialog. Website → research → report/handoff advances only from the worker's recorded phase. The existing floating source mark remains compact; the recent-source trail contains stages actually observed by polling, not a decorative loop of every supported vendor. Google Search, Meta Ad Library and Reddit-filtered search use recognizable marks with truthful source labels. The pause button stops decorative motion while collection continues; reduced-motion preferences suppress it automatically.
+
+The receipt opens once when a visible page observes its current job transition from queued/running to complete/partial, with a session-level seen marker. It does not automatically interrupt older snapshots, already-completed reports or hidden tabs. It remains available from the report toolbar and a small overview strip. Escape, visible close/read buttons, focus restoration, metric definitions and direct failed-call/source-ledger inspection are supported.
+
+Counts come from the selected immutable snapshot: normalized metric observations, reviewed HTML pages, deduplicated planned research calls, identified provider APIs, retained evidence IDs and actual AI answer states. Website/catalog records are not provider calls. Routing infrastructure is not an additional identified provider. One provider can supply multiple endpoints or engines. Missing/failed work and unresolved usage remain visible; counts are not a quality score. Older public sample fragments show unavailable collection totals rather than invented counts.
+
+Implementation: `tool/collection-receipt.mjs`, `app-ui/progress.mjs`, `app-ui/report.js`, and `app-ui/report.css`. The report's original styling, core layout, stored evidence and historical export bytes are preserved. Optional Google inputs in the account audit form now start collapsed. Invitation fragments reopened in the same workspace tab are captured and cleared before reload.
+
+Validation uses pure semantic tests plus desktop/mobile browser fixtures built from the real December 26 acceptance report. It covers accurate counts, source definitions, one-time observed completion, manual reopening, nested evidence inspection, Escape/focus return, reduced motion and truthful older-sample fallback. This polish does not run another metered scan or approve paid launch.
+
 - Shared renderers and interaction behavior: `site/premium-ui.js`.
 - Shared styles and reduced-motion overrides: `site/premium-ui.css`.
 - Account wiring: `app-ui/app.js`, `app-ui/index.html`.

@@ -40,6 +40,8 @@ L01 and L04 have completed F&F sub-deliverables, but their overall paid-acquisit
 
 ## Scope and route for the first paid cohort
 
+The following small UI pass is implemented as progress on L02/L03, not an owner sign-off: worker-driven collection phases, observed source chips and motion controls; a one-time visible-completion research receipt with real snapshot counts, provider/engine marks, failure details and reopening; collapsed optional Google inputs; and a same-tab invitation reopening fix. No source was rerun for this polish. The suite now has 50 tests; browser checks use retained acceptance evidence. The DataForSEO 402, pending settlement and commercial launch gates remain open.
+
 **One primary customer:** a marketing-aware small/medium business owner who wants a professional, actionable monthly or quarterly review without retaining an agency or managing many tool subscriptions.
 
 **One primary journey:** Meta ad → focused landing page/VSL → real saved business report → verified signup → card-required trial → first useful report → action/export → paid conversion. The saved sample is free to explore. The live audit is not free unlimited crawling.

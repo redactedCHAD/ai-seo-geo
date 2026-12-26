@@ -37,6 +37,12 @@ Further product work: deeper selected peer/AI/outreach research, an explicit com
 
 ## Direct public review link
 
+### Collection / completion quality-of-life pass
+
+New reports retain the compact streaming logos, with an actual-phase rail, recently observed source trail and a motion pause control. Completion has a research receipt modal and a persistent overview/toolbar entry. It can open once after an observed visible collection run, and can be reopened for the selected snapshot without changing evidence or consuming a credit.
+
+The December 26 real F&F acceptance snapshot has **109 normalized data points, 25 pages, 22/23 successful planned calls, one failed call, seven identified provider APIs and 94 retained evidence records**. The provider breakdown excludes the two routed requests from the distinct-provider count, and the AI row reports returned answers separately from brand inclusion. Definitions and the failed source are inspectable; unresolved usage remains disclosed. Older public examples do not gain fabricated API-call or data-point totals. See [the interaction details](UI-SYSTEM.md#collection-and-completion-polish).
+
 [Open the DistroPixel business-owner dashboard](https://seogeogo.com/app/report.html?sample=distropixel). No login is needed. This read-only example adapts only the deliberately published December 12 OG dataset; it does not publish a private customer job or use the deleted acceptance account. Source inspection shows those published fragments, with their hashes. Downloads are generated from that same public dataset. No fresh research or billing is triggered.
 
 A fourth presentation test verifies source preservation and all twelve sections for the public adapter (44 tests total). The live account and guest authorization paths remain separate from the explicit public sample mode.

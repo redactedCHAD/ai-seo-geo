@@ -30,6 +30,7 @@ The separate [VSL page](https://seogeogo.com/watch/) features the 24-second prod
 
 - **Actions first.** Repeated findings become one task with every affected page and source preserved. The first three actions lead the report.
 - **Four areas to explore.** Performance, AI/local visibility, competitors, and authority/outreach, followed by a suggested 30–90 day action sequence.
+- **Visible research, honest completion.** Worker-driven phases and compact source motion lead to a research receipt with actual data-point, provider, call and evidence counts, including failures. Reopen it from any saved report; older examples retain unknown counts.
 - **Original dashboard components.** Metric ledger, horizontal rail, measurement charts, filterable tables, source inspection and expandable AI answers; switch to the detailed twelve-step playbook at any time.
 - **Optional Google data.** GSC/GA4 enrich the public-data report. Missing private metrics do not create empty headline charts or count as zero.
 - **Styled exports.** New offline reports/PDFs and Markdown handoffs lead with the same grouped actions. The dashboard PDF presents the saved snapshot in the new layout; original stored export versions remain intact.
@@ -169,7 +170,7 @@ Collected response bytes, original CSVs, normalized observations and report vers
 
 ## Validation & project map
 
-**47 automated tests passed including the no-card F&F trial guards.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
+**50 automated tests passed including F&F trial guards and research-receipt count accuracy.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
 
 | Start here | Purpose |
 | --- | --- |
