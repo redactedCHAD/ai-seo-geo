@@ -1,0 +1,152 @@
+{
+  "asOf": "2026-12-26",
+  "revision": "af03a06",
+  "timezone": "America/Denver",
+  "intro": "From a real research dossier to an evidence-backed, account-based product. A dated record of what changed, why it changed, and how it was checked.",
+  "milestones": [
+    {
+      "date": "2026-12-12", "track": "Research", "title": "Start with real reports, not a hypothetical demo",
+      "summary": "The repository begins with DistroPixel and SEO Littleton dossiers and a complete twelve-step dashboard. Expanded research follows the same day.",
+      "decision": "Use the existing ai-seo-geo research foundation for a second product alongside Pathworthy. Preserve the original examples and their evidence.",
+      "built": "The baseline and V2 include Google evidence, SERPs, authority, backlinks, five AI engines, local research, ad-library, community and outreach capabilities. Coverage depends on the input and route, not a fixed promise that everything runs.",
+      "checked": "The published source ledger records the historical research and endpoint scope. These commits establish provenance; they are not proof of a production SaaS or a fresh all-sources-success audit.",
+      "lesson": "A credible example gives design and product work something real to preserve. Source capabilities, actual calls and successful observations are different counts.",
+      "commits": ["6f92adf", "e6ddbf4", "5c072ad", "7637013"], "refs": [["Original source ledger", "reports/DATA-SOURCES.md"]]
+    },
+    {
+      "date": "2026-12-12", "track": "Experience", "title": "Turn the audit into a recognizable product",
+      "summary": "SEO GEO GO gets its first splash page, styled reports and a source-driven orbit hero.",
+      "decision": "Keep the cream/yellow/black family resemblance to Pathworthy. Explain the sources visually and connect each source to its role in the playbook.",
+      "built": "A named product, initial globe wordmark, two restyled complete reports, the linked orbit, GA4 mark, expanded AI cards and reference-derived 3D source tiles. The Treg orbit object was removed at the owner's request.",
+      "checked": "Saved examples remained the content foundation. Follow-up commits correct specific marks and object presentation, making owner review visible in the history.",
+      "lesson": "Small feedback loops matter: the owner steers the visual system; the agent implements, preserves and refines it.",
+      "commits": ["0512ce6", "7e132a6", "73d4ac8", "1b54150", "d0b0793", "14116d3", "2518d07"], "refs": [["Brand direction", "site/BRAND.md"]]
+    },
+    {
+      "date": "2026-12-13", "track": "Experience", "title": "Simplify the offer and create the Signal Arrow identity",
+      "summary": "Positioning moves toward useful research without managing many separate subscriptions.",
+      "decision": "Keep the orbit; shorten the main story and move technical endpoint/cost detail behind expandable sections. Develop an original geometric identity from the supplied style direction.",
+      "built": "The current Signal Arrow family, progressive source detail, clearer savings/workflow positioning and a tighter splash journey.",
+      "checked": "The brand document identifies original geometry, outlined type, palette and retained earlier assets. Subscription comparisons still need dated, supportable claims.",
+      "lesson": "Make the outcome simple while allowing a technical buyer to inspect how the product gets there.",
+      "commits": ["b3543fd"], "refs": [["Identity and asset rules", "site/BRAND.md"]]
+    },
+    {
+      "date": "2026-12-14", "track": "Platform", "title": "Build the actual collection and account workflow",
+      "summary": "The product grows beyond saved examples: private research, hosted accounts, jobs and exports.",
+      "decision": "Use Treg for research, save collected evidence, and create a separate Supabase project. Keep live billing off while the hosted flow is developed.",
+      "built": "Private operator workspace, local retention, hosted account beta, Supabase ownership boundaries, Stripe sandbox integration and research orchestration. Full hosted dashboards, public-preview isolation, report downloads and immutable history follow.",
+      "checked": "Configuration, authorization and job behavior have dedicated tests and deployment records. Account-specific Google data must never fall back to the operator's connected accounts.",
+      "lesson": "Turning a script into a product adds identity, queues, permissions, spend controls and durable evidence—not just a URL input.",
+      "commits": ["1bdf410", "a15c279"], "refs": [["Hosted deployment", "docs/PRODUCTION.md"], ["Collector scope", "docs/TOOL.md"]]
+    },
+    {
+      "date": "2026-12-14", "track": "Experience", "title": "Make the research feel tangible",
+      "summary": "The hero becomes reversible orbit/rows; compact live source logos make collection visible.",
+      "decision": "Reduce decorative copy and let motion explain the many-source value proposition. Preserve readable controls and the original dashboard language.",
+      "built": "Simpler hero copy, center-logo orbit/row toggle, synchronized geometry and smoother transitions. A small floating source mark appears beside the current collection status.",
+      "checked": "Separate follow-up commits show refinement rather than a single unreviewed design pass. Later shared motion rules add pause and reduced-motion behavior.",
+      "lesson": "Good motion communicates state. It should never invent a successful source, completion percentage or ETA.",
+      "commits": ["594cfbe", "9fd5e67", "dbc83ac", "0625fba"], "refs": [["Interaction system", "docs/UI-SYSTEM.md"]]
+    },
+    {
+      "date": "2026-12-15", "track": "Experience", "title": "Make premium interaction a shared system",
+      "summary": "Eight interaction patterns, then six more, improve quality without replacing the whole interface.",
+      "decision": "Use small, native, accessible interactions across the splash, accounts and dashboards. Add familiar source tiles without bloating the hero.",
+      "built": "Fourteen shared patterns include confirmation, loading/copy feedback, segmented controls, status tags, filters and reading progress. Recognizable source tiles are added and optimized.",
+      "checked": "The shared system records keyboard alternatives, reduced motion and the Interior MIT notice. Reading progress stays distinct from research progress; feedback follows real results.",
+      "lesson": "Reuse a tested interaction language instead of adding unrelated flourishes to each screen.",
+      "commits": ["11a5e65", "8331195", "e95535a", "3f8648d"], "refs": [["Fourteen patterns", "docs/UI-SYSTEM.md"]]
+    },
+    {
+      "date": "2026-12-15", "track": "Platform", "title": "Connect the real domain and owner control room",
+      "summary": "seogeogo.com becomes canonical; operations become an explicit product surface.",
+      "decision": "The owner registers the domain and handles DNS/account approvals; the agent aligns the application and callbacks. Build visibility for the owner before opening acquisition.",
+      "built": "Domain/origin alignment, updated environment examples, production phases and an owner dashboard covering customers, jobs, spend, credits, failures and audited support notes.",
+      "checked": "Domain setup documents HTTPS and redirect alignment. Admin authority is assigned server-side; client roles or email fields cannot grant unlimited access.",
+      "lesson": "Human account ownership and external setup remain part of the process. Agentic help does not remove the need for operational control.",
+      "commits": ["cf40765", "4a12bfa", "af016c9", "bf99923"], "refs": [["Domain cutover", "docs/DOMAIN-SETUP.md"], ["Production operations", "docs/PRODUCTION.md"]]
+    },
+    {
+      "date": "2026-12-17", "track": "Reliability", "title": "Record the failure paths and uncertain costs",
+      "summary": "Provider attempts, recovery, guest retention and owner alerts become first-class work.",
+      "decision": "Keep customer reports until deletion; expire guest previews after 30 days. Persist a call attempt before external execution so interrupted work is reconcilable.",
+      "built": "Provider-attempt persistence, cost reconciliation support, guest retention and operations alerts; production phases two through six are made explicit.",
+      "checked": "Queue/lease, uncertain-cost, retention and alert logic is covered by targeted tests. An absent settlement is not silently converted into a free call.",
+      "lesson": "A report is only one output. The system must also explain retries, missing data, deletion and financial exposure.",
+      "commits": ["8e3c739", "ed56b78", "c9b6fba"], "refs": [["Recovery and deletion", "docs/DATA-OPERATIONS.md"], ["Operations guide", "docs/PRODUCTION.md"]]
+    },
+    {
+      "date": "2026-12-18", "track": "Experience", "title": "Try a product film—and reverse the placement",
+      "summary": "A Remocn-led film is added to the hero, then removed after owner feedback.",
+      "decision": "The owner wants stronger production quality and review before placement. Keep the orbit hero rather than forcing the film into the splash.",
+      "built": "An initial product film and an explicit removal commit. The direction later becomes a separate narrated VSL page.",
+      "checked": "The record keeps both the addition and reversal. A reverted experiment is part of product learning, not a shipped feature claim.",
+      "lesson": "Agentic iteration includes saying no to a first version, preserving the useful work and choosing a better context.",
+      "commits": ["85fef51", "10b820d"], "refs": [["Film workspace", "promo/README.md"]]
+    },
+    {
+      "date": "2026-12-19", "track": "Experience", "title": "Give the film its own conversion journey",
+      "summary": "A narrated product VSL gets a dedicated page with trial intent and a saved-report example.",
+      "decision": "Use the film as a focused explanation with a clear next action, while leaving the source orbit in place.",
+      "built": "The 24-second product film, Treg-generated narration, English captions, separate /watch/ page and explicit signup-to-plan intent.",
+      "checked": "The editable promo workspace documents assets and render steps. A CTA and sandbox path are not evidence of live commercial fulfillment.",
+      "lesson": "A polished acquisition asset needs a coherent journey behind it; deployment alone does not make that journey launch-ready.",
+      "commits": ["6184209"], "refs": [["Film source and commands", "promo/README.md"]]
+    },
+    {
+      "date": "2026-12-19", "track": "Reliability", "title": "Exercise recovery and customer deletion",
+      "summary": "An application restore drill and private Drive round trip produce concrete recovery evidence.",
+      "decision": "Back up off-device, protect the bundle and verify a real restore. Give research deletion a cancellation window and preserve another customer's data.",
+      "built": "Application backup/restore tooling and scoped research deletion with a 24-hour cancellation window and intake fence.",
+      "checked": "The recorded drill restored 20 application tables / 4,197 rows, verified 666 private objects and recovered 11 report artifacts. Guest, hosted and imported reports rendered. Managed Auth/project recovery, unattended scheduling and separate key custody remain separate gates.",
+      "lesson": "A backup file is not proof of recovery. Restore it, compare the contents and state what the drill does not cover.",
+      "commits": ["5edd768", "dbf8743"], "refs": [["Recovery scope and receipts", "docs/DATA-OPERATIONS.md"]]
+    },
+    {
+      "date": "2026-12-19", "track": "Acceptance", "title": "Run the ordinary-customer flow, not the admin shortcut",
+      "summary": "A fresh non-admin customer verifies email, uses Stripe sandbox, receives a partial report and exercises cancellation/deletion.",
+      "decision": "Prove authorization, credit behavior and delivery through the actual hosted system. Keep real charging disabled.",
+      "built": "Product-branded sandbox checkout and a fix for Stripe's scheduled-cancellation timestamp case found during acceptance.",
+      "checked": "The recorded 23-call run delivered 94 evidence records and ten findings with $0.114324 settled provider cost. SE Ranking capacity failures remained disclosed. Exports, mobile/desktop, cross-account denial, cancellation and scoped deletion passed. Forty tests passed at this checkpoint; the disposable research was deleted intentionally.",
+      "lesson": "Real acceptance finds integration details fixtures can miss. A partial-path success must remain labeled partial; it is not a paid-renewal or all-providers-success test.",
+      "commits": ["ee5f819", "9f52157", "dbf8743"], "refs": [["Dated customer acceptance", "docs/CUSTOMER-ACCEPTANCE.md"]]
+    },
+    {
+      "date": "2026-12-19", "track": "Experience", "title": "Refocus on the business owner's next move",
+      "summary": "The twelve-step evidence engine remains, but the report now leads with three actionable priorities.",
+      "decision": "Serve business owners who understand marketing and want agency-style insight without an agency. Make GSC/GA4 optional; leave CSV/XLSX expansion for last. Reuse OG dashboard components.",
+      "built": "Grouped actions, performance/AI/competitor/authority views, a suggested action sequence and detailed-playbook access. HTML/PDF and Markdown use the same action-first direction. A safe public DistroPixel adapter uses only already-published December 12 evidence.",
+      "checked": "The business-view release recorded 43 tests; the public adapter raised the suite to 44. Responsive, source-dialog and print checks used saved fixtures rather than new metered audits. Function packaging required a cache-bypassing redeploy to align worker assets with the new frontend.",
+      "lesson": "Better product fit can come from changing information order and language while preserving the deeper evidence. Public examples must never expose a private customer job.",
+      "commits": ["5b7e637", "c614ad2", "cfa575c", "72b8f07"], "refs": [["Business report release", "docs/BUSINESS-REPORT.md"]]
+    },
+    {
+      "date": "2026-12-26", "track": "Launch", "title": "Replace vague readiness with an explicit punch list",
+      "summary": "Thirteen launch gates separate deployed engineering from readiness to buy cold traffic.",
+      "decision": "Do not enable live billing or run Meta ads yet. Check access, offer accuracy, policies, support, measurement, economics and operational proof.",
+      "built": "A fresh paid-acquisition punch list and revised phases with owners, evidence requirements and an explicit NO-GO decision.",
+      "checked": "The dated review found a closed public preview, invite-gated commercial flow, sandbox billing, incomplete public policy/support routes and no verified Meta conversion instrumentation. Optional Google OAuth is not the gate for the public-data offer.",
+      "lesson": "Shipping code and being ready to acquire paying customers are separate milestones. Keep the remaining work specific and reviewable.",
+      "commits": ["0bfc58e"], "refs": [["Thirteen launch gates", "docs/PAID-ACQUISITION-LAUNCH.md"], ["Current phase plan", "docs/HOSTED-PRODUCT-PLAN.md"]]
+    },
+    {
+      "date": "2026-12-26", "track": "Acceptance", "title": "Open a bounded, no-card friends-and-family trial",
+      "summary": "A verified-email invitation grants one report for seven days, capped at 25 redemptions, without a card or automatic renewal.",
+      "decision": "The owner approves the finite trial limits. Keep the main invitation private, preserve paid/admin boundaries and use a separate campaign for acceptance.",
+      "built": "Hashed invitation storage, capacity/expiry and identity guards, exactly-once credit grant, gross reservation limits and an explicit activation UI. No Stripe subscription is created.",
+      "checked": "A fresh non-admin account completed actual signup, delivered-email verification, activation, accepted research, report and exports. Credit exhaustion, duplicate grant protection, other-account isolation and Stripe/admin denial passed. Forty-seven tests passed. The report retained 94 records and nine findings; 22 of 23 calls succeeded. A DataForSEO 402 and one unresolved settlement remain open.",
+      "lesson": "Lower onboarding friction without removing eligibility, cost and privacy controls. A real limited cohort is useful evidence; it is not approval for public paid acquisition.",
+      "commits": ["07137c4", "9294769"], "refs": [["Trial limits and operations", "docs/FRIENDS-FAMILY-TRIAL.md"], ["Fresh acceptance", "docs/CUSTOMER-ACCEPTANCE.md"]]
+    },
+    {
+      "date": "2026-12-26", "track": "Experience", "title": "Show the research value with an honest completion receipt",
+      "summary": "The tool's collection and completion experience now makes the source work visible without inflating its authority.",
+      "decision": "Keep the polish small and useful: observed source motion, actual phases, motion pause and an inspectable receipt when a visible run finishes.",
+      "built": "Recent-source trail, once-per-observed-run completion modal, persistent receipt button, provider logos, metric definitions, failed-source inspection and selected-Google visibility. Historical and public examples do not gain invented totals.",
+      "checked": "Fifty tests passed. The saved real run shows 109 normalized data points, 25 pages, seven identified providers, 22/23 successful calls and 94 retained records. Responsive, keyboard, focus return, reduced-motion and live saved-report checks passed without another paid scan. Billing stayed off and no ads launched.",
+      "lesson": "Premium presentation earns trust when the counts are defined, failures stay visible and each claim can be traced to the selected snapshot.",
+      "commits": ["af03a06"], "refs": [["Receipt definitions and interaction", "docs/UI-SYSTEM.md"], ["Report behavior", "docs/BUSINESS-REPORT.md"]]
+    }
+  ]
+}

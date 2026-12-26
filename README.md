@@ -1,86 +1,80 @@
 <p align="center"><img src="site/readme-banner.svg" width="1100" alt="SEO GEO GO — All the data. One subscription."></p>
 
-<p align="center"><strong>Search. AI answers. Local visibility. One clear next move.</strong></p>
+<p align="center"><strong>Agency-style insight. A clear next move. Evidence you can inspect.</strong></p>
 <p align="center">
-<a href="https://seogeogo.com/"><strong>Get a report ↗</strong></a> ·
-<a href="https://seogeogo.com/app/">Your workspace</a> ·
-<a href="https://seogeogo.com/watch/">Watch the product film</a> ·
-<a href="https://seogeogo.com/app/report.html?sample=distropixel">Business-owner dashboard</a> · <a href="https://seogeogo.com/dashboard/?site=seolittleton">Explore an audit</a> ·
-<a href="docs/HOSTED-PRODUCT-PLAN.md">Production roadmap</a> · <a href="docs/PAID-ACQUISITION-LAUNCH.md">Paid-launch punch list</a>
+<a href="https://seogeogo.com/">Website ↗</a> ·
+<a href="https://seogeogo.com/app/report.html?sample=distropixel">Explore the report ↗</a> ·
+<a href="https://seogeogo.com/watch/">Product film ↗</a> ·
+<a href="https://seogeogo.com/app/">Workspace ↗</a>
 </p>
 
 # SEO GEO GO
 
-**All the data. One subscription.** A twelve-step website audit & growth plan backed by 23 live data sources for: small business owners, solo SEOs, digital marketers, small agencies—bringing source evidence, priorities and implementation handoffs into one place.
+**A source-backed website report for business owners who understand marketing and want an actionable plan without managing a stack of SEO subscriptions.** Investigate performance, AI and local visibility, competitors, and authority/outreach in one place. Start with the next three actions; open the full twelve-step playbook when you want the detail.
 
-See what to fix, where competitors win, and which actions to take next. Built for business owners who want an evidence-backed plan without managing a stack of SEO subscriptions. Targeted provider APIs supply the research without requiring a separate dashboard subscription for every source queried.
+Targeted provider APIs supply the evidence. You do not need a separate dashboard subscription to every provider queried. Coverage and limits differ from full products such as Semrush, Ahrefs and Moz Pro; this is not a promise of identical datasets or unlimited access.
 
-> **Hosted beta · Launch review updated December 26, 2026**
-> **[seogeogo.com](https://seogeogo.com)** is live with HTTPS. [Ordinary-customer acceptance](docs/CUSTOMER-ACCEPTANCE.md) covered signup, email verification, sandbox trial, a public-data partial report, exports, isolation, cancellation and research deletion. The owner control room is deployed. **Live billing is OFF.** Google OAuth is optional and still awaits provider activation. [Recovery evidence](docs/DATA-OPERATIONS.md) includes an encrypted private Drive backup and verified restore. Account and guest reports now open in the business-owner dashboard, using the original sample’s styling and components. Google enrichment remains optional; upload expansion comes last.
-
-## From website to next steps
-
-**Temporary friends-and-family evaluation:** the owner can share a private invitation for one report over seven days, no card or renewal, with verified email and a 25-person cap. [Trial limits and operator instructions](docs/FRIENDS-FAMILY-TRIAL.md). The real no-card signup → email → trial → report/export path passed [fresh acceptance](docs/CUSTOMER-ACCEPTANCE.md#friends-and-family-no-card-acceptance--december-26-2026); one provider failure and unresolved charge remain disclosed. General paid onboarding is still gated, and live billing/ads remain off.
-
-The separate [VSL page](https://seogeogo.com/watch/) features the 24-second product film, Treg-generated narration, English captions and a seven-day trial CTA. It opens signup and then the plan screen; hosted beta checkout remains in Stripe sandbox mode for invited accounts. The original splash keeps its provider orbit. See [the editable film workspace](promo/README.md) for sources and render commands.
-
-| 01 · Start | 02 · Investigate | 03 · Deliver |
-| --- | --- | --- |
-| Enter a website. Account audits also accept GSC/GA4 exports. | Explore a complete twelve-step dashboard with sources, coverage and collection dates. | Save a styled PDF, Markdown brief, offline HTML or private evidence archive. |
-
-- **Actions first.** Repeated findings become one task with every affected page and source preserved. The first three actions lead the report.
-- **Four areas to explore.** Performance, AI/local visibility, competitors, and authority/outreach, followed by a suggested 30–90 day action sequence.
-- **Visible research, honest completion.** Worker-driven phases and compact source motion lead to a research receipt with actual data-point, provider, call and evidence counts, including failures. Reopen it from any saved report; older examples retain unknown counts.
-- **Original dashboard components.** Metric ledger, horizontal rail, measurement charts, filterable tables, source inspection and expandable AI answers; switch to the detailed twelve-step playbook at any time.
-- **Optional Google data.** GSC/GA4 enrich the public-data report. Missing private metrics do not create empty headline charts or count as zero.
-- **Styled exports.** New offline reports/PDFs and Markdown handoffs lead with the same grouped actions. The dashboard PDF presents the saved snapshot in the new layout; original stored export versions remain intact.
-- **One website per dashboard.** A separate library organizes your sites and saved reports.
-- **Refresh without losing history.** Every run creates its own immutable snapshot and downloads.
-- **Evidence you can inspect.** Source responses, provider call IDs, original bytes, hashes and findings stay connected.
-- **Handoffs that travel.** Styled PDF printing and Markdown briefs for clients, developers, Codex or Claude Code.
-- **Clear coverage.** Partial, empty and failed sources remain visible; missing observations never become zero scores.
-- **A polished workspace.** Cream, yellow and black; provider orbit, compact animated progress, accessible controls and fourteen shared interaction patterns.
-
-## Explore the product
-
-| Experience | What to expect |
+| Release snapshot · December 26, 2026 | Status |
 | --- | --- |
-| **[Free public-data preview](https://seogeogo.com/)** | Temporary friends & family access. Up to 25 public HTML pages; GSC, GA4 and private uploads excluded. |
-| **[Account workspace](https://seogeogo.com/app/)** | Verified-email sign-in, profile, audit setup, report history and private downloads. Invited beta; Stripe test mode. |
-| **[SEO Littleton example](https://seogeogo.com/dashboard/?site=seolittleton)** | Complete saved dashboard with source evidence from December 12, 2026. |
-| **[DistroPixel example](https://seogeogo.com/dashboard/?site=distropixel)** | A second real saved audit with the same dashboard and export experience. |
+| **Product** | Hosted beta on **[seogeogo.com](https://seogeogo.com/)** |
+| **Evaluation** | Private F&F invitation: one report / seven days / verified email / no card or renewal / 25-person cap |
+| **Billing + acquisition** | **Live billing OFF · No ads launched · Cold paid acquisition NO-GO** |
+| **Validation checkpoint** | **50 automated tests passed**, plus dated real-customer and responsive browser checks |
+| **Google enrichment** | Optional. Hosted customer OAuth awaits provider activation; existing CSV input support is separate |
 
-The temporary public preview is scheduled through **December 21, 2026**, subject to configured availability and daily limits. It is separate from the card-required account trial. [Current preview limits and test journey →](docs/HOSTED-BETA.md)
+[Launch punch list →](docs/PAID-ACQUISITION-LAUNCH.md) · [Customer acceptance →](docs/CUSTOMER-ACCEPTANCE.md) · [Production plan →](docs/HOSTED-PRODUCT-PLAN.md)
+
+## See the product
+
+| Open | What you will see |
+| --- | --- |
+| **[Business-owner report](https://seogeogo.com/app/report.html?sample=distropixel)** | Read-only DistroPixel example: grouped actions, research sections, source inspection and exports. Uses deliberately published December 12 evidence; no scan or login required |
+| **[Original twelve-step dashboard](https://seogeogo.com/dashboard/?site=seolittleton)** | The OG SEO Littleton experience; original tabs, measurement ledger and source detail |
+| **[DistroPixel OG dashboard](https://seogeogo.com/dashboard/?site=distropixel)** | The second preserved research example |
+| **[Product film / VSL](https://seogeogo.com/watch/)** | A 24-second narrated explanation with captions and trial intent |
+| **[Account workspace](https://seogeogo.com/app/)** | Verified-email accounts, audit setup, private report library and downloads; eligibility gates apply |
+
+The temporary **anonymous live preview is closed at this snapshot**. The saved public example remains available. F&F evaluation is a separate verified-account invitation flow; it is not open public access or the card-required commercial trial. [Trial operations and limits →](docs/FRIENDS-FAMILY-TRIAL.md)
+
+## From website to next move
+
+| 01 · Scope | 02 · Research | 03 · Act |
+| --- | --- | --- |
+| Supply a website, business context and topics. Review the plan before collection. | Bounded crawling and targeted source calls, with visible progress, failures and retained evidence. | Read the top priorities, inspect sources and download a PDF, Markdown handoff or saved report. |
+
+- **Actions first.** Repeated findings become one task with affected pages and evidence preserved. Performance, AI/local visibility, competitors, and authority/outreach lead the business view.
+- **Depth on demand.** Switch to the twelve-step playbook, expandable AI answers, source ledger, filterable tables and measurement charts.
+- **Research you can see.** Compact source logos, actual worker phases, recently observed sources and a motion pause control explain collection without fake ETAs.
+- **A completion receipt.** View actual data-point, page, provider, call and retained-record counts. Definitions, failures and unresolved usage remain inspectable. Reopen it for a saved snapshot without using a credit.
+- **Portable deliverables.** Styled printable PDF, offline HTML, Markdown for a developer/Codex/Claude Code, and a private evidence archive. Original export versions remain intact.
+- **One site, durable history.** Each refresh creates an immutable snapshot; the account library organizes sites separately. Missing observations stay unknown, never zero.
+- **Optional private enrichment.** Public-data research works without GSC/GA4. Connected Google consent is not yet verified; broader CSV/XLSX upload improvements come last.
+
+> **Receipt example, not a universal coverage promise:** the December 26 real F&F test retained **109 normalized data points · 25 pages · 7 identified provider APIs · 22/23 successful planned calls · 94 evidence records**. One DataForSEO call failed with HTTP 402 and settlement remains unresolved. Older public examples do not gain invented call totals. [Definitions and behavior →](docs/UI-SYSTEM.md#collection-and-completion-polish)
 
 <details>
-<summary><strong>What is inside the twelve-step audit?</strong></summary>
+<summary><strong>Inside the twelve-step playbook</strong></summary>
 
-| Step | What it helps you investigate | Evidence |
+| Step | Purpose | Evidence / limits |
 | --- | --- | --- |
-| **01 · Baseline** | Search demand, trends, channels and identifiable AI referrals | GSC / GA4 or supplied exports; excluded from guest reports |
-| **02 · Technical health** | Crawl findings, canonicals, Lighthouse and indexation | Bounded HTML crawl; mobile/desktop lab audits; connected index inspection |
-| **03 · Keywords & SERPs** | Demand, candidate gaps and actual search results | Serpstat, DataForSEO and routed Google SERPs |
-| **04 · Authority & backlinks** | Domain benchmarks, referring domains, anchors and link intersections | Moz, Serpstat, SE Ranking and DataForSEO |
-| **05 · AI & local visibility** | Actual answers, mentions, citations, local listings and review samples | ChatGPT, Gemini, Google AI Mode, Perplexity and Claude; optional local/grid evidence |
-| **06 · Content brief** | A focused topic, proposed sections and evidence-linked priorities | Retained website/research evidence and explicit business context |
-| **07 · Working draft** | Reviewable titles, descriptions, outlines and copy | Optional model drafting; unverified facts marked `[NEED]` |
-| **08 · Refresh** | Pages losing clicks and queries appearing on several pages | Comparable Google windows when connected; contextual investigation guidance |
-| **09 · Internal links** | Observed page/link coverage and deeper link decisions | Actual crawl map and a separate [Pathworthy](https://pathworthy.netlify.app/) handoff |
-| **10 · Distribution** | Advertiser matches, creative and destination evidence | Public ad-library research with matching warnings |
-| **11 · Community** | Public discussions and video candidates | Search/video evidence requiring topic and community-rule review |
-| **12 · Outreach & handoff** | Published contacts and an implementation sequence | Explicit publication domains, or a cited source in automatic previews; no messages sent |
+| **01 · Baseline** | Search/traffic context and identifiable AI referrals | Optional authorized GSC/GA4 or supported exports; absent from public-only reports |
+| **02 · Technical health** | Crawl, canonicals and Core Web Vitals investigation | Bounded HTML sample; mobile/desktop Lighthouse lab data; authorized index inspection where available |
+| **03 · Keywords & SERPs** | Search demand, candidate gaps and competitor results | Serpstat, DataForSEO and routed Google SERPs |
+| **04 · Authority & backlinks** | Domain benchmarks, referring domains, anchors and intersections | Moz, Serpstat, SE Ranking and DataForSEO |
+| **05 · AI & local visibility** | Actual answers, mentions, citations, listings and reviews | Five-engine default; local grid needs exact Place ID and coordinates |
+| **06–07 · Brief & draft** | Focused topic, proposed sections and working copy | Retained evidence and explicit context; drafts require review, unknown facts marked `[NEED]` |
+| **08 · Refresh** | Investigate decay and query overlap | Comparable Google windows when supplied; no fabricated private metrics |
+| **09 · Internal links** | Observed crawl/link map and deeper link decisions | Separate [Pathworthy](https://pathworthy.netlify.app/) handoff |
+| **10–12 · Distribution, community, outreach** | Ad-library context, public discussions, video candidates and contacts | Explicit matches and input scope; no outreach messages sent |
 
-
-A complete dashboard does not guarantee every provider returns usable data. Local grids need an exact business Place ID and coordinates; index inspection requires authorized GSC access. Step 9 includes the observed link map and a deeper [Pathworthy](https://pathworthy.netlify.app/) handoff. Expanded AI routes are documented capabilities, not a promise that every route runs in every audit.
+A complete dashboard does not guarantee every source returns usable results. Expanded AI routes are documented capabilities, not a claim that every route runs in every report. [Source ledger →](reports/DATA-SOURCES.md) · [Collector scope →](docs/TOOL.md)
 
 </details>
 
 <details>
-<summary><strong>Which sources power the research?</strong></summary>
+<summary><strong>Sources, provenance and data boundaries</strong></summary>
 
 <p>
-<img src="site/providers/google-search-console.png" width="28" alt="Google Search Console">&nbsp;
-<img src="site/providers/google-analytics.png" width="28" alt="Google Analytics">&nbsp;
 <img src="site/providers/moz.png" width="28" alt="Moz">&nbsp;
 <img src="site/providers/serpstat.png" width="28" alt="Serpstat">&nbsp;
 <img src="site/providers/dataforseo.png" width="28" alt="DataForSEO">&nbsp;
@@ -89,50 +83,62 @@ A complete dashboard does not guarantee every provider returns usable data. Loca
 <img src="site/providers/crawl4ai.png" width="28" alt="Crawl4AI">&nbsp;
 <img src="site/providers/serper.png" width="28" alt="Serper">&nbsp;
 <img src="site/providers/local-falcon.png" width="28" alt="Local Falcon">&nbsp;
-<img src="site/providers/tomba.png" width="28" alt="Tomba">
+<img src="site/providers/tomba.png" width="28" alt="Tomba">&nbsp;
+<img src="site/providers/google-search-console.png" width="28" alt="Search Console">&nbsp;
+<img src="site/providers/google-analytics.png" width="28" alt="Google Analytics 4">
 </p>
 
+[Treg](https://treg.to/) routes provider requests. The default AI audit targets **ChatGPT, Gemini, Google AI Mode, Perplexity and Claude**. Provider APIs, end platforms, planned calls, returned answers and normalized observations are separate concepts; totals depend on accepted scope and availability. Logos identify sources, not partnerships.
 
-[Treg](https://treg.to/) routes requests to providers including Moz, Serpstat, DataForSEO, SE Ranking, Cloro, Crawl4AI, Serper, Local Falcon and Tomba. Customer Google data requires that customer's authorization; the hosted app never substitutes the operator's Google accounts. GSC/GA4 CSV uploads remain available.
+Collected response bytes, supported original uploads, hashes, provider call references, normalized observations and report artifacts stay connected. “All collected data” does not mean every record a provider holds. Customer-private evidence is not automatically a shared or resale dataset. Customer Google requests must use that customer's authorization, never the operator's accounts.
 
-The default AI audit targets ChatGPT, Gemini, Google AI Mode, Perplexity and Claude. Coverage depends on source availability and supplied inputs. See the [source ledger and historical costs](reports/DATA-SOURCES.md) and [collector scope](docs/TOOL.md).
-
-Semrush, Ahrefs and Moz Pro are comparison products; this is a workflow alternative with different limits and coverage. Logos identify sources and do not imply a partnership. Provider usage has costs separate from the free agent/source workflow.
+Customer reports remain until research deletion; guest previews expire after 30 days. Research deletion has a cancellation window and preserves sign-in/profile/billing records: it is not complete account closure. [Data operations and recovery scope →](docs/DATA-OPERATIONS.md)
 
 </details>
 
-## Hosted beta pricing
+## The build, in evidence
 
-| Plan | Monthly price being tested | Full reports or refreshes |
+**How do you “vibe code” a product thoroughly? Make the direction, revisions and proof visible.** Our internal visual journal follows the journey from research examples to the hosted beta, including the owner-driven changes in audience, motion design, recovery, acceptance and launch policy.
+
+**[Open the styled internal HTML timeline →](docs/internal/development-timeline.html)**
+
+| Snapshot through `af03a06` | What the journal contains |
+| --- | --- |
+| **December 12–26, 2026** | Eight dates with recorded commits; no invented hours or session durations |
+| **16 work blocks · 47 commits** | Filter by workstream, search, expand decisions/evidence, jump by date and inspect the complete Git ledger |
+| **Human + agent process** | Owner direction → implementation → validation → review; reversals and limitations included |
+| **Print-ready** | Print / save PDF expands the visible details and source ledger |
+
+The HTML opens directly from the repository. GitHub displays HTML source rather than a live preview: open the downloaded/local file in a browser. It is **internal documentation and excluded from `publish/`**. No invitation token, private customer evidence or credential is embedded. Edit the [curated timeline record](docs/internal/development-timeline.data.json), then regenerate with `node scripts/build-development-timeline.mjs`. Dates and commit receipts are fixed to the stated revision; future releases need an explicit snapshot update.
+
+## Hosted offer being tested
+
+| Offer | Price being tested | Reports / refreshes |
 | --- | ---: | ---: |
-| **Solo** | **$99** | **4** |
-| **Agency** | **$249** | **20** |
-| **Trial** | **7 days** | **1 report; verified email + card required** |
+| **Solo** | **$99/month** | **4** |
+| **Agency** | **$249/month** | **20** |
+| **Commercial trial** | **7 days** | **1; verified email + card required, sandbox only** |
+| **Temporary F&F trial** | **No card** | **1 over 7 days; private invitation, 25-redemption cap; no renewal** |
 
-A new full audit or refresh uses one credit. Viewing saved reports and downloading files uses none. Monthly credits do not roll over. **Checkout is sandbox-only; live charging requires a separate launch decision.** Final page, prompt and competitor limits are a production gate.
+A full new audit or refresh uses one credit; viewing/downloading saved work does not. Monthly credits do not roll over. Plan limits, partial-report/refund policy and final offer copy require acceptance before paid launch. Historical provider spend is neither hosted pricing nor all-in delivery cost.
 
-## Production and paid acquisition
+## What remains before paid launch
 
-**Cold paid subscription traffic is NO-GO until the [fresh launch punch list](docs/PAID-ACQUISITION-LAUNCH.md) is accepted.** The new report and VSL are deployed; this is now a customer-access, fulfillment, measurement and operations milestone.
+The owner dashboard, accounts, worker, history, exports and research deletion are built. Dated acceptance exercised ordinary-customer signup, delivered verification email, sandbox trial, partial reports, isolation and cancellation; a separate no-card F&F flow also passed. An encrypted private Drive backup round trip and isolated application restore were verified. These are meaningful receipts, with explicit limits—not blanket production sign-off.
 
-December 26 read-only checks found test-mode billing, invitation-gated commercial access (with the finite F&F exception), a closed live preview and missing terms/refunds/support routes. Meta conversion instrumentation was not found in the inspected product code. Existing engineering acceptance and manual application recovery are valuable evidence, but do not close these commercial gates.
+| Gate group | Still needs acceptance |
+| --- | --- |
+| **Customer value + access** | Owner approval of report/PDF/Markdown; coherent public offer/CTA; full new-view refresh/history journey |
+| **Commercial fulfillment** | Sandbox conversion, renewal, failed-card and retry matrix; merchant identity; report-ready/transactional delivery |
+| **Reliability + economics** | Provider failure/settlement resolution, representative cost/runtime cohort, capacity and abuse/spend stops |
+| **Operations + trust** | Public policies/support, recurring backups, recovery-key custody and managed Auth/project recovery scope |
+| **Acquisition** | Consent-aware Meta/product events, attribution and controlled pilot evidence; separate live-billing and ad approval |
 
-| Phase | Deliverable | Exit condition |
-| --- | --- | --- |
-| **1 · Owner offer** | Report/export acceptance, truthful limits and coherent ad destination | Owner accepts what customers will receive |
-| **2 · Public customer journey** | Reviewed invitation policy; signup → trial → report → refresh/history | Ordinary non-admin journey and billing lifecycle pass |
-| **3 · Operations** | Support/policies, admin safeguards, alerts, recurring backups and recovery | Real customer incidents can be handled safely |
-| **4 · Acquisition measurement** | Meta/product events, attribution, pilot feedback and economics | Actual events reconcile; capped test plan approved |
-| **5 · Commercial release** | Separately approved live billing, controlled fulfillment and ad pilot | All launch gates pass before cold traffic |
-| **6 · Growth / final enrichment** | Retention-led improvements; CSV/XLSX expansion last | Expansion follows observed demand and economics |
-
-[Owner operations](https://seogeogo.com/app/admin.html) already exists. GSC/GA4 remains optional, and the experimental Google GSC MCP is not a production dependency. Keep Netlify + Supabase for beta; a hosting move is not needed simply to start testing the business.
-
-[Full revised plan →](docs/HOSTED-PRODUCT-PLAN.md) · [Blocking punch list, evidence and Meta event contract →](docs/PAID-ACQUISITION-LAUNCH.md)
+**Use the [13-item launch punch list](docs/PAID-ACQUISITION-LAUNCH.md) for acceptance.** GSC/GA4 remains optional; a hosting migration is not needed to test the business. Live billing stays off.
 
 ## Run locally
 
-Use **Node 22.13+**. Builds render saved evidence and do not make paid research calls.
+Use **Node 22.13+**. The product build renders saved evidence and makes **no paid research calls**.
 
 ```sh
 npm ci
@@ -141,51 +147,53 @@ npm run build
 npm run dev
 ```
 
-Open **http://127.0.0.1:4173**. For the private operator research workspace, run `npm run dev:tool` and open **http://127.0.0.1:4183/tool/**. Review current scope and costs before collecting.
+Open **http://127.0.0.1:4173**. The private operator workspace uses `npm run dev:tool` at **http://127.0.0.1:4183/tool/**; collection has separate scope/cost approval. For the documentation-only timeline, run `node scripts/build-development-timeline.mjs` and open `docs/internal/development-timeline.html`.
 
-Hosted setup uses the separate SEO GEO GO Supabase project. Copy `.env.example` into ignored `.env`; configure server secrets and migrations using the [deployment guide](docs/PRODUCTION.md). Never put server credentials in frontend variables. `npm run worker` is the legacy saved-report renderer; hosted research currently enters through the Netlify research functions and `worker/research.mjs`.
+Hosted setup uses a separate Supabase project. Copy `.env.example` into ignored `.env` and follow the [deployment guide](docs/PRODUCTION.md). Server secrets must never enter frontend variables. Hosted research runs through Netlify functions and `worker/research.mjs`; `npm run worker` is the legacy saved-report renderer.
 
-## Architecture & data
+<details>
+<summary><strong>Architecture and agent handoff</strong></summary>
 
 ```mermaid
 flowchart LR
-  U[Website or account] --> N[Netlify app and APIs]
-  N --> S[Supabase Auth and job queue]
-  S --> W[Fenced Node research worker]
-  W --> T[Treg and public website evidence]
-  W --> D[Private evidence and indexed observations]
-  D --> R[12-step dashboard and exports]
-  R --> H[Immutable report history]
+  U[Website + reviewed scope] --> A[Netlify UI and APIs]
+  A --> Q[Supabase Auth + fenced job queue]
+  Q --> W[Research worker]
+  W --> T[Treg + bounded website collection]
+  T --> E[Private evidence + indexed observations]
+  E --> R[Single-site dashboard + exports]
+  R --> H[Immutable snapshot history]
 ```
 
-| Layer | Current implementation |
+| Layer | Implementation |
 | --- | --- |
-| Product UI | Static splash, single-site dashboard, shared interaction system |
-| Accounts | Supabase Auth, profiles and Resend email delivery |
-| Data | Separate Supabase Postgres with owner RLS; private Storage and local SQLite |
-| Jobs | Netlify background execution, leased claims, fencing and checkpoints |
-| Billing | SEO GEO GO Stripe sandbox products, Checkout, signed webhooks and portal |
+| Interface | Static splash, provider orbit, one-site report and shared interaction system |
+| Identity + email | Supabase Auth, profiles and Resend delivery |
+| Data | Owner RLS in Supabase Postgres, private Storage, local SQLite operator retention |
+| Execution | Netlify background jobs, leased claims, fencing, checkpoints and provider-attempt receipts |
+| Billing | Stripe sandbox Checkout, signed webhooks, credits and portal; live charging disabled |
+| Operations | Owner console, support audit notes, retention/deletion and application recovery tooling |
 
-Collected response bytes, original CSVs, normalized observations and report versions are retained. This means **all collected data**, not every record held by a provider. Customer-private evidence is not automatically a shared commercial dataset; retention, deletion, source rights and reuse rules are launch work.
+Coding agents: read [AGENTS.md](AGENTS.md) first. Preserve the orbit, OG sample data, one-site dashboards, immutable artifacts and accessible/reduced-motion behavior. Do not start metered research to check a build. Never commit credentials, raw customer data or `.local/` workspaces.
 
-## Validation & project map
+</details>
 
-**50 automated tests passed including F&F trial guards and research-receipt count accuracy.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
+## Project guide
 
-| Start here | Purpose |
+| Document | Purpose |
 | --- | --- |
-| [Production roadmap](docs/HOSTED-PRODUCT-PLAN.md) | Phases, admin dashboard, hosting decision and acceptance gates |
-| [Hosted beta guide](docs/HOSTED-BETA.md) | Current limits and signup-to-report test flow |
-| [Deployment guide](docs/PRODUCTION.md) | Stack, configuration, verification and rollback |
-| [Domain setup](docs/DOMAIN-SETUP.md) | Canonical host, DNS, HTTPS and callback cutover |
-| [Agent instructions](AGENTS.md) | Repository conventions and product boundaries |
-| [UI system](docs/UI-SYSTEM.md) | Fourteen accessible interaction patterns |
-| [Research tool](docs/TOOL.md) | Collection, inputs and data retention |
-| [Source ledger](reports/DATA-SOURCES.md) | Provider provenance and historical sample spend |
-
-Coding agents: preserve the orbit, one-site dashboard and historical artifacts. Read [AGENTS.md](AGENTS.md) first. Never commit secrets, customer evidence or private workspaces. Live billing stays off until the owner approves its launch.
+| [Internal visual timeline](docs/internal/development-timeline.html) | Dated decisions, implementation, evidence, lessons and full commit ledger |
+| [Production plan](docs/HOSTED-PRODUCT-PLAN.md) / [launch punch list](docs/PAID-ACQUISITION-LAUNCH.md) | Current phases and acceptance gates |
+| [Deployment](docs/PRODUCTION.md) / [domain setup](docs/DOMAIN-SETUP.md) | Stack, configuration, callbacks, verification and rollback |
+| [Customer acceptance](docs/CUSTOMER-ACCEPTANCE.md) | Dated real-flow results and limitations |
+| [Trial operations](docs/FRIENDS-FAMILY-TRIAL.md) / [hosted beta](docs/HOSTED-BETA.md) | Eligibility, limits and evaluation procedures |
+| [Business report](docs/BUSINESS-REPORT.md) / [UI system](docs/UI-SYSTEM.md) | Report structure, receipt definitions and fourteen shared patterns |
+| [Data operations](docs/DATA-OPERATIONS.md) | Recovery evidence, retention and research deletion boundaries |
+| [Collector scope](docs/TOOL.md) / [source ledger](reports/DATA-SOURCES.md) | Inputs, provenance, capabilities and historical sample costs |
+| [Film workspace](promo/README.md) / [brand](site/BRAND.md) | Editable creative sources and identity rules |
 
 ---
 
 **SEO GEO GO** · A zer0shot product · [Meet Pathworthy ↗](https://pathworthy.netlify.app/)
-Interaction patterns adapted from [Interior](https://www.interior.dev/) under its [MIT license](site/INTERIOR-LICENSE.txt). [Earlier README](docs/archive/README-before-hosted-beta.md).
+
+Interaction patterns adapted from [Interior](https://www.interior.dev/) under its [MIT license](site/INTERIOR-LICENSE.txt). Earlier documentation is preserved in [docs/archive](docs/archive/).
