@@ -19,12 +19,24 @@ Paid acquisition is blocked by public access, commercial fulfillment, trustworth
 | Auth / research runner | Public config reports configured / enabled | Configuration evidence only |
 | Billing | Configured, `billingEnabled:true`, `mode:test`, `liveBillingEnabled:false` | Sandbox checkout can be enabled while live charging remains disabled; not a live offer |
 | Public preview | `previewEnabled:false` | Homepage disables the report button and says the temporary preview is closed |
-| Checkout, plan and job intake | Source rejects non-admin, non-invited users with 403 | Ordinary ad visitors cannot complete the trial/report journey, even if billing alone were switched on |
+| Checkout, plan and job intake | Paid Checkout still rejects non-invited users. Plan/job intake now also accepts a redeemed, unexpired, finite F&F entitlement | Temporary no-card evaluation works; ordinary public paid acquisition is still blocked |
 | Optional uploads / Google | Also invitation gated | Do not silently equate a personal MCP connection with customer integration availability |
 | Policy/support routes | `/privacy/` 200; `/terms/`, `/refunds/`, `/support/` 404 | These exact routes are absent; suitable information could use other routes, but no complete public commercial/support set was established |
 | Meta measurement | No Pixel/CAPI implementation found in the inspected product source | Events Manager, dataset, domain permissions and delivery have not been verified |
 
 Config is public metadata, not proof of configured secret validity or actual email, webhook, backup or provider delivery. No private admin records were queried in this review.
+
+## December 26 implementation progress
+
+**Shipped: temporary no-card F&F onboarding and a real trial-to-report acceptance pass.** See [trial operations](FRIENDS-FAMILY-TRIAL.md) and [fresh customer evidence](CUSTOMER-ACCEPTANCE.md#friends-and-family-no-card-acceptance--december-26-2026).
+
+The private shared campaign has 25 available redemptions, one report for seven days, no card/subscription/renewal, verified email, idempotent claims, alias protection, server-only grants, a $1 maximum reservation per run, a $25 gross cohort reservation ceiling and bounded retries. A separate one-person campaign was used for acceptance, preserving all 25 main invitation places. Live billing remains off and no ads were launched.
+
+A real account outside the old tester list verified its delivered email, redeemed one credit, accepted the research plan through the UI and received a twelve-step partial report with 94 retained evidence records and nine findings. Desktop/mobile, source inspection, PDF/Markdown/HTML/archive, another-account isolation, admin denial, Stripe denial and second-report credit denial passed. The cohort invitation is private; it is not an open paid-onboarding switch.
+
+**New concrete reliability follow-up:** `dataforseo.google.domain.ranked_keywords` returned HTTP 402. The report discloses that failure. Known settled cost was $0.112199 against a $0.394843 reservation; one charge remains unresolved. The matching Treg audit record also has null observed/charged values, so it was not reconciled to zero or blindly replayed. This keeps L08/L09 and the commercial acceptance gates open. Existing paid-refresh, renewal/failure and owner-quality acceptance remain pending.
+
+L01 and L04 have completed F&F sub-deliverables, but their overall paid-acquisition checkboxes intentionally remain open. VSL example links now use the business-owner sample; selection/approval of the actual ad destination still remains. The live preview stays closed. The local suite now passes 47 tests; counts alone do not approve paid launch.
 
 ## Scope and route for the first paid cohort
 
@@ -105,7 +117,7 @@ Once L01–L13 are accepted, start a capped conversion experiment rather than an
 - Dated live engineering acceptance: [customer acceptance](CUSTOMER-ACCEPTANCE.md). The test account's research was deleted intentionally; do not use its old report URL.
 - Recovery scope and outstanding work: [data operations](DATA-OPERATIONS.md).
 - Relevant source: `backend/functions/app-{checkout,plan,job,account}.mjs`, `backend/beta.mjs`, `backend/functions/app-config.mjs`, `site/preview.js`, `backend/functions/app-stripe-webhook.mjs`, `backend/functions/research-health.mjs`, `backend/operations-health.mjs`, `scripts/build-product.mjs`.
-- Last recorded suite: 44 automated tests at the public-sample release. Those tests were not rerun for this documentation-only review and do not constitute paid-acquisition acceptance.
+- Latest implementation suite: 47 automated tests, including finite no-card entitlement, alias/idempotency/expiry, RLS/deletion and budget/retry guards. This is not paid-acquisition acceptance; real customer and owner receipts remain necessary.
 - Meta account access, delivered current alerts, current recovery-key escrow and owner willingness-to-pay acceptance were **not** verified in this review. Leave them open until receipts exist.
 
 When closing an item, add a dated receipt, tested environment, responsible reviewer, source/deploy reference and pass/fail result. Link redacted evidence; keep credentials, customer identities and raw account exports private. The owner signs off on report value and the commercial offer; engineering signs off on functional/operational checks. Recheck public configuration and critical journey immediately before release.

@@ -37,6 +37,9 @@ test('finite verified no-card trials preserve paid/admin gates, credits, expiry,
   assert.equal((await db.query("select research_trial_grant($1,'stripe-double',now()+interval '7 days') ok",[a])).rows[0].ok,false);
   await assert.rejects(()=>claim(b,familyIdentity(a+'@example.com')),/trial_already_used/);
   await claim(b);await assert.rejects(()=>claim(c),/invite_full/);
+  await db.query('update research_ff_campaigns set active=false where id=$1',[campaign]);await assert.rejects(()=>claim(c),/invite_unavailable/);
+  await db.query("update research_ff_campaigns set active=true,expires_at=now()-interval '1 second' where id=$1",[campaign]);await assert.rejects(()=>claim(c),/invite_unavailable/);
+  await db.query("update research_ff_campaigns set expires_at=now()+interval '1 day' where id=$1",[campaign]);
   const enqueue=(owner,key=randomUUID(),reserve=.3)=>db.query('select research_enqueue($1,$2,$3,$4,$5) id',[owner,'https://example.com/','example.com',JSON.stringify({plan:{totalReserved:reserve}}),key]);
   await assert.rejects(()=>enqueue(c),/subscription_required/);
   const key=randomUUID(),job=(await enqueue(a,key)).rows[0].id;assert.equal((await enqueue(a,key)).rows[0].id,job);
@@ -45,6 +48,7 @@ test('finite verified no-card trials preserve paid/admin gates, credits, expiry,
   await assert.rejects(()=>enqueue(a,randomUUID(),1.01),/ff_quote_required/);
   const retry=(await enqueue(a)).rows[0].id;await db.query("update research_jobs set status='failed' where id=$1",[retry]);await db.query('select research_refund_failed($1)',[retry]);
   await assert.rejects(()=>enqueue(a),/ff_retry_limit/);await assert.rejects(()=>enqueue(b),/ff_budget_limit/);
+  assert.equal((await db.query('select used from research_credit_grants where owner_id=$1',[b])).rows[0].used,0);
   await db.query("update research_ff_redemptions set expires_at=now()-interval '1 second' where owner_id=$1",[b]);await assert.rejects(()=>enqueue(b),/subscription_required/);
   assert.equal((await db.query('select research_enqueue($1,$2,$3,$4,$5) id',[admin,'https://example.com/','example.com','{}',randomUUID()])).rows.length,1);
   await db.query('select research_request_deletion($1,$2)',[a,randomUUID()]);await assert.rejects(()=>enqueue(a),/data_deletion_pending/);

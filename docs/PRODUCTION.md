@@ -29,6 +29,7 @@ Use Node 22.13+. Start with `.env.example` and store actual values only in ignor
 
 - `APP_ORIGIN=https://seogeogo.com`
 - `LIVE_BILLING_ENABLED=false`
+- Temporary F&F claims: `FF_TRIAL_ENABLED=true`, service-only finite campaign/redemption tables, migration `202612260001_friends_family_trial.sql`. This bypasses Stripe only for the [capped no-card evaluation](FRIENDS-FAMILY-TRIAL.md), not ordinary public paid onboarding. An enabled flag does not grant credits without a verified user and valid private invitation.
 - Separate SEO GEO GO Supabase URL/service key plus the browser-safe publishable key.
 - Existing scoped Treg research credential and separate owner/guest identities; retain provider and preview limits.
 - Stripe **test** secret, product prices, webhook signing secret and portal configuration.

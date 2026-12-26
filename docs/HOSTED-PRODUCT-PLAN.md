@@ -22,14 +22,14 @@ Existing CSV behavior is preserved. **CSV/XLSX upload expansion stays last**, af
 | --- | --- | --- |
 | Presentation | Business-owner view, detailed playbook, public DistroPixel example, PDF/Markdown, narrated VSL deployed | Owner value/quality acceptance and alignment of every ad destination/CTA |
 | Accounts | Separate Supabase, verified email, profiles, owner RLS | Current new-view customer acceptance, recovery and public eligibility policy |
-| Public eligibility | Explicit invited-beta guards on checkout, plan and job routes | Cold users are rejected; replace/release guards safely rather than toggling billing alone |
+| Public eligibility | Invited paid Checkout; active finite F&F trials now admitted to plan/job routes | General public commercial eligibility remains gated; do not toggle billing alone |
 | Research | Hosted worker, checkpoints, cost records, coverage and partial reports | Representative limits, observed runtime/costs, acceptance of useful partial/refund outcomes and source rights |
 | Customer acceptance | December 19 real signup/email/sandbox trial/partial report/isolation/cancellation/deletion receipt | New-view refresh journey, trial-to-paid/failure matrix and owner acceptance |
 | Billing | Sandbox Checkout, portal, signed webhooks and credit transactions | Reminders, brand/legal identity, complete lifecycle acceptance, explicit live rollout |
 | Operations | Owner console, reconciliation, research deletion, application restore and manual encrypted Drive round trip | Privileged-action safeguards, prompt delivered alerts, recurring backups/key escrow and account/project recovery procedure |
 | Acquisition | Splash, sample and VSL | Meta measurement, attribution, support/policies, a working public funnel and capped media test |
 
-Read-only December 26 checks: primary pages and privacy return 200; terms/refunds/support routes checked return 404. Public config reports `mode:test`, `liveBillingEnabled:false`, `runnerEnabled:true`, and `previewEnabled:false`. That is configuration/reachability evidence, not a new signup or paid audit. See the punch list for exact observations and code references.
+The earlier December 26 read-only checks found primary pages/privacy serving and missing terms/refunds/support routes, with test-mode billing and the live preview disabled. Subsequent implementation added the [temporary no-card F&F trial](FRIENDS-FAMILY-TRIAL.md) and a real new-view signup → verification → one-credit grant → partial report/export acceptance pass. All 25 main invitation places remain available because acceptance used a separate one-person campaign. The report disclosed one failed provider route and unresolved charge; the paid lifecycle and general public release remain open. See the punch list for dated observations and receipts.
 
 ## Phases and exit gates
 

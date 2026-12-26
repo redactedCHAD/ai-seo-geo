@@ -20,6 +20,8 @@ See what to fix, where competitors win, and which actions to take next. Built fo
 
 ## From website to next steps
 
+**Temporary friends-and-family evaluation:** the owner can share a private invitation for one report over seven days, no card or renewal, with verified email and a 25-person cap. [Trial limits and operator instructions](docs/FRIENDS-FAMILY-TRIAL.md). The real no-card signup → email → trial → report/export path passed [fresh acceptance](docs/CUSTOMER-ACCEPTANCE.md#friends-and-family-no-card-acceptance--december-26-2026); one provider failure and unresolved charge remain disclosed. General paid onboarding is still gated, and live billing/ads remain off.
+
 The separate [VSL page](https://seogeogo.com/watch/) features the 24-second product film, Treg-generated narration, English captions and a seven-day trial CTA. It opens signup and then the plan screen; hosted beta checkout remains in Stripe sandbox mode for invited accounts. The original splash keeps its provider orbit. See [the editable film workspace](promo/README.md) for sources and render commands.
 
 | 01 · Start | 02 · Investigate | 03 · Deliver |
@@ -112,7 +114,7 @@ A new full audit or refresh uses one credit. Viewing saved reports and downloadi
 
 **Cold paid subscription traffic is NO-GO until the [fresh launch punch list](docs/PAID-ACQUISITION-LAUNCH.md) is accepted.** The new report and VSL are deployed; this is now a customer-access, fulfillment, measurement and operations milestone.
 
-December 26 read-only checks found test-mode billing, invitation guards on checkout/research, a closed live preview and missing terms/refunds/support routes. Meta conversion instrumentation was not found in the inspected product code. Existing engineering acceptance and manual application recovery are valuable evidence, but do not close these commercial gates.
+December 26 read-only checks found test-mode billing, invitation-gated commercial access (with the finite F&F exception), a closed live preview and missing terms/refunds/support routes. Meta conversion instrumentation was not found in the inspected product code. Existing engineering acceptance and manual application recovery are valuable evidence, but do not close these commercial gates.
 
 | Phase | Deliverable | Exit condition |
 | --- | --- | --- |
@@ -167,7 +169,7 @@ Collected response bytes, original CSVs, normalized observations and report vers
 
 ## Validation & project map
 
-**44 automated tests passed for the business-owner dashboard and public sample release.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
+**47 automated tests passed including the no-card F&F trial guards.** They cover queue fencing, credit/refund behavior, ownership isolation, output boundaries, dashboard parity and interaction states. Custom-domain HTTPS, redirects, QA magic-link login, private account access and the recovery target were also verified. These checks do not replace the owner's final customer acceptance run or positive Google consent test.
 
 | Start here | Purpose |
 | --- | --- |

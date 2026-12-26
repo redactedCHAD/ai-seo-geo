@@ -31,3 +31,32 @@ The first report's downloaded outputs and detailed receipts remain private in `.
 - Keep `LIVE_BILLING_ENABLED=false` until the owner explicitly approves live charging after reviewing these findings and the finished report experience.
 
 The local suite passed **40 tests** after the cancellation fix. The business-owner dashboard/public sample subsequently shipped with a recorded 44-test suite; see [the release](BUSINESS-REPORT.md). This December 19 receipt remains historical partial-report engineering acceptance. The current new-view refresh/commercial lifecycle and paid-acquisition gates are in the [December 26 punch list](PAID-ACQUISITION-LAUNCH.md). GSC/GA4 is optional; CSV/XLSX expansion remains the final feature addition.
+
+## Friends-and-family no-card acceptance — December 26, 2026
+
+A fresh non-admin account outside the previous invited-tester normalization was created through the deployed F&F signup UI. The invitation was recovered across the real Supabase verification-email/PKCE return, not by administratively confirming the user. A separate one-person acceptance campaign preserved all 25 main invitation places. The implementation suite passed 47 tests. Private receipts are in `.local/ff-acceptance/`; no session, password or private invitation token is published here.
+
+| Check | Observed result |
+| --- | --- |
+| Entry | Signup selected automatically; no-card copy visible; invitation fragment removed from address bar |
+| Email | Branded confirmation delivered to the owner's mailbox and verified through the real callback |
+| Eligibility before claim | Non-admin; not admitted by the old tester list; no Stripe subscription |
+| Activation | One seven-day report credit; no card, Checkout, subscription or automatic renewal |
+| Duplicate claim | Returned the existing entitlement; credit count remained one |
+| Research | Reviewed the current 23-call public-data DistroPixel plan and confirmed through the accessible confirmation UI; GSC/GA4 omitted |
+| Quote | Expected $0.101828; gross reservation $0.394843 |
+| Delivery | Twelve-step partial report, 94 retained evidence records, nine findings and one stored snapshot |
+| Credit enforcement | Credit became zero; a second accepted report request was rejected for no remaining credits |
+| Commercial isolation | F&F Checkout request returned 403; no Stripe subscription existed before or after delivery |
+| Access isolation | Owner/admin route denied; a different normal account's report and archive requests returned 404 |
+| Browser | New business-owner view at 1440px and 390px, three leading actions, no document overflow, real source dialog and PDF button passed |
+| Downloads | Styled business HTML 211,998 bytes; Markdown 188,485 bytes; evidence archive 2,635,108 bytes; valid printed PDF 1,207,695 bytes |
+| Billing/ads | Live billing remained false; no ads were launched |
+
+This proves the no-card trial-to-report and partial-delivery path, not all provider availability, the commercial paid lifecycle, a second live refresh or owner approval of report value. SQL fixtures separately verify immutable/idempotent queue behavior, expired/capacity/alias/credit guards, daily retry and campaign reservation limits, and deletion/RLS fencing. Actual campaign/entitlement expiry was not accelerated for the main F&F cohort.
+
+### Open provider/cost issue from this run
+
+`dataforseo.google.domain.ranked_keywords` returned HTTP 402 (`provider_error`). Known settled cost was **$0.112199**, but `costsComplete:false` remains because this failed request has no settled actual charge. The matching Treg call audit also reports null observed/charged values. It was not marked free or replayed automatically. Resolve provider availability and obtain authoritative settlement evidence before cost reconciliation; keep L08/L09 open. Other normalized research remains available and the report clearly discloses partial coverage.
+
+The main family campaign has a $25 gross reservation cap, and the separate acceptance campaign has a $1 cap. Partial reports consume the one trial credit; unusable failed-job refunds follow existing queue behavior and bounded retry rules. This is not a newly approved commercial refund policy.
