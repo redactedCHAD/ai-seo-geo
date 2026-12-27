@@ -1,0 +1,397 @@
+{
+  "asOfUtc": "2026-12-27T01:42:31Z",
+  "localDate": "2026-12-26",
+  "timezone": "America/Denver",
+  "purpose": "Research and briefs only. No generated creatives, deployment or ad launch.",
+  "researchSpendUsd": 0.104519,
+  "ownScrapecreatorsRequests": "10 provider credits charged in returned receipts; Treg USD price null, not asserted free upstream.",
+  "sample": {
+    "primaryAdvertisers": 6,
+    "primaryRows": 134,
+    "primaryUnique": 134,
+    "uniqueIncludingBroadKeyword": 157,
+    "secondaryRelevanceMatches": 15
+  },
+  "limits": [
+    "Not exhaustive; Search Atlas returned 30 of 88 listed ads.",
+    "No verified CTR, CPA, conversion, spend or ROAS.",
+    "Start-date age is not continuous delivery, unchanged creative, spend or profitability.",
+    "Upspring q search ignores order_by=best; returned relevance ranking and proprietary estimated strength.",
+    "SEOptimer reports active but one direct detail end-date is historical; chronology conflict retained.",
+    "Meta pages were inaccessible to web reader; source records and media inspection were obtained via Treg."
+  ],
+  "selected": [
+    {
+      "brand": "Semrush",
+      "id": "4503614023293836",
+      "url": "https://www.facebook.com/ads/library/?id=4503614023293836",
+      "start": "2026-06-06T07:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "VIDEO",
+      "observedMedia": "video",
+      "title": "Outsmart the competition",
+      "corroboratedBySecondProvider": true,
+      "firstProviderCall": "01a2b52add69767ca18805c856b09390"
+    },
+    {
+      "brand": "Semrush",
+      "id": "1948048259175344",
+      "url": "https://www.facebook.com/ads/library/?id=1948048259175344",
+      "start": "2026-06-05T07:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "IMAGE",
+      "observedMedia": "image",
+      "title": "AI reads beyond your website",
+      "corroboratedBySecondProvider": true,
+      "firstProviderCall": "01a2b52add69767ca18805c856b09390"
+    },
+    {
+      "brand": "Writesonic",
+      "id": "1740101560770465",
+      "url": "https://www.facebook.com/ads/library/?id=1740101560770465",
+      "start": "2026-06-14T07:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "IMAGE",
+      "observedMedia": "image",
+      "title": "See what AI says about you",
+      "corroboratedBySecondProvider": true,
+      "firstProviderCall": "01a2b52ad6837ae1927f8c19021c1b8b"
+    },
+    {
+      "brand": "SEOptimer",
+      "id": "720244791049967",
+      "url": "https://www.facebook.com/ads/library/?id=720244791049967",
+      "start": "2025-09-11T07:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "DCO",
+      "observedMedia": "image",
+      "title": "Stop overpaying for SEO tools",
+      "corroboratedBySecondProvider": true,
+      "firstProviderCall": "01a2b52aed167888be55c5e356de8890"
+    },
+    {
+      "brand": "SEOptimer",
+      "id": "627993590383141",
+      "url": "https://www.facebook.com/ads/library/?id=627993590383141",
+      "start": "2025-09-10T07:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "DCO",
+      "observedMedia": "image",
+      "title": "Win more clients with stunning white label SEO reports",
+      "corroboratedBySecondProvider": true,
+      "firstProviderCall": "01a2b52aed167888be55c5e356de8890"
+    },
+    {
+      "brand": "Ahrefs",
+      "id": "1129600219889273",
+      "url": "https://www.facebook.com/ads/library/?id=1129600219889273",
+      "start": "2026-12-03T08:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "VIDEO",
+      "observedMedia": "video",
+      "title": "Check any brand’s AI visibility instantly",
+      "corroboratedBySecondProvider": false,
+      "firstProviderCall": "01a2b52ab1087cb0b16a016208069066"
+    },
+    {
+      "brand": "Ahrefs",
+      "id": "984270100652056",
+      "url": "https://www.facebook.com/ads/library/?id=984270100652056",
+      "start": "2026-10-15T07:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "IMAGE",
+      "observedMedia": "image",
+      "title": "Get cited, not just mentioned",
+      "corroboratedBySecondProvider": false,
+      "firstProviderCall": "01a2b52ab1087cb0b16a016208069066"
+    },
+    {
+      "brand": "Search Atlas",
+      "id": "4296600143805527",
+      "url": "https://www.facebook.com/ads/library/?id=4296600143805527",
+      "start": "2026-12-09T08:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "VIDEO",
+      "observedMedia": "video",
+      "title": "Cut the Stack. Run It All in One.",
+      "corroboratedBySecondProvider": false,
+      "firstProviderCall": "01a2b52acff773e3a0f97d304b31e1b4"
+    },
+    {
+      "brand": "Search Atlas",
+      "id": "1731664155243345",
+      "url": "https://www.facebook.com/ads/library/?id=1731664155243345",
+      "start": "2026-12-19T08:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "IMAGE",
+      "observedMedia": "image",
+      "title": "Your Fix List in Under 5 Minutes",
+      "corroboratedBySecondProvider": false,
+      "firstProviderCall": "01a2b52acff773e3a0f97d304b31e1b4"
+    },
+    {
+      "brand": "Search Atlas",
+      "id": "1860044438333475",
+      "url": "https://www.facebook.com/ads/library/?id=1860044438333475",
+      "start": "2026-12-04T08:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "IMAGE",
+      "observedMedia": "image",
+      "title": "Cancel Both. One Platform.",
+      "corroboratedBySecondProvider": false,
+      "firstProviderCall": "01a2b52acff773e3a0f97d304b31e1b4"
+    },
+    {
+      "brand": "SE Ranking",
+      "id": "1685806796317708",
+      "url": "https://www.facebook.com/ads/library/?id=1685806796317708",
+      "start": "2026-11-24T08:00:00.000Z",
+      "isActive": true,
+      "libraryFormat": "DCO",
+      "observedMedia": "image",
+      "title": "Know your next move in AI search",
+      "corroboratedBySecondProvider": false,
+      "firstProviderCall": "01a2b52ac0017c75b29fd03a5ba68f07"
+    }
+  ],
+  "videoAnalyses": [
+    {
+      "label": "semrush-long-video",
+      "callId": "01a2b52bf80c7c70b614618b873ca56d",
+      "costUsd": 0.006896,
+      "analysis": {
+        "video": {
+          "accessible": true,
+          "observed_duration_or_window": "51s",
+          "format": [
+            "presenter_to_camera",
+            "screen_demo",
+            "motion_graphics"
+          ],
+          "human_present": true,
+          "presenter_role_if_obvious": "spokesperson/educator",
+          "hook_paraphrase": "Discover how quickly you can inspect competitor keywords and top-performing pages.",
+          "sequence_with_observed_timestamps": [
+            {
+              "window": "00:00 - 00:09",
+              "description": "Presenter introduces competitor intelligence challenge with background motion graphics."
+            },
+            {
+              "window": "00:10 - 00:22",
+              "description": "Screen recording demonstrates typing a competitor URL into an AI visibility research tool."
+            },
+            {
+              "window": "00:23 - 00:28",
+              "description": "Presenter explains AI search citation importance beside floating UI stat cards."
+            },
+            {
+              "window": "00:29 - 00:33",
+              "description": "Presenter sits at desk reviewing data dashboard on external monitor."
+            },
+            {
+              "window": "00:34 - 00:46",
+              "description": "UI showcase contrasting classic SEO and AI visibility insights."
+            },
+            {
+              "window": "00:47 - 00:51",
+              "description": "Closing pitch with branded end card and free trial prompt."
+            }
+          ],
+          "overlays_and_UI": "Semrush web interface showing competitor research, intent breakdown, prompt mentions, and animated metric cards.",
+          "CTA": "Try Semrush One free for 7 days now!",
+          "production_notes": "Fast-paced UGC/talking-head hybrid cut with UI screen captures, dynamic text overlays, and mock interface elements.",
+          "confidence_and_limits": "Based directly on observed video playback; metrics and effectiveness claims not verified."
+        },
+        "static": {
+          "accessible": true,
+          "composition": "Vertical infographic chart tracking an upward curve from basic SERPs to broader AI discovery surfaces, paired with dual-column comparison callouts.",
+          "text_paraphrase": "SEO expands beyond websites to multi-platform visibility across forums, social networks, citations, and AI systems.",
+          "UI_or_human": "Neither; stylized diagram with iconography and labeled tags.",
+          "practical_pattern_to_adapt": "Use an ascending trend curve contrasting outdated legacy assumptions against modern multi-channel touchpoints."
+        },
+        "recommendation": {
+          "whether_a_brief_founder_presenter_plus_screen_demo_is_supported_by_this_example": true,
+          "reason": "The video demonstrates that alternating an energetic direct-to-camera presenter with tight screen captures of the actual workflow clearly explains abstract software features within under 60 seconds."
+        }
+      }
+    },
+    {
+      "label": "ahrefs-demo",
+      "callId": "01a2b52c20d872038cecfe55f974e9a3",
+      "costUsd": 0.007182,
+      "analysis": {
+        "video": {
+          "accessible": true,
+          "observed_duration_or_window": "00:00 - 00:50",
+          "format": "motion_graphics",
+          "human_present": false,
+          "presenter_role_if_obvious": "Voiceover narrator only",
+          "hook_paraphrase": "A handful of queries cannot capture full AI search visibility; massive scale is needed.",
+          "sequence_with_observed_timestamps": [
+            {
+              "window": "00:00-00:06",
+              "action": "3D cards representing search prompts fly into view across dark space"
+            },
+            {
+              "window": "00:06-00:12",
+              "action": "Screen UI demo of Ahrefs Brand Radar dashboard showing AI share of voice and mentions"
+            },
+            {
+              "window": "00:12-00:18",
+              "action": "Motion list displaying prompt counts across Google AI Overviews, Gemini, Copilot, ChatGPT, Perplexity"
+            },
+            {
+              "window": "00:18-00:24",
+              "action": "Text storm of queries transitioning into server rack footage and search prompt input"
+            },
+            {
+              "window": "00:24-00:38",
+              "action": "Detailed dashboard walk-through demonstrating brand visibility metrics, prompt queries, cited URLs, and topics"
+            },
+            {
+              "window": "00:39-00:50",
+              "action": "Value proposition typography, spinning tool icons, multi-platform search visibility text, ending on logo CTA"
+            }
+          ],
+          "overlays_and_UI": "Software dashboard views showing 'AI Share of Voice', brand comparison bars, citations, and source URLs; large metric overlays.",
+          "CTA": "Sign up for Ahrefs and make your business discoverable.",
+          "production_notes": "Slick 3D motion design, dark-mode color palette with neon orange/purple gradients, professional voiceover, product UI mockups.",
+          "confidence_and_limits": "High confidence in visuals; audio provides contextual product claims."
+        },
+        "static": {
+          "accessible": true,
+          "composition": "Top-aligned bold headline, centered simulated dark-mode UI card with search query and citation links, orange pill CTA button bottom-left, logo bottom-right.",
+          "text_paraphrase": "Check whether your brand appears in AI search results without being cited.",
+          "UI_or_human": "Simulated UI widget showing prompt 'What to gift someone who likes F1?' with 'Found but not cited' sources (Reddit, Ubuy, NYMag, etc.).",
+          "practical_pattern_to_adapt": "Feature a single highly specific, relatable query UI card demonstrating an acute, non-obvious problem ('found but not cited') paired with a direct action CTA."
+        },
+        "recommendation": {
+          "whether_a_brief_founder_presenter_plus_screen_demo_is_supported_by_this_example": false,
+          "reason": "Neither asset features an on-camera founder or presenter; the campaign relies entirely on high-end motion graphics, animated software UI, and anonymous voiceover."
+        }
+      }
+    },
+    {
+      "label": "search-atlas-stack",
+      "callId": "01a2b52c4528710bbe72b64efd7603e0",
+      "costUsd": 0.004085,
+      "analysis": {
+        "video": {
+          "accessible": true,
+          "observed_duration_or_window": "00:00 - 00:11",
+          "format": "motion_graphics",
+          "human_present": false,
+          "presenter_role_if_obvious": null,
+          "hook_paraphrase": "Consolidate and eliminate your fragmented marketing software stack.",
+          "sequence_with_observed_timestamps": [
+            {
+              "window": "00:00 - 00:03",
+              "description": "Row of competing SEO tool app icons slides onto screen over text 'Cut the stack.'"
+            },
+            {
+              "window": "00:03 - 00:05",
+              "description": "Paper tearing animation rips the tool icons apart and drops them out of frame."
+            },
+            {
+              "window": "00:05 - 00:07",
+              "description": "Background switches to white with brand's single app icon and text 'Run it all in Search Atlas.'"
+            },
+            {
+              "window": "00:07 - 00:11",
+              "description": "Dark screen transitions to platform value proposition copy with a CTA button growing a rainbow perspective track underneath."
+            }
+          ],
+          "overlays_and_UI": "Branded logo header, bold typographic statements, animated tool app badges, button with expanding rainbow perspective graphic.",
+          "CTA": "Try Search Atlas Free",
+          "production_notes": "Clean vector animation, 2D paper tear effect, dynamic typography, short looping social ad format.",
+          "confidence_and_limits": "Visual-only analysis; audio track details excluded."
+        },
+        "static": {
+          "accessible": true,
+          "composition": "Modern B2B dashboard-style landing/card layout featuring a large headline, 3D floating brand logos, a primary metric banner with mock notification UI card, and a three-column metric grid.",
+          "text_paraphrase": "Get discovered across major search engines and AI assistants with automated daily audits and prioritization.",
+          "UI_or_human": "Contains UI mockups showing actionable recommendation cards with approve buttons; no humans present; includes 3D rendered Google, ChatGPT, and Map pins.",
+          "practical_pattern_to_adapt": "Feature a primary outcome metric paired with an actionable UI sample card, supported by modular stat boxes showing speed and cadence."
+        },
+        "recommendation": {
+          "whether_a_brief_founder_presenter_plus_screen_demo_is_supported_by_this_example": false,
+          "reason": "Both assets rely entirely on motion graphics, typography, metric badges, and simulated product UI without any live human presenter or live software screen recording."
+        }
+      }
+    }
+  ],
+  "staticAnalysis": {
+    "callId": "01a2b52e4dcb782d8803f97fc7cb959c",
+    "costUsd": 0.006906,
+    "analysis": [
+      {
+        "id": "720244791049967",
+        "label": "seoptimer-price",
+        "accessible": true,
+        "composition": "Split-screen comparison showing side-by-side pricing boxes with contrasting background colors, text labels, and paired expressive emojis beneath each column.",
+        "visible_hook_paraphrase": "A side-by-side price comparison framing one option as affordable and the competitor as expensive.",
+        "human_or_UI": "UI",
+        "mechanism_to_adapt": "Direct split-screen price anchor highlighting cost difference with clear visual emphasis on savings.",
+        "avoid_copying": "Do not copy specific competitor brand names, proprietary color palettes, or exact numerical pricing."
+      },
+      {
+        "id": "627993590383141",
+        "label": "seoptimer-report",
+        "accessible": true,
+        "composition": "Layered overlapping sheets of client-facing audit reports showing metrics, charts, and letter grades under a centered top headline.",
+        "visible_hook_paraphrase": "White-label SEO audit documents structured to help agencies secure new clients.",
+        "human_or_UI": "UI",
+        "mechanism_to_adapt": "Staggered display of finished report templates emphasizing concrete deliverable value for business clients.",
+        "avoid_copying": "Do not copy the specific report metrics, proprietary branding, or exact document layouts."
+      },
+      {
+        "id": "1740101560770465",
+        "label": "writesonic-gap",
+        "accessible": true,
+        "composition": "Real-world lifestyle photo of a hand holding a smartphone displaying an AI conversation beside a coffee mug, anchored by headline and CTA at bottom.",
+        "visible_hook_paraphrase": "Discovering your competitors are recommended by conversational AI search while your brand is omitted.",
+        "human_or_UI": "Human",
+        "mechanism_to_adapt": "Contextual photo of a handheld mobile device showing real chat prompts to trigger fear of missing out.",
+        "avoid_copying": "Do not copy the exact ChatGPT interface, brand mark, or specific narrative framing."
+      },
+      {
+        "id": "1860044438333475",
+        "label": "atlas-price",
+        "accessible": true,
+        "composition": "A receipt topped with a Santa hat rising out of a snowy winter landscape, marked with a red 'cancelled' stamp.",
+        "visible_hook_paraphrase": "Canceling multiple high-cost tool subscriptions yields thousands in holiday expense savings.",
+        "human_or_UI": "UI",
+        "mechanism_to_adapt": "Itemized receipt visual tallying competitor tool expenses overlaid with a cancellation stamp to show consolidated savings.",
+        "avoid_copying": "Do not copy specific competitor software names, exact receipt calculations, or seasonal holiday theme."
+      },
+      {
+        "id": "1685806796317708",
+        "label": "se-ranking-nextmove",
+        "accessible": true,
+        "composition": "Vertical textured dark gradient backdrop featuring large text hook, an insight stat card, and a row of major AI engine icons.",
+        "visible_hook_paraphrase": "Questioning what your AI visibility percentage actually means and how to capitalize on it.",
+        "human_or_UI": "UI",
+        "mechanism_to_adapt": "Bold rhetorical question paired with a single metric card and engine logos to position tool as the next logical step.",
+        "avoid_copying": "Do not copy third-party brand logos, trademarked styling, or precise metric callout styling."
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "id": "1282651387237449",
+      "reason": "Secondary feed listed active, direct detail returned 404 not_found."
+    },
+    {
+      "id": "1318155613687026",
+      "reason": "Secondary feed listed active, direct detail returned 404 not_found."
+    },
+    {
+      "id": "2047618535966922",
+      "reason": "Secondary feed listed active, direct detail returned isActive=false. Excluded from active shortlist."
+    },
+    {
+      "id": "1861566594509512",
+      "reason": "Secondary feed listed active, direct detail returned isActive=false. Excluded from active shortlist."
+    }
+  ]
+}
