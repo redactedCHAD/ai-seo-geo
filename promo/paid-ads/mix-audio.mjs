@@ -1,0 +1,5 @@
+// Local-only assembly. Reuses existing generated speech; never calls a provider.
+import {execFileSync} from 'node:child_process';import {fileURLToPath} from 'node:url';
+const asset=name=>fileURLToPath(new URL('assets/'+name,import.meta.url));
+const filters='[0:a]atempo=0.81,adelay=200:all=1[h];[1:a]asplit=5[v0][v1][v2][v3][v4];[v0]atrim=0:6.708,asetpts=PTS-STARTPTS,atempo=0.95,adelay=4300:all=1[n0];[v1]atrim=7.28:8.335,asetpts=PTS-STARTPTS,atempo=0.85,adelay=11800:all=1[n1];[v2]atrim=8.74:10.104,asetpts=PTS-STARTPTS,atempo=0.85,adelay=14800:all=1[n2];[v3]atrim=10.48:12.865,asetpts=PTS-STARTPTS,atempo=0.85,adelay=19400:all=1[n3];[v4]atrim=13.44:14.53,asetpts=PTS-STARTPTS,atempo=0.85,adelay=24600:all=1[n4];[h][n0][n1][n2][n3][n4]amix=inputs=6:duration=longest:normalize=0,apad=whole_dur=28,loudnorm=I=-16:TP=-1.5:LRA=9[a]';
+execFileSync('ffmpeg',['-hide_banner','-loglevel','error','-y','-i',asset('presenter.mp4'),'-i',asset('narration.wav'),'-filter_complex',filters,'-map','[a]','-ar','48000','-t','28',asset('shared-audio.wav')],{stdio:'inherit',windowsHide:true});
