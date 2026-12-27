@@ -42,6 +42,8 @@ L01 and L04 have completed F&F sub-deliverables, but their overall paid-acquisit
 
 ### December 27 continuation · local launch preparation
 
+Deployment and sandbox evidence: [December 27 acceptance receipt](LAUNCH-ACCEPTANCE-2026-12-27.md). The prepared pages are now live on the canonical domain. The 52-test suite and hosted signed-event checks cover trial and positive-paid-invoice idempotency, cancellation and no second trial grant. Fresh email signup/verification passed through the APIs. Full browser Checkout/report/refresh, renewal, failed payment and delivered notices remain open; do not mark L04/L05 accepted.
+
 The homepage now switches its closed public-preview form to an explicit saved DistroPixel sample link after the public configuration loads. Its lead copy describes the available sample, and the public preview tooltip is conditional. Terms, cancellation and support pages are generated and linked from the splash, VSL and account page. They describe the current invitation beta and planned paid offer without claiming live charging is enabled. This closes broken-route implementation work in L02/L06, **not** owner acceptance or production verification. The support address has not yet passed a received-and-answered test, and the cancellation/refund policy is explicitly pending final commercial decisions.
 
 L01 now has a server-owned public-intake switch shared by Checkout, plan/job eligibility and account UI state. It requires an explicit `PUBLIC_PAID_INTAKE_ENABLED=true`, live research and billing gates, and a live Stripe key. Its default is closed; the flag is unset for the current beta. Google connection and upload routes retain their separate invitation gates. This is preparatory code, not an opened public cohort or acceptance evidence.

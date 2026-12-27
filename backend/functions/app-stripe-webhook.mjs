@@ -1,5 +1,6 @@
 import {json,db,stripe,plans,check,subPeriod,iso} from '../app-runtime.mjs';
 import {cancellationFields} from '../subscription-state.mjs';
+import {earnsPaidCredits} from '../paid-invoice.mjs';
 const id=value=>typeof value==='string'?value:value?.id;
 export default async req=>{
  if(req.method!=='POST')return json({error:'Method not allowed'},405);
@@ -17,7 +18,7 @@ export default async req=>{
     if(current)check(await client.from('research_subscriptions').upsert({owner_id:owner,stripe_customer_id:id(sub.customer),stripe_subscription_id:sub.id,plan:planKey,status:sub.status,trial_end:iso(sub.trial_end),period_end:iso(subPeriod(sub)),...cancellationFields(sub),updated_at:new Date().toISOString()},{onConflict:'owner_id'}));
     const hasCard=!!id(sub.default_payment_method)||!!id(typeof sub.customer==='object'?sub.customer.invoice_settings?.default_payment_method:null);
     if(current&&sub.status==='trialing'&&hasCard&&sub.trial_end>Date.now()/1000)check(await client.rpc('research_trial_grant',{p_owner:owner,p_subscription:sub.id,p_expires:iso(sub.trial_end)}));
-    if(event.type==='invoice.paid'&&sub.status==='active'&&object.amount_due>0&&['subscription_create','subscription_cycle'].includes(object.billing_reason)){const end=object.lines?.data?.[0]?.period?.end||subPeriod(sub);if(!end)throw Error('Invoice credit period missing');check(await client.from('research_credit_grants').upsert({owner_id:owner,reference:'invoice:'+object.id,kind:'paid',amount:plans[planKey].credits,expires_at:iso(end)},{onConflict:'reference',ignoreDuplicates:true}));}
+    if(earnsPaidCredits({current,eventType:event.type,subscriptionStatus:sub.status,invoice:object})){const end=object.lines?.data?.[0]?.period?.end||subPeriod(sub);if(!end)throw Error('Invoice credit period missing');check(await client.from('research_credit_grants').upsert({owner_id:owner,reference:'invoice:'+object.id,kind:'paid',amount:plans[planKey].credits,expires_at:iso(end)},{onConflict:'reference',ignoreDuplicates:true}));}
    }
   }
   check(await client.from('research_stripe_events').update({status:'processed',error:null,processed_at:new Date().toISOString()}).eq('id',event.id));return json({received:true});
