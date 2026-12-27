@@ -51,3 +51,26 @@ Review voice, pacing, presenter fidelity and whether each shot communicates the 
 - The local review page passed 1440px and 390px checks: both media files and images load, no document overflow, native controls enabled and no autoplay.
 - Generation plus speech QA settled at **$0.127423 in Treg usage**: $0 for the rejected Seedance call, $0.1215 for the 2.43-second HeyGen speech-driven clip, $0.003853 for speech, and $0.00207 for the audio check. The earlier category research spend is separate. No new audit was started for creative production.
 - Files remain outside `site/` and `publish/`; no Netlify deployment, live-billing change or campaign launch was performed.
+
+## Video A · Fish revision v2
+
+Review `drafts/review-v2.html` for the original and revised A side by side, or play `drafts/video-A-v2-fish.mp4`. Original A/B videos and both statics are preserved. This revision changes voice and presentation together; it is not an isolated-variable A/B test against the original B.
+
+- Native **1080×1920**, 30 fps, H.264/AAC, 28.053 seconds. The report stage is approximately 41% taller, with components recaptured at 360 CSS pixels and DPR 3 for larger real interface text.
+- Persistent report framing, 18-frame overlapping eased transitions, gentle pans and fewer interruptions allow more reading time. The public example and its December 12 observation date remain visible.
+- Narration uses the owner-selected existing private Fish voice **DistroPixel UGC voice**, through Treg’s `fishaudio.tts.s2-1-pro` route. No new voice clone was created. A fresh HeyGen Avatar IV opening uses the same authorized portrait and the new Fish hook for speech synchronization. No music.
+- Six short Fish takes are mixed locally by `mix-audio-v2.mjs`; captures come from `capture-v2.mjs`. Local source screenshots, audio, presenter, receipts and renders remain ignored. No private customer report is used.
+- Settled incremental Treg usage for the revision and speech QA: **$0.119315**, under the quoted $0.75 cap. This is separate from v1 and earlier research.
+- Full MP4 decoding passed. Desktop 1440px and mobile 390px review-page checks confirmed video/image loading, native controls, no autoplay and no horizontal overflow. Final demo and transition frames were visually inspected. Automated audio QA found no clipped/extra speech or music; this does not claim a manual listening pass or exact word alignment.
+
+Render from `promo/`, using the existing local assets and installed Chrome:
+
+```powershell
+npx remotion render paid-ads/video-a-v2.tsx VideoARefined paid-ads/drafts/video-A-v2-fish.mp4 --scale 1 --codec h264 --crf 20 --concurrency 3 --public-dir paid-ads/assets --browser-executable "C:\Program Files\Google\Chrome\Application\chrome.exe"
+```
+
+`review-v2.template.html` is the source for the local comparison page. No site deployment or campaign release accompanies this revision.
+
+## Video C · Plan awaiting review
+
+The [55-second data-and-sources concept](../../docs/internal/video-c-data-sources-plan.md) maps report fields to API providers and underlying sources, with a dated illustrative subscription comparison. **Plan only: do not generate or render C before owner review.**
