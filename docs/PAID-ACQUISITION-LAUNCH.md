@@ -40,6 +40,12 @@ L01 and L04 have completed F&F sub-deliverables, but their overall paid-acquisit
 
 ## Scope and route for the first paid cohort
 
+### December 27 continuation · local launch preparation
+
+The homepage now switches its closed public-preview form to an explicit saved DistroPixel sample link after the public configuration loads. Its lead copy describes the available sample, and the public preview tooltip is conditional. Terms, cancellation and support pages are generated and linked from the splash, VSL and account page. They describe the current invitation beta and planned paid offer without claiming live charging is enabled. This closes broken-route implementation work in L02/L06, **not** owner acceptance or production verification. The support address has not yet passed a received-and-answered test, and the cancellation/refund policy is explicitly pending final commercial decisions.
+
+Local build and all 50 automated tests passed. No fresh report, Stripe transaction, provider spend or ad was started for this continuation. L01–L13 remain unchecked until their dated exit receipts exist. The next engineering priorities are public eligibility behind a reviewed launch flag, sandbox billing lifecycle and internal funnel instrumentation; owner review is needed for report usefulness, legal text, cohort results and the commercial rollout.
+
 The following small UI pass is implemented as progress on L02/L03, not an owner sign-off: worker-driven collection phases, observed source chips and motion controls; a one-time visible-completion research receipt with real snapshot counts, provider/engine marks, failure details and reopening; collapsed optional Google inputs; and a same-tab invitation reopening fix. No source was rerun for this polish. The suite now has 50 tests; browser checks use retained acceptance evidence. The DataForSEO 402, pending settlement and commercial launch gates remain open.
 
 **One primary customer:** a marketing-aware small/medium business owner who wants a professional, actionable monthly or quarterly review without retaining an agency or managing many tool subscriptions.

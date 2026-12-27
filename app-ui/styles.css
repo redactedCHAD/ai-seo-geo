@@ -9,3 +9,4 @@
 .trial-entry-choice{outline:3px solid var(--yellow);outline-offset:4px}
 
 .deletion-panel{margin-top:35px;padding-top:25px;border-top:1px solid var(--line)}.deletion-panel p{font-size:13px;line-height:1.8;margin:12px 0;color:var(--muted)}.deletion-panel button{margin:14px 12px 0 0}
+.account-legal{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;padding:28px 16px;font-size:12px}.account-legal a{color:inherit;text-underline-offset:3px}
