@@ -71,6 +71,23 @@ npx remotion render paid-ads/video-a-v2.tsx VideoARefined paid-ads/drafts/video-
 
 `review-v2.template.html` is the source for the local comparison page. No site deployment or campaign release accompanies this revision.
 
-## Video C · Plan awaiting review
+## Video C · Data and sources draft
 
-The [55-second data-and-sources concept](../../docs/internal/video-c-data-sources-plan.md) maps report fields to API providers and underlying sources, with a dated illustrative subscription comparison. **Plan only: do not generate or render C before owner review.**
+The owner approved the [data-and-sources concept](../../docs/internal/video-c-data-sources-plan.md) for private draft production. `video-c.tsx` targets **54 seconds**, native 1080×1920 at 30 fps. Open `drafts/review-c.html` for review and download; the source page is `review-c.template.html`. Nothing is added to the deployed website or an ad campaign.
+
+- Eight new Fish Audio takes use the selected existing **DistroPixel UGC voice**, through Treg. The new 3.138-second HeyGen Avatar IV opening uses the same authorized glasses/white-tee portrait, synchronized to the new Fish hook. No new clone, music or substitute speech provider.
+- Actual saved DistroPixel components show mobile Lighthouse, a tested AI question and answer excerpt, Perplexity citation links, selected keyword estimates, Google organic results, Moz authority comparisons, SE Ranking anchor rows, an action and export controls. `capture-c.mjs` / `capture-c-details.mjs` isolate the original DOM and CSS at 380 CSS pixels/DPR 3. Table layout wraps headers to keep fields within the frame. The Perplexity shot isolates the existing response heading, citation list and source button; its long answer paragraph is omitted from that shot. Values and URLs are not rewritten.
+- Prominent provider and underlying-source labels stay above the report stage. The Google result provider is the historical sample’s Crawl4AI route via Treg. Perplexity is explicitly an API response; Moz scores are proprietary estimates. Missing fields are not filled in. Observations remain dated **December 12, 2026**.
+- The illustrative comparison is Semrush Starter $199 + Ahrefs Lite $129 = $328/month, selected monthly list prices checked December 26, 2026. The $99/four-report Solo offer is labeled planned beta pricing, with live billing off. Different features/limits and conditional savings are visible. Provider-source labels are separate from these comparison vendors. Primary pricing links and interpretation are in the plan and review page.
+- `mix-audio-c.mjs` verifies takes do not overlap or exceed 54 seconds, mixes locally and applies loudness normalization. `render-c.ps1` checks required local assets before rendering; it never regenerates paid media.
+- Settled incremental Treg cost: **$0.171362**: Fish $0.010395, HeyGen $0.156731, speech QA $0.004236. The initial speech-QA request omitted the required model query and was rejected without charge; the corrected request succeeded. Automated transcription found no clipped/extra speech or music. Brand pronunciation remains an owner review item; model transcription is not an exact alignment or manual listening claim.
+- Generation receipts, capture provenance, audio timing, media and drafts remain local/ignored. No fresh audit or private customer evidence was used. Original A/B and revised A files are preserved.
+- Final draft QA: complete MP4 decode passed; H.264/AAC, 1080×1920, 30 fps, **54.058667 seconds**, 17,639,112 bytes. The 54-second picture timeline remains under the 55-second maximum including audio codec padding. Audio mix peak is −1.5 dBFS. Review-page checks passed at 1440px and 390px with correct metadata, loaded images, native controls, no autoplay and no horizontal overflow. Final source/comparison frames and a twelve-frame contact sheet were inspected. Initial render attempts stopped on a missing held-frame image; a real frame was extracted from the existing generated opening and the successful full render required no additional provider generation.
+
+Reproduce from the repository root with existing approved assets:
+
+```powershell
+node promo/paid-ads/mix-audio-c.mjs
+./promo/paid-ads/render-c.ps1
+Copy-Item promo/paid-ads/review-c.template.html promo/paid-ads/drafts/review-c.html
+```

@@ -1,6 +1,8 @@
 # SEO GEO GO · Video C
 
-**Review plan only · Maximum 55 seconds · No generation or render authorized yet**
+**Approved for private draft production · Maximum 55 seconds · Site and ad release require review**
+
+The owner approved production with the DistroPixel Fish voice and real demo screens. The implementation targets 54 seconds in `promo/paid-ads/video-c.tsx`. Original planning decisions below remain recorded; the final production receipt is in `promo/paid-ads/README.md`.
 
 ## Idea
 
