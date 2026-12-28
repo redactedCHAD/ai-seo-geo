@@ -1,4 +1,5 @@
 import {tregRequest} from './treg-http.mjs';
+import {explicitRefusalCost} from './provider-settlement.mjs';
 import {fullSpecs} from './full-plan.mjs';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
@@ -35,13 +36,14 @@ export async function callTreg(store,run,source,endpoint,{body=null,query={},met
   if(process.env.TREG_TOKEN){
    const context=store.context||{},remaining=store.deadline?Math.min(timeout,store.deadline-Date.now()-30000):timeout;if(remaining<1000)throw Error('Collection time window reached; this call was not sent.');
    const r=await tregRequest('/call/'+endpoint,{...context,endUser:['gsc','ga4'].includes(source)?context.endUser:undefined,run,method,...(body?{body}:{}),query,ceiling,idempotencyKey:'seogeogo:'+run+':'+id,timeout:remaining});
-   ({data,raw,headers,actual,callId}=r);httpStatus=r.status;
+   ({data,raw,headers,actual,callId}=r);httpStatus=r.status;if(actual===null)actual=explicitRefusalCost(endpoint,r.status,data);
    if(!r.ok){const code=String(data?.error||data?.detail?.error||r.headers['x-treg-error-code']||'provider_error');if(context.owner&&['insufficient_balance','platform_daily_cap_reached','funds_required','choose_org','tool_access_denied'].includes(code)){
     await store.retainPrivate?.(id,{status:r.status,endpoint,callId,bodyBase64:raw.toString('base64'),headers});raw=Buffer.from(JSON.stringify({error:'research_service_unavailable',message:'The research service could not complete this source. Your retained results are available.'}));
    }throw Object.assign(Error('Research source HTTP '+r.status+' ('+code+')'),{raw,headers,actual,callId});}
   }else{
    const args=['call',endpoint,'--method',method];if(body)args.push('--data',JSON.stringify(body));for(const [key,value]of Object.entries(query))args.push('--query',key+'='+value);if(ceiling!==null)args.push('--header','X-Treg-Route-Max-Cost: '+ceiling,'--header','X-Treg-Route-Waterfall: 0');const r=await cli(args,timeout);raw=r.stdout;diagnostic=r.stderr;data=JSON.parse(raw);actual=data?._treg?.charged_micro!==undefined?Number(data._treg.charged_micro)/1e6:null;
   }
+  if(endpoint==='serpstat.google.domain.ranked_keywords'&&data?.error?.code===32017)data={id:data.id,result:{data:[]},coverageNote:'Provider returned no indexed keyword rows for this domain; this does not prove it never ranks.'};
   if(data?.error||data?.success===false||Number(data?.status_code)>=40000||data?.tasks?.some(x=>Number(x.status_code)>=40000))throw Object.assign(Error('Provider returned an error; inspect retained evidence'),{raw,headers,actual,callId,diagnostic});
   store.finish(id,{body:raw,httpStatus,headers,actual,callId,diagnostic});store.event(run,'provider_complete',{endpoint,evidenceId:id});return {id,data};
  }catch(e){store.finish(id,{body:e.raw||e.stdout||'',httpStatus,status:'failed',error:redact(e.message),headers:e.headers||{},actual:e.actual??null,callId:e.callId??null,diagnostic:e.diagnostic||e.stderr||null});store.event(run,'provider_failed',{endpoint,error:redact(e.message)});return {id,error:redact(e.message)};}finally{await store.flush?.();}

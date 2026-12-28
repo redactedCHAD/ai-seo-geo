@@ -2,6 +2,8 @@
 
 **Current origin: https://seogeogo.com · Hosted beta · Live billing OFF**
 
+December 28 provider/email update: new ranked-keyword plans use Serpstat explicitly; the connected DataForSEO Labs account remains unfunded. Historical zero-cost refusals have audited reconciliation. Customer email dispatch runs every five minutes and reports exhausted/aged retries to the owner. Scheduled delivery and alert arrival were verified; see [acceptance receipt](PROVIDER-EMAIL-REPAIR-2026-12-28.md). The proposed refund policy remains an unpublished draft.
+
 For the current commercial release decision, use the [December 26 paid-acquisition punch list](PAID-ACQUISITION-LAUNCH.md). Cold paid subscription traffic is not yet approved: invitation gates, test-only billing, offer/preview alignment, public policies/support, conversion measurement and operational acceptance remain. GSC/GA4 is optional and not a gate for the accurately described public-data offer.
 
 This guide describes the current deployment. The [production roadmap](HOSTED-PRODUCT-PLAN.md) defines remaining launch work and the proposed admin dashboard. Earlier scaffold-only instructions are preserved in [the archived deployment notes](archive/PRODUCTION-before-production-roadmap.md).

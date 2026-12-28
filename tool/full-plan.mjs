@@ -27,7 +27,7 @@ export function fullSpecs(c){
  add('keyword-ideas',3,'serpstat','serpstat.google.keywords.ideas',{id:'1',method:'SerpstatKeywordProcedure.getRelatedKeywords',params:{keyword:c.keywords[0],se:'g_us',size:15,page:1,withIntents:true}},'Related keyword ideas',{quantity:15});
  add('keyword-volume',3,'serpstat','serpstat.google.keywords.volume',{id:'1',method:'SerpstatKeywordProcedure.getKeywordsInfo',params:{keywords:c.keywords,se:'g_us',withIntents:true}},'Keyword demand',{quantity:c.keywords.length});
  for(const [i,q]of c.keywords.slice(0,3).entries())add('serp-'+i,3,'treg','treg.google.serp.organic',{q,country:'us',language:'en',limit:10},'Google results: '+q,{ceiling:.02});
- for(const [i,target]of peers.entries())add('ranked-'+i,3,'dataforseo','dataforseo.google.domain.ranked_keywords',[{target,location_code:2840,language_code:'en',limit:20,order_by:['keyword_data.keyword_info.search_volume,desc']}],'Ranking keywords: '+target);
+ for(const [i,target]of peers.entries())add('ranked-'+i,3,'serpstat','serpstat.google.domain.ranked_keywords',{id:'1',method:'SerpstatDomainProcedure.getDomainKeywords',params:{domain:target,se:'g_us',size:20,page:1,withIntents:true,sort:{region_queries_count:'desc'}}},'Ranking keywords (Serpstat): '+target,{quantity:20});
  for(const mobile of [true,false])add('lighthouse-'+mobile,2,'dataforseo','dataforseo.x.on-page-lighthouse-live-json',[{url:c.url,for_mobile:mobile,categories:['performance','accessibility','best_practices','seo']}],(mobile?'Mobile':'Desktop')+' Lighthouse');
  for(const [i,prompt]of c.prompts.entries()){
   add('chatgpt-'+i,5,'cloro','cloro.ai-search.chatgpt.scrape',{prompt,country:'US',include:{markdown:true}},'ChatGPT · question '+(i+1),{question:prompt,engine:'ChatGPT'});

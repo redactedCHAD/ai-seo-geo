@@ -1,6 +1,6 @@
 import {check} from './app-runtime.mjs';
 
-export function operationalAlerts({jobs=[],evidence=[],stripeEvents=[],deletions=[]},clock=Date.now()){
+export function operationalAlerts({jobs=[],evidence=[],stripeEvents=[],deletions=[],lifecycleEmails=[]},clock=Date.now()){
  const older=(date,minutes)=>date&&clock-Date.parse(date)>minutes*60000;
  const alerts=[];
  const queued=jobs.filter(j=>j.status==='queued'&&older(j.created_at,15)).length;
@@ -16,16 +16,19 @@ export function operationalAlerts({jobs=[],evidence=[],stripeEvents=[],deletions
  for(const [source,count]of repeated)alerts.push({kind:'provider',source,count,label:`Repeated ${source} failures in 24 hours`});
  const blocked=deletions.filter(d=>d.status==='failed'||d.status==='running'&&older(d.started_at,60)||d.status==='queued'&&older(d.execute_after,1440)).length;
  if(blocked)alerts.push({kind:'deletion',count:blocked,label:'Research deletion requests need attention'});
+ const emailFailures=lifecycleEmails.filter(e=>e.status!=='sent'&&(e.attempts>=5||older(e.created_at,1200)||e.status==='sending'&&e.lease_until&&Date.parse(e.lease_until)<clock)).length;
+ if(emailFailures)alerts.push({kind:'lifecycle_email',count:emailFailures,label:'Lifecycle emails exhausted retries, aged out or lost a delivery lease'});
  return alerts;
 }
 export async function loadOperationalAlerts(client){
- const [jobs,evidence,stripeEvents,deletions]=await Promise.all([
+ const [jobs,evidence,stripeEvents,deletions,lifecycleEmails]=await Promise.all([
   client.from('research_jobs').select('status,created_at,lease_until').order('created_at',{ascending:false}).limit(500),
   client.from('research_evidence').select('source,status,cost_estimate,cost_actual,started_at').order('started_at',{ascending:false}).limit(2000),
   client.from('research_stripe_events').select('status,created_at').order('created_at',{ascending:false}).limit(500),
-  client.from('research_deletion_requests').select('status,execute_after,started_at').in('status',['queued','running','failed']).limit(500)
+  client.from('research_deletion_requests').select('status,execute_after,started_at').in('status',['queued','running','failed']).limit(500),
+  client.from('research_lifecycle_email').select('status,attempts,created_at,lease_until').in('status',['pending','sending']).limit(500)
  ]);
- return operationalAlerts({jobs:check(jobs),evidence:check(evidence),stripeEvents:check(stripeEvents),deletions:check(deletions)});
+ return operationalAlerts({jobs:check(jobs),evidence:check(evidence),stripeEvents:check(stripeEvents),deletions:check(deletions),lifecycleEmails:check(lifecycleEmails)});
 }
 export async function sendOperationalAlert({apiKey,to,from='SEO GEO GO <seogeogo@seolittleton.com>',day=new Date().toISOString().slice(0,10),test=false,transport=fetch}){
  if(!apiKey||!to)throw Error('Operations email is not configured.');

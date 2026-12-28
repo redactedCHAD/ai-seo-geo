@@ -1,7 +1,7 @@
 /** Server-only transport. Customer identity comes from authenticated backend context. */
 const AUDIT_ENDPOINTS=new Set([
  'moz.web.url.metrics','serpstat.google.domain.overview','serpstat.web.backlinks.summary','serpstat.google.keywords.ideas','serpstat.google.keywords.volume',
- 'treg.google.serp.organic','dataforseo.google.domain.ranked_keywords','dataforseo.x.on-page-lighthouse-live-json',
+ 'treg.google.serp.organic','serpstat.google.domain.ranked_keywords','dataforseo.google.domain.ranked_keywords','dataforseo.x.on-page-lighthouse-live-json',
  'cloro.ai-search.chatgpt.scrape','cloro.ai-search.gemini.scrape','cloro.google.serp.ai_mode','dataforseo.x.ai-optimization-perplexity-llm-responses-live','dataforseo.x.ai-optimization-claude-llm-responses-live',
  'dataforseo.x.backlinks-domain-intersection-live','seranking.web.linking_domains.list','seranking.web.anchors.list','crawl4ai.meta-ads.library.advertiser',
  'serper.google.serp.videos','serper.google.serp.places','serper.google.serp.reviews','tomba.companies.emails.list','localfalcon.google.maps.rank',

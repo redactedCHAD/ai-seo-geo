@@ -28,6 +28,8 @@ Config is public metadata, not proof of configured secret validity or actual ema
 
 ## December 26 implementation progress
 
+**December 28 repair:** [provider settlement and scheduled-email receipt](PROVIDER-EMAIL-REPAIR-2026-12-28.md) supersedes the specific unresolved ranked-keyword issue below. New plans quote Serpstat for that research; five explicit zero-cost DataForSEO refusals were reconciled without changing snapshots. Real scheduled email delivery and the controlled exhausted-retry alert arrived in the mailbox. The [partial-report/refund draft](PARTIAL-REPORT-REFUND-POLICY-DRAFT.md) awaits owner review and implementation of its proposed remedies. These close specific engineering exceptions, not all L08–L10 acceptance or approval for billing/ads.
+
 **Shipped: temporary no-card F&F onboarding and a real trial-to-report acceptance pass.** See [trial operations](FRIENDS-FAMILY-TRIAL.md) and [fresh customer evidence](CUSTOMER-ACCEPTANCE.md#friends-and-family-no-card-acceptance--december-26-2026).
 
 The private shared campaign has 25 available redemptions, one report for seven days, no card/subscription/renewal, verified email, idempotent claims, alias protection, server-only grants, a $1 maximum reservation per run, a $25 gross cohort reservation ceiling and bounded retries. A separate one-person campaign was used for acceptance, preserving all 25 main invitation places. Live billing remains off and no ads were launched.
